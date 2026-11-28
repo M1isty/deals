@@ -419,7 +419,6 @@
     "posted": "11/27 16:04"
    }
   ],
-  "coupons": [],
   "sales": [
    {
     "title": "大樹藥局免費拿2027桌曆、月曆",
@@ -890,7 +889,40 @@
     "posted": "11/27 14:14"
    }
   ],
-  "draws": []
+  "draws": [
+   {
+    "title": "維爾滋歲末祭12月開跑 買寵糧登錄發票抽首爾機票 | 楊艾喬 | 地方新聞",
+    "tag": "新聞",
+    "category": "draws",
+    "store": "抽獎",
+    "icon": "✈️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1URGtMSlFONFpJWmpMQ1ljSDF4S1RzZDhJemlzcEp5TTg4LUdsU1R6WklpWHVady1Mc3NFTW0wUkl4NF9LZHBva013R2hqUQ?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:50"
+   },
+   {
+    "title": "參山處跑水求財線套票 新款金雞喔熊免費扭",
+    "tag": "新聞",
+    "category": "draws",
+    "store": "抽獎",
+    "icon": "🎟️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPN2NWaVNpSWtDb2FTV2dQaHJrNDgwVURNR3NqMUNPbkxDaUpXYU50Z2wwcUZzX1FVU3NCYnEyZklMV2dyR3dCdzJhdzRjTjROdnB0X1R5NkJQczhudFVDdE93QmFMUlh2TWQteVBWOGM0aVBvQkEzc2gxSmIzcDZtUEprc0ZoTDVLQXFQOTRqSHE0YzZrNG5Ibl9CZU9xVTRUUmR3aUdLbUpma0RyRWVCMWRXUkZtQ1JnQUI1OW1CY0NvZ0s0ZDBNQ3FKcGFaMGRPRXdoWjl2eHZZSjlFZmNPdGE4ajRJRldfR2lPenpHVWVpMGZYd1gxSDcyRHU3NWNHa3ctY0Y0UGRHU1pVaEowSUJ1VHo3b2JWVnM5VHpkcDV6N0JRd29iOUszblBPVWNDdXJBMTZn?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:29"
+   }
+  ]
  },
  "boards": [
   "Lifeismoney",

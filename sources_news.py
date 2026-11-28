@@ -6,6 +6,7 @@ import email.utils
 import os
 import re
 import sys
+import time
 import urllib.parse
 import difflib
 import xml.etree.ElementTree as ET
@@ -144,6 +145,7 @@ def collect(get, start: dt.datetime, end: dt.datetime, helpers) -> list[dict]:
     items, seen = [], set()
     for name, q in RETAILERS:
         try:
+            time.sleep(1.0)
             rows = parse_rss(get(rss_url(q)))
         except Exception as err:  # 單一通路失敗不影響其他
             print(f"news {name}: {err}", file=sys.stderr)
@@ -164,6 +166,7 @@ def collect(get, start: dt.datetime, end: dt.datetime, helpers) -> list[dict]:
     # 主題搜尋（行動支付、信用卡、旅遊、抽獎…）
     for label, q, hint in TOPIC_QUERIES:
         try:
+            time.sleep(1.0)
             rows = parse_rss(get(rss_url(q)))
         except Exception as err:
             print(f"news {label}: {err}", file=sys.stderr)

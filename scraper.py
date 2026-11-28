@@ -321,6 +321,12 @@ def main():
     data = run(day)
     DATA.mkdir(parents=True, exist_ok=True)
     out = DATA / f"{day.isoformat()}.json"
+    if out.exists():
+        old = json.loads(out.read_text(encoding="utf-8"))
+        # 重跑時若來源暫時失敗（例如被限流）導致結果明顯變少，保留原本的資料，不要覆蓋
+        if data["count"] < old.get("count", 0) * 0.7:
+            print(f"{out.name}: 這次只抓到 {data['count']} 則，少於原本 {old['count']} 則，保留原資料")
+            return
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{out.name}: 掃描 {data['scanned']} 篇，收錄 {data['count']} 則")
 

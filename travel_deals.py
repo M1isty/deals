@@ -54,7 +54,12 @@ def rss(q: str) -> str:
 
 
 def get(url: str) -> str:
-    r = S.get(url, timeout=20)
+    import time
+    for i in range(3):
+        time.sleep(1.0 + 2 * i)
+        r = S.get(url, timeout=20)
+        if r.status_code == 200:
+            return r.text
     r.raise_for_status()
     return r.text
 
