@@ -1,8 +1,15 @@
 {
- "updated": "2026-11-28T13:37+08:00",
+ "updated": "2026-11-29T01:29+08:00",
  "days": 30,
  "dests": {
   "osaka": [],
+  "okinawa": [],
+  "kyoto": [],
+  "fukuoka": [],
+  "tokyo": [],
+  "hokkaido": [],
+  "seoul": [],
+  "cm": [],
   "busan": [],
   "hk": [],
   "bkk": [
@@ -17,6 +24,12 @@
   ],
   "sg": [],
   "dn": [],
+  "nagoya": [],
+  "macau": [],
+  "bali": [],
+  "kl": [],
+  "phuket": [],
+  "jeju": [],
   "cebu": []
  }
 }

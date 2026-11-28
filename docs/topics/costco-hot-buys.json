@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-11-28T13:37+08:00",
+ "updated": "2026-11-29T01:29+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -144,7 +144,7 @@
    "start": "2026-11-23T00:00+08:00",
    "end": "2026-11-29T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h00/h24/309921252147230.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/141223",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/PGI-Cuisine-De-Chef-Frozen-Roasted-Pork-Knuckle-700-g-X-3-Count/p/141223",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -2128,7 +2128,7 @@
    "start": "2026-11-24T00:00+08:00",
    "end": "2026-11-29T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hbd/hde/34118063587358.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/117731",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Hwa-Yuan-Potato-Chips-Sour-Cream-Onion-Flavor-500-g/p/117731",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4736,7 +4736,7 @@
    "start": "2026-11-24T00:00+08:00",
    "end": "2026-11-29T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h12/h22/527372170919966.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/231059",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Dah-Tien-Sesame-Cod-Sheets-720-g/p/231059",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -5752,7 +5752,7 @@
   "1510336@": {
    "code": "1510336",
    "name": "科克蘭奶油太妃糖風味腰果680公克",
-   "price": 397,
+   "price": 439,
    "base": null,
    "save": null,
    "pct": null,

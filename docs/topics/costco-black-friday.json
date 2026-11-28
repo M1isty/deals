@@ -3,7 +3,7 @@
  "category": "Hero_wowitem",
  "title": "好市多黑色購物週 每日特價",
  "desc": "好市多官網「黑色購物週」優惠，每天自動更新：商品圖、特價、原價、省多少、限購一次看。",
- "updated": "2026-11-28T13:37+08:00",
+ "updated": "2026-11-29T01:29+08:00",
  "items": {
   "152535@2026-11-23": {
    "code": "152535",
@@ -112,7 +112,7 @@
    "start": "2026-11-23T00:00+08:00",
    "end": "2026-11-29T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h00/h24/309921252147230.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/141223",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/PGI-Cuisine-De-Chef-Frozen-Roasted-Pork-Knuckle-700-g-X-3-Count/p/141223",
    "online": true,
    "first_seen": "2026-11-28T10:36+08:00",
    "live": true
@@ -1920,7 +1920,7 @@
    "start": "2026-11-24T00:00+08:00",
    "end": "2026-11-29T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h12/h22/527372170919966.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/231059",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Dah-Tien-Sesame-Cod-Sheets-720-g/p/231059",
    "online": true,
    "first_seen": "2026-11-28T10:36+08:00",
    "live": true
