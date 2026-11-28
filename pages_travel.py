@@ -84,6 +84,26 @@ ART = {
 <g stroke="#3f2a22" stroke-width="2.5"><path d="M80 100 Q150 70 230 96 L262 80 L254 104 L262 126 L230 110 Q150 132 80 100Z" fill="#495057"/></g>
 <g fill="#fff"><circle cx="120" cy="96" r="2.5"/><circle cx="140" cy="104" r="2.5"/><circle cx="160" cy="94" r="2.5"/><circle cx="180" cy="104" r="2.5"/><circle cx="200" cy="96" r="2.5"/></g>
 <circle cx="104" cy="98" r="2.5" fill="#fff"/><path d="M20 70 q10 -5 20 0 t20 0" stroke="#fff" stroke-width="3" fill="none"/></svg>""",
+    "nagoya": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#fff4e6"/><path d="M0 124 H320 V150 H0Z" fill="#a9e34b"/>
+<g stroke="#3f2a22" stroke-width="2.5"><rect x="110" y="96" width="100" height="28" fill="#dee2e6"/><rect x="124" y="70" width="72" height="26" fill="#fff"/><path d="M100 98 L160 82 L220 98Z" fill="#2b8a3e"/>
+<rect x="138" y="50" width="44" height="20" fill="#fff"/><path d="M116 72 L160 56 L204 72Z" fill="#2b8a3e"/><path d="M130 52 L160 34 L190 52Z" fill="#2b8a3e"/></g>
+<path d="M150 34 l-6 -8 M170 34 l6 -8" stroke="#fab005" stroke-width="4"/></svg>""",
+    "macau": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#fff0f6"/><path d="M0 128 H320 V150 H0Z" fill="#ced4da"/>
+<g stroke="#3f2a22" stroke-width="2.5"><rect x="100" y="40" width="120" height="88" fill="#ffe8cc"/><path d="M100 40 L160 18 L220 40Z" fill="#ffd8a8"/>
+<rect x="116" y="56" width="16" height="22" fill="#fff"/><rect x="152" y="56" width="16" height="22" fill="#fff"/><rect x="188" y="56" width="16" height="22" fill="#fff"/>
+<path d="M140 128 V98 Q160 84 180 98 V128" fill="#fff"/></g><path d="M268 128 V20" stroke="#3f2a22" stroke-width="4"/><circle cx="268" cy="44" r="8" fill="#ffd43b" stroke="#3f2a22" stroke-width="2.5"/></svg>""",
+    "bali": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#e6fcf5"/><circle cx="260" cy="34" r="16" fill="#ffd43b"/><path d="M0 110 H320 V150 H0Z" fill="#4dabf7"/>
+<g stroke="#3f2a22" stroke-width="2.5" fill="#868e96"><path d="M70 110 V70 L100 40 L130 70 V110Z"/><path d="M190 110 V70 L220 40 L250 70 V110Z"/></g>
+<path d="M130 110 L130 90 L190 90 L190 110" fill="none" stroke="#3f2a22" stroke-width="2.5"/><path d="M40 110 Q50 70 60 110" fill="#40c057"/></svg>""",
+    "kl": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#edf2ff"/><path d="M0 132 H320 V150 H0Z" fill="#adb5bd"/>
+<g stroke="#3f2a22" stroke-width="2.5" fill="#dee2e6"><path d="M110 132 V50 L120 20 L130 50 V132Z"/><path d="M170 132 V50 L180 20 L190 50 V132Z"/><rect x="130" y="76" width="40" height="8" fill="#fff"/>
+<path d="M250 132 V60" fill="none"/><ellipse cx="250" cy="56" rx="14" ry="8" fill="#fff"/></g><path d="M250 132 V64" stroke="#3f2a22" stroke-width="5"/></svg>""",
+    "phuket": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#e7f5ff"/><path d="M0 100 H320 V150 H0Z" fill="#3bc9db"/>
+<g stroke="#3f2a22" stroke-width="2.5" fill="#69db7c"><path d="M40 100 Q60 20 90 40 Q110 60 120 100Z"/><path d="M220 100 Q236 40 260 44 Q284 60 290 100Z"/></g>
+<g stroke="#3f2a22" stroke-width="2.5"><path d="M130 112 Q170 126 214 112 L206 122 Q170 132 138 122Z" fill="#e8590c"/></g><path d="M200 112 V92" stroke="#3f2a22" stroke-width="2.5"/></svg>""",
+    "jeju": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#fff9db"/><circle cx="160" cy="34" r="14" fill="#ff922b"/><path d="M0 116 H320 V150 H0Z" fill="#4dabf7"/>
+<g stroke="#3f2a22" stroke-width="2.5"><path d="M80 116 Q100 56 160 56 Q220 56 240 116Z" fill="#8ce99a"/><path d="M130 60 Q160 70 190 60" fill="none"/></g>
+<g stroke="#3f2a22" stroke-width="2.5" fill="#adb5bd"><ellipse cx="44" cy="116" rx="12" ry="20"/></g><circle cx="40" cy="108" r="2" fill="#3f2a22"/><circle cx="48" cy="108" r="2" fill="#3f2a22"/></svg>""",
 }
 
 
