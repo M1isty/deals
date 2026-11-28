@@ -22,6 +22,32 @@ ART = {
 <path d="M40 100 L90 66 M140 100 L90 66 M180 100 L230 66 M280 100 L230 66"/></g>
 <g fill="#fff" stroke="#3f2a22" stroke-width="2.5"><rect x="250" y="40" width="14" height="60"/><rect x="268" y="56" width="12" height="44"/></g>
 <path d="M30 120 q10 -6 20 0 t20 0" stroke="#fff" stroke-width="3" fill="none"/><path d="M200 128 q10 -6 20 0 t20 0" stroke="#fff" stroke-width="3" fill="none"/></svg>""",
+    "hk": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#eef0fb"/>
+<path d="M0 90 Q60 30 120 70 Q170 20 230 60 Q280 40 320 70 V150 H0Z" fill="#9fd3a8" stroke="#3f2a22" stroke-width="2.5"/>
+<g fill="#fff" stroke="#3f2a22" stroke-width="2.5"><rect x="40" y="88" width="20" height="40"/><rect x="66" y="74" width="18" height="54"/><rect x="90" y="96" width="22" height="32"/>
+<rect x="200" y="80" width="18" height="48"/><path d="M226 128 V70 L236 58 L246 70 V128Z"/><rect x="254" y="92" width="22" height="36"/></g>
+<path d="M0 128 H320 V150 H0Z" fill="#7cc0e3"/><path d="M130 40 L190 22" stroke="#3f2a22" stroke-width="2"/><rect x="152" y="30" width="14" height="10" fill="#e4572e" stroke="#3f2a22" stroke-width="2"/></svg>""",
+    "bkk": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#fff4dc"/>
+<circle cx="262" cy="36" r="15" fill="#ff922b"/><path d="M0 122 H320 V150 H0Z" fill="#c9a26b"/>
+<g stroke="#3f2a22" stroke-width="2.5"><path d="M150 122 L160 22 L170 122Z" fill="#ffd43b"/><path d="M120 122 L128 60 L136 122Z M184 122 L192 60 L200 122Z" fill="#ffc078"/>
+<rect x="110" y="104" width="100" height="18" fill="#fff"/><path d="M100 106 L160 84 L220 106" fill="#e4572e"/></g>
+<path d="M20 136 q12 -6 24 0 t24 0" stroke="#fff" stroke-width="3" fill="none"/></svg>""",
+    "sg": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#e9f7ef"/>
+<path d="M0 124 H320 V150 H0Z" fill="#7cc0e3"/>
+<g stroke="#3f2a22" stroke-width="2.5"><path d="M70 124 L78 60 L86 124Z" fill="#b197fc"/><path d="M56 60 Q78 40 100 60Z" fill="#ff8787"/>
+<path d="M120 124 L130 46 L140 124Z" fill="#b197fc"/><path d="M104 46 Q130 22 156 46Z" fill="#ffa8a8"/>
+<path d="M172 124 L180 70 L188 124Z" fill="#b197fc"/><path d="M160 70 Q180 54 200 70Z" fill="#ff8787"/>
+<rect x="226" y="60" width="16" height="64" fill="#fff"/><rect x="246" y="60" width="16" height="64" fill="#fff"/><rect x="266" y="60" width="16" height="64" fill="#fff"/>
+<path d="M220 56 Q254 44 290 56 L290 62 L220 62Z" fill="#dee2e6"/></g></svg>""",
+    "dn": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#eef7f0"/>
+<path d="M0 110 Q80 60 160 90 T320 80 V150 H0Z" fill="#8ccf9e" stroke="#3f2a22" stroke-width="2.5"/>
+<path d="M60 70 Q160 40 260 70" stroke="#3f2a22" stroke-width="10" fill="none"/><path d="M60 70 Q160 40 260 70" stroke="#ffd43b" stroke-width="6" fill="none"/>
+<g fill="#adb5bd" stroke="#3f2a22" stroke-width="2.5"><path d="M92 74 Q86 100 96 120 L112 120 Q118 96 110 70Z"/><path d="M210 68 Q204 96 210 120 L226 120 Q234 100 228 72Z"/></g></svg>""",
+    "cebu": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#e3f4fb"/>
+<circle cx="56" cy="30" r="14" fill="#ffd43b"/><path d="M0 56 H320 V150 H0Z" fill="#4dabf7"/>
+<g stroke="#3f2a22" stroke-width="2.5"><path d="M80 100 Q150 70 230 96 L262 80 L254 104 L262 126 L230 110 Q150 132 80 100Z" fill="#495057"/></g>
+<g fill="#fff"><circle cx="120" cy="96" r="2.5"/><circle cx="140" cy="104" r="2.5"/><circle cx="160" cy="94" r="2.5"/><circle cx="180" cy="104" r="2.5"/><circle cx="200" cy="96" r="2.5"/></g>
+<circle cx="104" cy="98" r="2.5" fill="#fff"/><path d="M20 70 q10 -5 20 0 t20 0" stroke="#fff" stroke-width="3" fill="none"/></svg>""",
 }
 
 
@@ -62,10 +88,10 @@ def guide_page(head, foot, T, g, updated) -> str:
 <nav class="pager"><a class="pg" href="../">‹ {T("旅遊攻略", "Travel Guides")}</a><span></span><span></span></nav>
 <article class="gpage"><div class="gart big">{ART.get(g['art'], '')}</div>
 <small class="greg">{e(g['region'])}</small><h1>{e(g['title'])}</h1><p class="lead">{e(g['summary'])}</p>
-<div class="gstats">{stat('建議天數', g['days'])}{stat('票券價格', g['pass'])}{stat('照這樣排可省', g['save'])}</div>
+<div class="gstats">{stat('建議天數', g['days'])}{stat('票券價格', g['pass'])}{stat(g["stat3"][0], g["stat3"][1])}</div>
 <h2>{T("行程怎麼排", "Suggested route")}</h2><ol class="plan">{plan}</ol>
 <h2>{T("出發前提醒", "Before you go")}</h2><ul class="tips">{tips}</ul>
-<a class="tbtn" href="{g['tool']}">{T("用試算工具算算看", "Try the calculator")} ↗</a>
+{f'<a class="tbtn" href="{g["tool"]}">{T("用試算工具算算看", "Try the calculator")} ↗</a>' if "tools/pass" in g["tool"] else ''}
 <p class="fine">本文依官方與旅遊平台公開資訊整理（整理日 {e(updated)}），票價與營業時間以官方公告為準。</p></article>""" + foot(rel)
 
 
