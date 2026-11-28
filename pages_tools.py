@@ -63,7 +63,7 @@ def card_page(head, foot, T) -> str:
 <div class="kpanel">
 <div id="kinds" class="kchips kinds"><button type="button" class="on" data-k="all">{T("全部", "All")}</button><button type="button" data-k="現金">{T("現金回饋", "Cash back")}</button><button type="button" data-k="點數">{T("點數", "Points")}</button></div>
 <div class="kmeta"><h2 id="mtitle"></h2><small id="msub"></small><p id="mwarn" class="mwarn" hidden></p></div>
-<div class="kopts"><div id="chips" class="kchips"><button type="button" class="on" data-p="card">{T("實體卡／Apple Pay", "Card / Apple Pay")}</button><button type="button" data-p="linepay">LINE Pay</button></div>
+<div class="kopts"><div id="chips" class="kchips"><button type="button" class="on" data-p="mobile">{T("行動支付", "Mobile pay")}</button><button type="button" data-p="card">{T("實體卡", "Physical card")}</button><button type="button" data-p="linepay">LINE Pay</button></div>
 <label class="kamt">{T("金額", "Amount")} $<input id="amt" type="number" min="0" step="100" value="3000" inputmode="numeric"></label></div>
 <details class="mycards"><summary>💳 {T("只看我有的卡", "My cards only")}（<span id="mycount"></span>）</summary><div id="mybox" class="mybox"></div></details>
 <label class="chk"><input type="checkbox" id="lv2" checked> {T("已設定發卡銀行帳戶自動扣繳卡費（CUBE、Richart 升級；Unicard 基本 1%；滙豐 Live+ 加碼 1%）", "Auto-pay set up with the issuing bank")}</label>

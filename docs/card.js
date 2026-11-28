@@ -5,7 +5,7 @@
   var q = $('mq'), list = $('mlist'), amt = $('amt'), lv2 = $('lv2'), out = $('result'), chips = $('chips');
   var cards = {}; D.cards.forEach(function (c) { cards[c.id] = c; });
   var cats = {}; D.categories.forEach(function (c) { cats[c.id] = c; });
-  var pay = 'card', merchant = D.merchants[0], kind = 'all';
+  var pay = 'mobile', merchant = D.merchants[0], kind = 'all';
   function fmt(n) { return Math.floor(n).toLocaleString('zh-TW'); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
@@ -28,7 +28,9 @@
     D.cards.forEach(function (cd) {
       if (!owned(cd.id)) return;
       if (kind !== 'all' && cd.type !== kind) return;
-      var x = cd.rates[catId]; if (!x) return;
+      var x = cd.rates[catId];
+      if (pay === 'mobile' && cd.mobile) { var ab = catId === 'japan' || catId === 'overseas'; x = cd.mobile[catId] || cd.mobile[ab ? '*abroad' : '*dom'] || x; }
+      if (!x) return;
       var base = hi ? x.l2 : x.l1;
       if (cd.bonus && cd.bonus.cats.indexOf(catId) >= 0) {
         cd.bonus.plans.forEach(function (p) {
@@ -58,7 +60,7 @@
       (best ? '<span class="kbadge">☆ 最佳選擇</span>' : '') +
       '<div class="khead"><i class="sw" style="background:' + col + '"></i><b>' + esc(r.name) + '</b>' +
       (best ? '' : '<span class="kr-mini">' + (+r.rate.toFixed(2)) + '%</span>') + '</div>' +
-      (best ? '<div class="kpay"><span>' + (pay === 'linepay' ? 'LINE Pay' : 'Apple Pay') + '</span><span>實體卡</span></div>' : '') +
+      (best ? '<div class="kpay"><span>' + (pay === 'linepay' ? 'LINE Pay' : pay === 'mobile' ? 'Apple Pay／Google Pay' : '實體卡') + '</span></div>' : '') +
       '<div class="kmain"><span class="kpct">' + (+r.rate.toFixed(2)) + '%</span><div><b>' + esc(r.unit) + '</b><small>' + esc(r.cap) + (r.capped ? '（已達上限）' : '') + '</small></div>' +
       '<span class="kpts">約 ' + (r.type === '現金' ? '$' + fmt(r.pts) : fmt(r.pts) + ' 點') + '</span></div>' +
       '<details' + (best ? ' open' : '') + '><summary>回饋明細</summary>' + detail + '</details></div>';
@@ -68,7 +70,7 @@
     var R = rows();
     $('mtitle').textContent = merchant.n;
     $('mwarn').textContent = merchant.warn || ''; $('mwarn').hidden = !merchant.warn;
-    $('msub').textContent = R.cat.icon + ' ' + (pay === 'linepay' ? 'LINE Pay 付款' : R.cat.name) + (R.amount ? '・消費 $' + fmt(R.amount) : '');
+    $('msub').textContent = R.cat.icon + ' ' + (pay === 'linepay' ? 'LINE Pay 付款' : R.cat.name + (pay === 'mobile' ? '・行動支付' : '・實體卡')) + (R.amount ? '・消費 $' + fmt(R.amount) : '');
     out.innerHTML = R.list.length ? R.list.map(function (r, i) { return card(r, i === 0, i); }).join('')
       : '<p class="empty">你勾選的卡在這類消費都沒有確認過的回饋資料。</p>';
     $('mycount').textContent = mine ? mine.length + ' 張' : '全部 ' + D.cards.length + ' 張';
