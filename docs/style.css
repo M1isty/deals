@@ -307,7 +307,7 @@ section.tdeals{margin-top:34px}.tdeals h2 small{font-size:.8rem;color:var(--sub)
 .kc:not(.best) .kpct{display:none}
 .kmain div{display:flex;flex-direction:column}.kmain small{color:var(--sub);font-size:.8rem}
 .kc:not(.best) .kmain div b{display:none}
-.kpts{margin-left:auto;font-weight:700;color:var(--accent)}
+.kpts{margin-left:auto;font-weight:700;color:var(--accent);white-space:nowrap}
 .kc details{margin-top:8px;border-top:1px dashed var(--line2);padding-top:6px}
 .kc summary{cursor:pointer;font-weight:700;font-size:.9rem}
 .bd-row{display:flex;justify-content:space-between;font-size:.86rem;padding:3px 0;color:var(--sub)}.bd-row.tot{color:var(--ink);font-weight:700;border-top:1px solid var(--line2)}
