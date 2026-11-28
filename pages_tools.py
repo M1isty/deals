@@ -10,13 +10,14 @@ ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT / "tools_data"
 
 
-def _v() -> str:
+def _v(name: str = "tools.js") -> str:
     import hashlib
-    f = ROOT / "docs" / "tools.js"
+    f = ROOT / "docs" / name
     return hashlib.md5(f.read_bytes()).hexdigest()[:8] if f.exists() else "0"
 
 
 V = _v()
+VC = _v("card.js")
 
 TOOLS = [
     # slug, 標籤, 標題, 說明, 小字, 按鈕, 背景色, 是否完成(檔案存在)
@@ -50,25 +51,25 @@ def hub_page(head, foot, T) -> str:
 def card_page(head, foot, T) -> str:
     rel = "../../"
     data = json.loads((DATA / "card.json").read_text(encoding="utf-8"))
-    opts = "".join(f'<option value="{c["id"]}">{c["icon"]} {e(c["name"])}</option>' for c in data["categories"])
     notes = "".join(f'<li><b>{e(c["name"])}</b>：{e(c["levelNote"])}。{e(c["how"])}。'
                     f'<a href="{e(c["link"])}" target="_blank" rel="noopener">官方說明 ↗</a></li>' for c in data["cards"])
-    return head("這筆刷哪張？｜省錢工具", rel, "比較 CUBE、Richart、Unicard 在不同通路的回饋") + f"""
+    return head("這筆刷哪張？｜省錢工具", rel, "搜尋商家，馬上比較 CUBE、Richart、Unicard 哪張回饋最高") + f"""
 <nav class="pager"><a class="pg" href="../">‹ {T("省錢工具", "Money Tools")}</a><span></span><span></span></nav>
-<section class="page-h"><span class="ttag">刷卡筆記</span><h1>{T("這筆刷哪張？", "Which card should I use?")}</h1>
-<p>{T("選消費通路、輸入金額，馬上比較三張權益切換卡能拿多少回饋、要切哪個方案。", "Pick a category and amount to compare rewards across three popular switchable cards.")}</p></section>
-<div class="calc">
-<label>{T("消費通路", "Category")}<select id="cat">{opts}</select></label>
-<label>{T("金額（元）", "Amount (NT$)")}<input id="amt" type="number" min="0" step="100" value="3000" inputmode="numeric"></label>
-<label class="chk"><input type="checkbox" id="lv2" checked> {T("已設定本行帳戶自動扣繳卡費（CUBE、Richart 升級、Unicard 基本 1%）", "Auto-pay set up with the issuing bank (higher tier)")}</label>
-</div>
-<div id="result" class="result"></div>
+<section class="khero"><small>{T("結帳前，告訴你", "Before you pay")}</small><h1>{T("刷哪張卡最划算", "Which card pays most")}</h1>
+<p>{T("搜尋商家・即時比較・最高回饋", "Search a store · compare · best reward")}</p>
+<div class="msearch"><input id="mq" type="search" autocomplete="off" placeholder="🔍 搜尋商家，例如：蝦皮、新光三越、Netflix" data-en-ph="🔍 Search a store">
+<div id="mlist" class="mlist" hidden></div></div></section>
+<div class="kpanel">
+<div class="kmeta"><h2 id="mtitle"></h2><small id="msub"></small></div>
+<div class="kopts"><div id="chips" class="kchips"><button type="button" class="on" data-p="card">{T("實體卡／Apple Pay", "Card / Apple Pay")}</button><button type="button" data-p="linepay">LINE Pay</button></div>
+<label class="kamt">{T("金額", "Amount")} $<input id="amt" type="number" min="0" step="100" value="3000" inputmode="numeric"></label></div>
+<label class="chk"><input type="checkbox" id="lv2" checked> {T("已設定本行帳戶自動扣繳卡費（CUBE、Richart 升級、Unicard 基本 1%）", "Auto-pay set up with the issuing bank")}</label>
+<div id="result" class="kresult"></div></div>
 <div class="fine"><h3>{T("計算說明", "Notes")}</h3><ul>{notes}
-<li>本頁依各銀行公告整理（{e(data["periods"])}），整理日 {e(data["updated"])}。各方案的「指定通路」清單很長，這裡以類別概略歸納，實際是否適用、排除項目與上限以銀行官網為準。</li>
-<li>回饋為點數（小樹點、台新 Point、玉山 e point，1 點約 1 元）。未計入各家限時加碼活動與新戶優惠。</li>
-<li>本工具僅供試算比較，不構成理財建議。</li></ul></div>
+<li>依各銀行公告整理（{e(data["periods"])}），整理日 {e(data["updated"])}。商家歸類是概略分類，實際是否適用、排除項目與上限以銀行官網為準。</li>
+<li>回饋為點數（小樹點、台新 Point、玉山 e point，1 點約 1 元），未計入限時加碼與新戶優惠。本工具僅供試算，不構成理財建議。</li></ul></div>
 <script>window.CARD_DATA = {json.dumps(data, ensure_ascii=False)};</script>
-<script src="{rel}tools.js?v={V}"></script>""" + foot(rel)
+<script src="{rel}card.js?v={VC}"></script>""" + foot(rel)
 
 
 def shopee_page(head, foot, T) -> str:

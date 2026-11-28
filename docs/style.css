@@ -275,3 +275,40 @@ section.tdeals{margin-top:34px}.tdeals h2 small{font-size:.8rem;color:var(--sub)
 .tdeal div{flex:1;min-width:0}.tdeal b{font-weight:500;font-size:.95rem}.tdeal p{margin:2px 0 0;font-size:.82rem;color:var(--sub)}
 .tdeal small{flex-shrink:0;color:var(--sub);font-size:.75rem}
 @media (max-width:560px){.tdeal{flex-wrap:wrap}.tdeal small{width:100%}}
+
+/* 這筆刷哪張（卡省風格） */
+.khero{background:linear-gradient(160deg,#1f2a5a,#2b3f8f);color:#fff;border-radius:22px;padding:26px 24px 22px;margin:8px 0 18px;max-width:760px;box-shadow:0 12px 30px -18px #1f2a5a}
+.khero small{opacity:.8;font-weight:700}.khero h1{font-size:2.3rem;margin:6px 0 2px;line-height:1.2}.khero p{margin:0 0 14px;opacity:.75;font-size:.9rem}
+.msearch{position:relative}
+.msearch input{width:100%;font:inherit;font-size:1rem;border:0;border-radius:14px;padding:12px 14px;background:#fff;color:#222}
+.mlist{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fff;color:#222;border-radius:14px;box-shadow:0 14px 34px -10px rgba(0,0,0,.4);z-index:15;max-height:330px;overflow:auto;padding:6px}
+.mi{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;font:inherit;text-align:left;padding:9px 10px;border-radius:10px;cursor:pointer;color:#222}
+.mi:hover{background:#eef2ff}.mi b{font-weight:700}.mi small{margin-left:auto;color:#777;font-size:.75rem}
+.kpanel{max-width:760px;background:var(--paper);border-radius:22px;padding:20px;border:1.5px solid var(--line2)}
+.kmeta h2{margin:0;font-size:1.6rem}.kmeta small{color:var(--sub)}
+.kopts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:14px 0 6px}
+.kchips{display:flex;background:var(--line);border-radius:12px;padding:3px}
+.kchips button{font:inherit;font-size:.88rem;font-weight:700;border:0;background:none;color:var(--sub);padding:7px 14px;border-radius:10px;cursor:pointer}
+.kchips button.on{background:var(--paper);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.kamt{font-weight:700;font-size:.9rem}.kamt input{width:110px;font:inherit;border:1.5px solid var(--line2);border-radius:10px;padding:6px 8px;background:var(--bg);color:var(--ink)}
+.kpanel .chk{display:flex;gap:6px;align-items:flex-start;font-size:.8rem;color:var(--sub)}
+.kresult{display:grid;gap:12px;margin-top:14px}
+.kc{border:1.5px solid var(--line2);border-radius:16px;padding:14px 16px;background:var(--paper)}
+.kc.best{border:2.5px solid #3b5bdb;background:linear-gradient(180deg,#eef2ff,var(--paper) 70%)}
+@media (prefers-color-scheme:dark){.kc.best{background:linear-gradient(180deg,#1f2a5a,var(--paper) 70%)}}
+.kbadge{display:inline-block;background:#3b5bdb;color:#fff;font-weight:700;font-size:.8rem;border-radius:8px;padding:2px 10px;margin-bottom:8px}
+.khead{display:flex;align-items:center;gap:10px}.khead b{font-size:1.1rem}
+.sw{display:inline-block;width:42px;height:28px;border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.3)}
+.kr-mini{margin-left:auto;font-weight:700;color:#2f9e44;font-size:1.1rem}
+.kpay{display:flex;gap:6px;margin:10px 0 2px}.kpay span{font-size:.78rem;border:1.5px solid var(--line2);border-radius:999px;padding:1px 10px;background:var(--paper)}
+.kmain{display:flex;align-items:center;gap:12px;margin:6px 0}
+.kc:not(.best) .kmain{margin:4px 0 0}
+.kpct{font-size:3rem;font-weight:800;color:#2f9e44;line-height:1;font-family:system-ui,sans-serif}
+.kc:not(.best) .kpct{display:none}
+.kmain div{display:flex;flex-direction:column}.kmain small{color:var(--sub);font-size:.8rem}
+.kc:not(.best) .kmain div b{display:none}
+.kpts{margin-left:auto;font-weight:700;color:var(--accent)}
+.kc details{margin-top:8px;border-top:1px dashed var(--line2);padding-top:6px}
+.kc summary{cursor:pointer;font-weight:700;font-size:.9rem}
+.bd-row{display:flex;justify-content:space-between;font-size:.86rem;padding:3px 0;color:var(--sub)}.bd-row.tot{color:var(--ink);font-weight:700;border-top:1px solid var(--line2)}
+@media (max-width:560px){.khero h1{font-size:1.8rem}.kpct{font-size:2.4rem}}

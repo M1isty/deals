@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb066"/><stop offset=".55" stop-color="#ff7a45"/><stop offset="1" stop-color="#e4572e"/></linearGradient>
+  <radialGradient id="glow" cx=".3" cy=".22" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="pig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd3dc"/><stop offset="1" stop-color="#ff9fb4"/></linearGradient>
+  <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3a8"/><stop offset=".5" stop-color="#ffd43b"/><stop offset="1" stop-color="#f59f00"/></linearGradient>
+ </defs>
+ <rect width="1024" height="1024" fill="url(#bg)"/>
+ <rect width="1024" height="1024" fill="url(#glow)"/>
+ <g fill="#fff" opacity=".9"><path d="M206 214 l14 34 34 14 -34 14 -14 34 -14 -34 -34 -14 34 -14z"/><path d="M820 300 l10 24 24 10 -24 10 -10 24 -10 -24 -24 -10 24 -10z"/><circle cx="168" cy="420" r="10"/></g>
+ <ellipse cx="520" cy="842" rx="290" ry="34" fill="#a83a17" opacity=".35"/>
+ <!-- coin -->
+ <g transform="translate(512 238) rotate(-12)">
+  <ellipse rx="104" ry="104" fill="#b26a00"/><ellipse rx="96" ry="96" cy="-8" fill="url(#coin)" stroke="#7a3b2e" stroke-width="14"/>
+  <text y="30" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="120" fill="#7a3b2e">$</text>
+ </g>
+ <!-- legs -->
+ <g fill="#ff8fa6" stroke="#7a3b2e" stroke-width="20" stroke-linejoin="round"><rect x="318" y="700" width="88" height="120" rx="30"/><rect x="590" y="700" width="88" height="120" rx="30"/></g>
+ <!-- ears -->
+ <path d="M318 430 L292 300 L420 372Z" fill="#ff8fa6" stroke="#7a3b2e" stroke-width="22" stroke-linejoin="round"/>
+ <path d="M612 372 L718 292 L716 424Z" fill="#ff8fa6" stroke="#7a3b2e" stroke-width="22" stroke-linejoin="round"/>
+ <!-- tail -->
+ <path d="M196 560 q-60 -10 -40 -60 q20 -40 60 -10" fill="none" stroke="#7a3b2e" stroke-width="20" stroke-linecap="round"/>
+ <!-- body -->
+ <ellipse cx="498" cy="575" rx="300" ry="215" fill="url(#pig)" stroke="#7a3b2e" stroke-width="24"/>
+ <ellipse cx="420" cy="480" rx="120" ry="52" fill="#fff" opacity=".45"/>
+ <!-- slot -->
+ <rect x="436" y="376" width="124" height="26" rx="13" fill="#7a3b2e"/>
+ <!-- snout -->
+ <ellipse cx="790" cy="590" rx="78" ry="66" fill="#ff8fa6" stroke="#7a3b2e" stroke-width="22"/>
+ <ellipse cx="768" cy="590" rx="11" ry="15" fill="#7a3b2e"/><ellipse cx="812" cy="590" rx="11" ry="15" fill="#7a3b2e"/>
+ <!-- eye & blush -->
+ <circle cx="660" cy="508" r="22" fill="#7a3b2e"/><circle cx="667" cy="500" r="7" fill="#fff"/>
+ <ellipse cx="650" cy="590" rx="36" ry="20" fill="#ff6b8a" opacity=".55"/>
+</svg>

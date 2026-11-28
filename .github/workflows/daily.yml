@@ -12,6 +12,7 @@ on:
       - "docs/style.css"
       - "docs/app.js"
       - "docs/tools.js"
+      - "docs/card.js"
       - "tools_data/**"
       - "pages_*.py"
       - ".github/workflows/**"

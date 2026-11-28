@@ -2,38 +2,480 @@
  "updated": "2026-11-28",
  "periods": "CUBE：2026/1/1–12/31；Richart：2026/7/1–2027/3/31；Unicard：2026/7/1–12/31",
  "cards": [
-  {"id": "cube", "name": "國泰世華 CUBE", "link": "https://www.cathaybk.com.tw/cathaybk/personal/credit-card/cards/intro/cube/",
+  {
+   "id": "cube",
+   "name": "國泰世華 CUBE",
+   "link": "https://www.cathaybk.com.tw/cathaybk/personal/credit-card/cards/intro/cube/",
    "how": "CUBE App 每天可切換一次權益方案",
-   "levelNote": "Level 1 持卡即享 2%；Level 2 用 CUBE App 繳卡費或設定自動扣繳享 3%；Level 3 財富管理貴賓 3.3%"},
-  {"id": "richart", "name": "台新 Richart", "link": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/",
+   "levelNote": "Level 1 持卡即享 2%；Level 2 用 CUBE App 繳卡費或設定自動扣繳享 3%；Level 3 財富管理貴賓 3.3%",
+   "color": "#1b998b"
+  },
+  {
+   "id": "richart",
+   "name": "台新 Richart",
+   "link": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/",
    "how": "Richart Life App 切換「刷」方案",
-   "levelNote": "Level 1 指定消費 1.3%；Level 2 設定台新帳戶自動扣繳卡費後 3.3%（Pay著刷最高 3.8%）"},
-  {"id": "unicard", "name": "玉山 Unicard", "link": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard",
+   "levelNote": "Level 1 指定消費 1.3%；Level 2 設定台新帳戶自動扣繳卡費後 3.3%（Pay著刷最高 3.8%）",
+   "color": "#e03131"
+  },
+  {
+   "id": "unicard",
+   "name": "玉山 Unicard",
+   "link": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard",
    "how": "玉山 Wallet 切換簡單選／任意選／UP選",
-   "levelNote": "基本 1% 需帳單 e 化＋玉山帳戶自動扣繳（只有 e 化為 0.3%）；百大加碼：簡單選 +2%（月上限 1,000 點）、UP選 +3.5%（月上限 5,000 點，需達任務或每月 149 點訂閱）"}
+   "levelNote": "基本 1% 需帳單 e 化＋玉山帳戶自動扣繳（只有 e 化為 0.3%）；百大加碼：簡單選 +2%（月上限 1,000 點）、UP選 +3.5%（月上限 5,000 點，需達任務或每月 149 點訂閱）",
+   "color": "#7048e8"
+  }
  ],
  "categories": [
-  {"id": "online", "name": "網購（蝦皮、momo、PChome、酷澎）", "icon": "🛒",
-   "rates": {"cube": {"plan": "玩數位", "l1": 2, "l2": 3}, "richart": {"plan": "數趣刷", "l1": 1.3, "l2": 3.3}, "unicard": {"plan": "百大指定", "bonus": true}}},
-  {"id": "digital", "name": "影音／AI 訂閱（Netflix、Spotify、ChatGPT、Claude）", "icon": "🎬",
-   "rates": {"cube": {"plan": "玩數位", "l1": 2, "l2": 3}, "richart": {"plan": "數趣刷", "l1": 1.3, "l2": 3.3}, "unicard": {"plan": "一般消費", "bonus": false}}},
-  {"id": "food", "name": "餐廳／外送", "icon": "🍜",
-   "rates": {"cube": {"plan": "樂饗購", "l1": 2, "l2": 3}, "richart": {"plan": "好饗刷", "l1": 1.3, "l2": 3.3}, "unicard": {"plan": "百大指定（部分餐飲、Uber Eats）", "bonus": true}}},
-  {"id": "dept", "name": "百貨公司", "icon": "🏬",
-   "rates": {"cube": {"plan": "樂饗購", "l1": 2, "l2": 3}, "richart": {"plan": "大筆刷", "l1": 1.3, "l2": 3.3}, "unicard": {"plan": "百大指定（新光三越、遠東百貨等）", "bonus": true}}},
-  {"id": "daily", "name": "超商／量販／藥妝（全聯、家樂福、LOPIA）", "icon": "🧺",
-   "rates": {"cube": {"plan": "集精選（指定通路）", "l1": 2, "l2": 2}, "richart": {"plan": "天天刷", "l1": 1.3, "l2": 3.3}, "unicard": {"plan": "百大指定（家樂福等）", "bonus": true}}},
-  {"id": "linepay", "name": "LINE Pay 付款", "icon": "💚",
-   "rates": {"cube": {"plan": "一般消費", "l1": 0.3, "l2": 0.3}, "richart": {"plan": "Pay著刷", "l1": 1.3, "l2": 2.3}, "unicard": {"plan": "百大指定（行動支付）", "bonus": true}}},
-  {"id": "taiwanpay", "name": "台新Pay／台灣Pay（TWQR）", "icon": "📱",
-   "rates": {"cube": {"plan": "一般消費", "l1": 0.3, "l2": 0.3}, "richart": {"plan": "Pay著刷", "l1": 1.3, "l2": 3.8}, "unicard": {"plan": "一般消費", "bonus": false}}},
-  {"id": "travel", "name": "機票／旅行社／訂房", "icon": "✈️",
-   "rates": {"cube": {"plan": "趣旅行", "l1": 2, "l2": 3}, "richart": {"plan": "玩旅刷", "l1": 1.3, "l2": 3.3}, "unicard": {"plan": "百大指定（航空、旅遊平台）", "bonus": true}}},
-  {"id": "overseas", "name": "海外實體消費", "icon": "🌏",
-   "rates": {"cube": {"plan": "趣旅行", "l1": 2, "l2": 3}, "richart": {"plan": "玩旅刷", "l1": 1.3, "l2": 3.3}, "unicard": {"plan": "一般消費", "bonus": false}}},
-  {"id": "fuel", "name": "加油", "icon": "⛽",
-   "rates": {"cube": {"plan": "台塑家（台塑石油）", "l1": 2, "l2": 2}, "richart": {"plan": "一般消費", "l1": 0.3, "l2": 0.3}, "unicard": {"plan": "百大指定（加油）", "bonus": true}}},
-  {"id": "general", "name": "其他一般消費", "icon": "💳",
-   "rates": {"cube": {"plan": "一般消費（或固定回饋方案 1.2%）", "l1": 0.3, "l2": 0.3}, "richart": {"plan": "一般消費（假日刷：假日 2%）", "l1": 0.3, "l2": 0.3}, "unicard": {"plan": "一般消費", "bonus": false}}}
+  {
+   "id": "online",
+   "name": "網購（蝦皮、momo、PChome、酷澎）",
+   "icon": "🛒",
+   "rates": {
+    "cube": {
+     "plan": "玩數位",
+     "l1": 2,
+     "l2": 3
+    },
+    "richart": {
+     "plan": "數趣刷",
+     "l1": 1.3,
+     "l2": 3.3
+    },
+    "unicard": {
+     "plan": "百大指定",
+     "bonus": true
+    }
+   }
+  },
+  {
+   "id": "digital",
+   "name": "影音／AI 訂閱（Netflix、Spotify、ChatGPT、Claude）",
+   "icon": "🎬",
+   "rates": {
+    "cube": {
+     "plan": "玩數位",
+     "l1": 2,
+     "l2": 3
+    },
+    "richart": {
+     "plan": "數趣刷",
+     "l1": 1.3,
+     "l2": 3.3
+    },
+    "unicard": {
+     "plan": "一般消費",
+     "bonus": false
+    }
+   }
+  },
+  {
+   "id": "food",
+   "name": "餐廳／外送",
+   "icon": "🍜",
+   "rates": {
+    "cube": {
+     "plan": "樂饗購",
+     "l1": 2,
+     "l2": 3
+    },
+    "richart": {
+     "plan": "好饗刷",
+     "l1": 1.3,
+     "l2": 3.3
+    },
+    "unicard": {
+     "plan": "百大指定（部分餐飲、Uber Eats）",
+     "bonus": true
+    }
+   }
+  },
+  {
+   "id": "dept",
+   "name": "百貨公司",
+   "icon": "🏬",
+   "rates": {
+    "cube": {
+     "plan": "樂饗購",
+     "l1": 2,
+     "l2": 3
+    },
+    "richart": {
+     "plan": "大筆刷",
+     "l1": 1.3,
+     "l2": 3.3
+    },
+    "unicard": {
+     "plan": "百大指定（新光三越、遠東百貨等）",
+     "bonus": true
+    }
+   }
+  },
+  {
+   "id": "daily",
+   "name": "超商／量販／藥妝（全聯、家樂福、LOPIA）",
+   "icon": "🧺",
+   "rates": {
+    "cube": {
+     "plan": "集精選（指定通路）",
+     "l1": 2,
+     "l2": 2
+    },
+    "richart": {
+     "plan": "天天刷",
+     "l1": 1.3,
+     "l2": 3.3
+    },
+    "unicard": {
+     "plan": "百大指定（家樂福等）",
+     "bonus": true
+    }
+   }
+  },
+  {
+   "id": "linepay",
+   "name": "LINE Pay 付款",
+   "icon": "💚",
+   "rates": {
+    "cube": {
+     "plan": "一般消費",
+     "l1": 0.3,
+     "l2": 0.3
+    },
+    "richart": {
+     "plan": "Pay著刷",
+     "l1": 1.3,
+     "l2": 2.3
+    },
+    "unicard": {
+     "plan": "百大指定（行動支付）",
+     "bonus": true
+    }
+   }
+  },
+  {
+   "id": "taiwanpay",
+   "name": "台新Pay／台灣Pay（TWQR）",
+   "icon": "📱",
+   "rates": {
+    "cube": {
+     "plan": "一般消費",
+     "l1": 0.3,
+     "l2": 0.3
+    },
+    "richart": {
+     "plan": "Pay著刷",
+     "l1": 1.3,
+     "l2": 3.8
+    },
+    "unicard": {
+     "plan": "一般消費",
+     "bonus": false
+    }
+   }
+  },
+  {
+   "id": "travel",
+   "name": "機票／旅行社／訂房",
+   "icon": "✈️",
+   "rates": {
+    "cube": {
+     "plan": "趣旅行",
+     "l1": 2,
+     "l2": 3
+    },
+    "richart": {
+     "plan": "玩旅刷",
+     "l1": 1.3,
+     "l2": 3.3
+    },
+    "unicard": {
+     "plan": "百大指定（航空、旅遊平台）",
+     "bonus": true
+    }
+   }
+  },
+  {
+   "id": "overseas",
+   "name": "海外實體消費",
+   "icon": "🌏",
+   "rates": {
+    "cube": {
+     "plan": "趣旅行",
+     "l1": 2,
+     "l2": 3
+    },
+    "richart": {
+     "plan": "玩旅刷",
+     "l1": 1.3,
+     "l2": 3.3
+    },
+    "unicard": {
+     "plan": "一般消費",
+     "bonus": false
+    }
+   }
+  },
+  {
+   "id": "fuel",
+   "name": "加油",
+   "icon": "⛽",
+   "rates": {
+    "cube": {
+     "plan": "台塑家（台塑石油）",
+     "l1": 2,
+     "l2": 2
+    },
+    "richart": {
+     "plan": "一般消費",
+     "l1": 0.3,
+     "l2": 0.3
+    },
+    "unicard": {
+     "plan": "百大指定（加油）",
+     "bonus": true
+    }
+   }
+  },
+  {
+   "id": "general",
+   "name": "其他一般消費",
+   "icon": "💳",
+   "rates": {
+    "cube": {
+     "plan": "一般消費（或固定回饋方案 1.2%）",
+     "l1": 0.3,
+     "l2": 0.3
+    },
+    "richart": {
+     "plan": "一般消費（假日刷：假日 2%）",
+     "l1": 0.3,
+     "l2": 0.3
+    },
+    "unicard": {
+     "plan": "一般消費",
+     "bonus": false
+    }
+   }
+  }
+ ],
+ "merchants": [
+  {
+   "n": "蝦皮購物",
+   "c": "online"
+  },
+  {
+   "n": "momo購物網",
+   "c": "online"
+  },
+  {
+   "n": "PChome 24h",
+   "c": "online"
+  },
+  {
+   "n": "酷澎 Coupang",
+   "c": "online"
+  },
+  {
+   "n": "淘寶",
+   "c": "online"
+  },
+  {
+   "n": "Netflix",
+   "c": "digital"
+  },
+  {
+   "n": "Disney+",
+   "c": "digital"
+  },
+  {
+   "n": "Spotify",
+   "c": "digital"
+  },
+  {
+   "n": "YouTube Premium",
+   "c": "digital"
+  },
+  {
+   "n": "ChatGPT",
+   "c": "digital"
+  },
+  {
+   "n": "Claude",
+   "c": "digital"
+  },
+  {
+   "n": "Canva",
+   "c": "digital"
+  },
+  {
+   "n": "Notion",
+   "c": "digital"
+  },
+  {
+   "n": "Apple 媒體服務",
+   "c": "digital"
+  },
+  {
+   "n": "Google Play",
+   "c": "digital"
+  },
+  {
+   "n": "foodpanda",
+   "c": "food"
+  },
+  {
+   "n": "Uber Eats",
+   "c": "food"
+  },
+  {
+   "n": "王品集團",
+   "c": "food"
+  },
+  {
+   "n": "饗賓集團",
+   "c": "food"
+  },
+  {
+   "n": "麥當勞",
+   "c": "food"
+  },
+  {
+   "n": "星巴克",
+   "c": "food"
+  },
+  {
+   "n": "路易莎",
+   "c": "food"
+  },
+  {
+   "n": "新光三越",
+   "c": "dept"
+  },
+  {
+   "n": "遠東百貨",
+   "c": "dept"
+  },
+  {
+   "n": "SOGO",
+   "c": "dept"
+  },
+  {
+   "n": "微風廣場",
+   "c": "dept"
+  },
+  {
+   "n": "LaLaport",
+   "c": "dept"
+  },
+  {
+   "n": "統一時代百貨",
+   "c": "dept"
+  },
+  {
+   "n": "全聯",
+   "c": "daily"
+  },
+  {
+   "n": "家樂福",
+   "c": "daily"
+  },
+  {
+   "n": "LOPIA",
+   "c": "daily"
+  },
+  {
+   "n": "唐吉軻德",
+   "c": "daily"
+  },
+  {
+   "n": "屈臣氏",
+   "c": "daily"
+  },
+  {
+   "n": "康是美",
+   "c": "daily"
+  },
+  {
+   "n": "7-ELEVEN",
+   "c": "daily"
+  },
+  {
+   "n": "全家",
+   "c": "daily"
+  },
+  {
+   "n": "中華航空",
+   "c": "travel"
+  },
+  {
+   "n": "長榮航空",
+   "c": "travel"
+  },
+  {
+   "n": "星宇航空",
+   "c": "travel"
+  },
+  {
+   "n": "台灣虎航",
+   "c": "travel"
+  },
+  {
+   "n": "KKday",
+   "c": "travel"
+  },
+  {
+   "n": "Klook",
+   "c": "travel"
+  },
+  {
+   "n": "Agoda",
+   "c": "travel"
+  },
+  {
+   "n": "Booking.com",
+   "c": "travel"
+  },
+  {
+   "n": "雄獅旅遊",
+   "c": "travel"
+  },
+  {
+   "n": "可樂旅遊",
+   "c": "travel"
+  },
+  {
+   "n": "日本實體消費",
+   "c": "overseas"
+  },
+  {
+   "n": "韓國實體消費",
+   "c": "overseas"
+  },
+  {
+   "n": "泰國實體消費",
+   "c": "overseas"
+  },
+  {
+   "n": "台塑石油",
+   "c": "fuel"
+  },
+  {
+   "n": "中油",
+   "c": "fuel"
+  },
+  {
+   "n": "LINE Pay 付款",
+   "c": "linepay"
+  },
+  {
+   "n": "台灣Pay／TWQR",
+   "c": "taiwanpay"
+  },
+  {
+   "n": "其他一般消費",
+   "c": "general"
+  }
  ]
 }

@@ -90,7 +90,14 @@ def head(title: str, rel: str, desc: str = "") -> str:
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{rel}style.css?v={V}">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐷</text></svg>">
+<link rel="icon" type="image/png" href="{rel}favicon-64.png">
+<link rel="apple-touch-icon" href="{rel}apple-touch-icon.png">
+<link rel="manifest" href="{rel}manifest.webmanifest">
+<meta name="theme-color" content="#ff7a45">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="好康懶人包">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{rel}feed.xml">
 </head><body>
 <header class="site"><div class="wrap">
