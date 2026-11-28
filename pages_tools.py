@@ -98,14 +98,14 @@ def pass_page(head, foot, T) -> str:
     rel = "../../"
     data = json.loads((DATA / "pass.json").read_text(encoding="utf-8"))
     opts = "".join(f'<option value="{x["id"]}">{e(x["city"])}｜{e(x["name"])}</option>' for x in data["passes"])
-    return head("旅行 Pass 試算｜省錢工具", rel, "大阪周遊卡、釜山 Pass 划不划算？勾選景點馬上算") + f"""
+    return head("旅行 Pass 試算｜省錢工具", rel, "大阪周遊卡、東京地鐵通票、釜山 Pass 划不划算？馬上算") + f"""
 <nav class="pager"><a class="pg" href="../">‹ {T("省錢工具", "Money Tools")}</a><span></span><span></span></nav>
 <section class="page-h"><span class="ttag">旅行算帳</span><h1>{T("旅行 Pass，買了真的有省嗎？", "Is the city pass worth it?")}</h1>
 <p>{T("選票券、勾選你真的會去的景點，跟原價門票加總比一比。", "Pick a pass and tick the attractions you will actually visit.")}</p></section>
 <div class="calc">
 <label>{T("票券", "Pass")}<select id="ps">{opts}</select></label>
 <label>{T("匯率（1 外幣＝台幣）", "FX rate to NT$")}<input id="fx" type="number" step="0.001" min="0"></label>
-<label id="trw" class="full">{T("不買卡的話，當天交通費（外幣）", "Transport cost without the pass")}<input id="tr" type="number" min="0" step="10" value="800"></label>
+<label id="trw" class="full">{T("不買票的話，交通費（外幣）", "Transport cost without the pass")}<input id="tr" type="number" min="0" step="10" value="800"></label>
 </div>
 <p id="pnote" class="note"></p>
 <div id="att" class="att"></div>

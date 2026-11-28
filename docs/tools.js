@@ -42,7 +42,7 @@
   function draw() {
     var p = cur(); fx.value = p.rate; note.textContent = p.note;
     trw.style.display = p.transport ? '' : 'none';
-    att.innerHTML = list(p).map(function (a, i) {
+    att.innerHTML = p.transportOnly ? '<p class="note">這張是交通票，輸入不買票的話這段期間地鐵要花多少，就能算划不划算。</p>' : list(p).map(function (a, i) {
       return '<label class="ai"><input type="checkbox" data-i="' + i + '"><span>' + a.n +
         (a.z ? ' <em class="z z' + a.z + '">' + a.z + ' 區</em>' : '') + '</span><b>' + sym(p) + n(a.p) + '</b></label>';
     }).join('');
@@ -66,7 +66,7 @@
       '<small>已勾選 ' + picked.length + ' 個，這張票只能用 ' + (p.pickA + p.pickB) + ' 個（A 區 ' + p.pickA + '、B 區 ' + p.pickB + '），只計原價最高的組合。</small>' : '';
     res.innerHTML = '<div class="prow"><span>原價合計' + (p.transport ? '（含交通）' : '') + '</span><b>' + s + n(total) + '</b></div>' +
       '<div class="prow"><span>票券價格</span><b>' + s + n(p.price) + '</b></div>' +
-      '<div class="verdict">' + (picked.length ? verdict : '勾選你要去的景點') + '</div>' + extra;
+      '<div class="verdict">' + (picked.length || p.transportOnly ? verdict : '勾選你要去的景點') + '</div>' + extra;
   }
   ps.addEventListener('change', draw); att.addEventListener('change', calc);
   [fx, tr].forEach(function (el) { el.addEventListener('input', calc); });

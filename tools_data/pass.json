@@ -1,41 +1,234 @@
 {
  "updated": "2026-11-28",
  "passes": [
-  {"id": "osaka1", "city": "大阪", "name": "大阪周遊卡 1 日券", "currency": "JPY", "rate": 0.21, "price": 3500,
-   "type": "all", "transport": true,
+  {
+   "id": "osaka1",
+   "city": "大阪",
+   "name": "大阪周遊卡 1 日券",
+   "currency": "JPY",
+   "rate": 0.21,
+   "price": 3500,
+   "type": "all",
+   "transport": true,
    "note": "2026 年 3 月起 1 日券 ¥3,500；可無限搭乘 Osaka Metro 與大阪市營巴士。梅田空中庭園限 15:00 前入場才免費。",
    "attractions": [
-    {"n": "梅田藍天大廈 空中庭園展望台", "p": 2000},
-    {"n": "道頓堀水上觀光船", "p": 2000},
-    {"n": "帆船型觀光船 聖瑪麗亞號", "p": 2300},
-    {"n": "通天閣 常設展望台", "p": 1500},
-    {"n": "大阪城天守閣", "p": 1200},
-    {"n": "HEP FIVE 摩天輪", "p": 1000},
-    {"n": "天保山大摩天輪", "p": 900},
-    {"n": "大阪生活今昔館", "p": 600},
-    {"n": "天王寺動物園", "p": 500}
-   ]},
-  {"id": "busan24", "city": "釜山", "name": "Visit Busan Pass 24 小時", "currency": "KRW", "rate": 0.023, "price": 55000, "type": "all",
-   "note": "首次使用起 24 小時內，紫色 A 區與藍色 B 區景點各可免費使用一次。天空膠囊列車不包含在內。", "attractions": "busan"},
-  {"id": "busan48", "city": "釜山", "name": "Visit Busan Pass 48 小時", "currency": "KRW", "rate": 0.023, "price": 85000, "type": "all",
-   "note": "首次使用起 48 小時內，A、B 區景點各可免費使用一次。", "attractions": "busan"},
-  {"id": "busanbig3", "city": "釜山", "name": "Visit Busan Pass BIG3", "currency": "KRW", "rate": 0.023, "price": 45000, "type": "pick", "pickA": 1, "pickB": 2,
-   "note": "可選 1 個紫色 A 區＋2 個藍色 B 區景點，首次使用起 180 天有效。系統自動挑原價最高的組合計算。", "attractions": "busan"},
-  {"id": "busanbig5", "city": "釜山", "name": "Visit Busan Pass BIG5", "currency": "KRW", "rate": 0.023, "price": 65000, "type": "pick", "pickA": 2, "pickB": 3,
-   "note": "可選 2 個紫色 A 區＋3 個藍色 B 區景點，首次使用起 180 天有效。系統自動挑原價最高的組合計算。", "attractions": "busan"}
+    {
+     "n": "梅田藍天大廈 空中庭園展望台",
+     "p": 2000
+    },
+    {
+     "n": "道頓堀水上觀光船",
+     "p": 2000
+    },
+    {
+     "n": "帆船型觀光船 聖瑪麗亞號",
+     "p": 2300
+    },
+    {
+     "n": "通天閣 常設展望台",
+     "p": 1500
+    },
+    {
+     "n": "大阪城天守閣",
+     "p": 1200
+    },
+    {
+     "n": "HEP FIVE 摩天輪",
+     "p": 1000
+    },
+    {
+     "n": "天保山大摩天輪",
+     "p": 900
+    },
+    {
+     "n": "大阪生活今昔館",
+     "p": 600
+    },
+    {
+     "n": "天王寺動物園",
+     "p": 500
+    }
+   ]
+  },
+  {
+   "id": "tokyo24",
+   "city": "東京",
+   "name": "Tokyo Subway Ticket 24 小時",
+   "currency": "JPY",
+   "rate": 0.21,
+   "price": 1000,
+   "type": "all",
+   "transport": true,
+   "transportOnly": true,
+   "note": "東京 Metro＋都營地鐵 24 小時內無限搭（2026/3/14 起 ¥1,000）。官方說明平均每 24 小時搭 6 次以上就划算。JR 線不能用。",
+   "attractions": []
+  },
+  {
+   "id": "tokyo48",
+   "city": "東京",
+   "name": "Tokyo Subway Ticket 48 小時",
+   "currency": "JPY",
+   "rate": 0.21,
+   "price": 1500,
+   "type": "all",
+   "transport": true,
+   "transportOnly": true,
+   "note": "東京 Metro＋都營地鐵 48 小時內無限搭（2026/3/14 起 ¥1,500）。官方說明平均每 24 小時搭 5 次以上就划算。JR 線不能用。",
+   "attractions": []
+  },
+  {
+   "id": "tokyo72",
+   "city": "東京",
+   "name": "Tokyo Subway Ticket 72 小時",
+   "currency": "JPY",
+   "rate": 0.21,
+   "price": 2000,
+   "type": "all",
+   "transport": true,
+   "transportOnly": true,
+   "note": "東京 Metro＋都營地鐵 72 小時內無限搭（2026/3/14 起 ¥2,000）。官方說明平均每 24 小時搭 4 次以上就划算。JR 線不能用。",
+   "attractions": []
+  },
+  {
+   "id": "hokkaido5",
+   "city": "北海道",
+   "name": "JR 北海道鐵路周遊券 5 日",
+   "currency": "JPY",
+   "rate": 0.21,
+   "price": 22000,
+   "type": "all",
+   "transport": true,
+   "transportOnly": true,
+   "note": "連續 5 天無限搭 JR 北海道（含特急，新幹線除外）。參考單程：新千歲機場→札幌 ¥1,230、札幌→小樽 ¥800、札幌→函館 ¥9,770、札幌→登別 ¥4,890、札幌→帶廣 ¥8,120。把這幾天要搭的段數加總填入下方。",
+   "attractions": []
+  },
+  {
+   "id": "hokkaido7",
+   "city": "北海道",
+   "name": "JR 北海道鐵路周遊券 7 日",
+   "currency": "JPY",
+   "rate": 0.21,
+   "price": 28000,
+   "type": "all",
+   "transport": true,
+   "transportOnly": true,
+   "note": "連續 7 天無限搭 JR 北海道（含特急，新幹線除外）。參考單程：新千歲機場→札幌 ¥1,230、札幌→小樽 ¥800、札幌→函館 ¥9,770、札幌→登別 ¥4,890、札幌→帶廣 ¥8,120。把這幾天要搭的段數加總填入下方。",
+   "attractions": []
+  },
+  {
+   "id": "hokkaido10",
+   "city": "北海道",
+   "name": "JR 北海道鐵路周遊券 10 日",
+   "currency": "JPY",
+   "rate": 0.21,
+   "price": 37000,
+   "type": "all",
+   "transport": true,
+   "transportOnly": true,
+   "note": "連續 10 天無限搭 JR 北海道（含特急，新幹線除外）。參考單程：新千歲機場→札幌 ¥1,230、札幌→小樽 ¥800、札幌→函館 ¥9,770、札幌→登別 ¥4,890、札幌→帶廣 ¥8,120。把這幾天要搭的段數加總填入下方。",
+   "attractions": []
+  },
+  {
+   "id": "busan24",
+   "city": "釜山",
+   "name": "Visit Busan Pass 24 小時",
+   "currency": "KRW",
+   "rate": 0.023,
+   "price": 55000,
+   "type": "all",
+   "note": "首次使用起 24 小時內，紫色 A 區與藍色 B 區景點各可免費使用一次。天空膠囊列車不包含在內。",
+   "attractions": "busan"
+  },
+  {
+   "id": "busan48",
+   "city": "釜山",
+   "name": "Visit Busan Pass 48 小時",
+   "currency": "KRW",
+   "rate": 0.023,
+   "price": 85000,
+   "type": "all",
+   "note": "首次使用起 48 小時內，A、B 區景點各可免費使用一次。",
+   "attractions": "busan"
+  },
+  {
+   "id": "busanbig3",
+   "city": "釜山",
+   "name": "Visit Busan Pass BIG3",
+   "currency": "KRW",
+   "rate": 0.023,
+   "price": 45000,
+   "type": "pick",
+   "pickA": 1,
+   "pickB": 2,
+   "note": "可選 1 個紫色 A 區＋2 個藍色 B 區景點，首次使用起 180 天有效。系統自動挑原價最高的組合計算。",
+   "attractions": "busan"
+  },
+  {
+   "id": "busanbig5",
+   "city": "釜山",
+   "name": "Visit Busan Pass BIG5",
+   "currency": "KRW",
+   "rate": 0.023,
+   "price": 65000,
+   "type": "pick",
+   "pickA": 2,
+   "pickB": 3,
+   "note": "可選 2 個紫色 A 區＋3 個藍色 B 區景點，首次使用起 180 天有效。系統自動挑原價最高的組合計算。",
+   "attractions": "busan"
+  }
  ],
  "sets": {
   "busan": [
-   {"n": "釜山樂天世界", "p": 47000, "z": "A"},
-   {"n": "鑽石灣遊艇", "p": 40000, "z": "A"},
-   {"n": "Club D Oasis 汗蒸幕水上樂園", "p": 30000, "z": "A"},
-   {"n": "Hotel Aqua Palace Spa & Sauna", "p": 30000, "z": "A"},
-   {"n": "Skyline Luge 斜坡滑車", "p": 28000, "z": "A"},
-   {"n": "釜山 X the SKY 展望台", "p": 27000, "z": "A"},
-   {"n": "新世界 Spa Land 汗蒸幕", "p": 23000, "z": "A"},
-   {"n": "釜山觀光旅遊巴士", "p": 20000, "z": "A"},
-   {"n": "松島海上纜車", "p": 22000, "z": "B"},
-   {"n": "海雲台藍線公園 海岸列車", "p": 16000, "z": "B"}
+   {
+    "n": "釜山樂天世界",
+    "p": 47000,
+    "z": "A"
+   },
+   {
+    "n": "鑽石灣遊艇",
+    "p": 40000,
+    "z": "A"
+   },
+   {
+    "n": "Club D Oasis 汗蒸幕水上樂園",
+    "p": 30000,
+    "z": "A"
+   },
+   {
+    "n": "Hotel Aqua Palace Spa & Sauna",
+    "p": 30000,
+    "z": "A"
+   },
+   {
+    "n": "Skyline Luge 斜坡滑車",
+    "p": 28000,
+    "z": "A"
+   },
+   {
+    "n": "釜山 X the SKY 展望台",
+    "p": 27000,
+    "z": "A"
+   },
+   {
+    "n": "新世界 Spa Land 汗蒸幕",
+    "p": 23000,
+    "z": "A"
+   },
+   {
+    "n": "釜山觀光旅遊巴士",
+    "p": 20000,
+    "z": "A"
+   },
+   {
+    "n": "松島海上纜車",
+    "p": 22000,
+    "z": "B"
+   },
+   {
+    "n": "海雲台藍線公園 海岸列車",
+    "p": 16000,
+    "z": "B"
+   }
   ]
  }
 }
