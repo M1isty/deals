@@ -44,6 +44,20 @@ ART = {
 <g stroke="#3f2a22" stroke-width="2.5"><path d="M140 118 L160 30 L180 118Z" fill="#ffd43b"/><rect x="128" y="112" width="64" height="14" fill="#fff"/>
 <path d="M230 126 L240 70 L250 126Z" fill="#fff"/><path d="M222 126 H258" /></g>
 <path d="M0 132 H320 V150 H0Z" fill="#74c0fc"/><circle cx="276" cy="28" r="12" fill="#ff922b"/></svg>""",
+    "okinawa": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#e3fafc"/>
+<circle cx="268" cy="34" r="16" fill="#ffd43b"/><path d="M0 92 H320 V150 H0Z" fill="#3bc9db"/><path d="M0 120 Q160 104 320 122 V150 H0Z" fill="#fff3bf" stroke="#3f2a22" stroke-width="2.5"/>
+<g stroke="#3f2a22" stroke-width="2.5"><path d="M70 120 Q76 80 66 50" fill="none"/><path d="M66 50 Q40 44 30 58 M66 50 Q92 40 104 54 M66 50 Q50 30 40 28 M66 50 Q86 28 98 30" fill="none" stroke="#2b8a3e" stroke-width="5"/></g>
+<path d="M150 104 q14 -8 28 0 t28 0" stroke="#fff" stroke-width="3" fill="none"/></svg>""",
+    "kyoto": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#fff4e6"/>
+<path d="M0 112 H320 V150 H0Z" fill="#d8f5a2"/>
+<g fill="#e8590c" stroke="#3f2a22" stroke-width="2.5"><path d="M90 40 Q160 26 230 40 L226 50 Q160 38 94 50Z"/><rect x="100" y="58" width="120" height="8"/><rect x="112" y="48" width="12" height="70"/><rect x="196" y="48" width="12" height="70"/></g>
+<g fill="#e8590c" stroke="#3f2a22" stroke-width="2" opacity=".7"><rect x="132" y="70" width="8" height="48"/><rect x="180" y="70" width="8" height="48"/><path d="M126 66 H194 V72 H126Z"/></g>
+<circle cx="50" cy="34" r="12" fill="#ff8787"/></svg>""",
+    "fukuoka": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#edf2ff"/>
+<path d="M0 118 H320 V150 H0Z" fill="#74c0fc"/>
+<g stroke="#3f2a22" stroke-width="2.5"><path d="M150 118 L160 20 L170 118Z" fill="#dbe4ff"/><path d="M155 70 L165 70 M153 90 L167 90 M157 50 L163 50" /><rect x="154" y="30" width="12" height="10" fill="#4dabf7"/></g>
+<g fill="#fff" stroke="#3f2a22" stroke-width="2.5"><rect x="40" y="88" width="30" height="30"/><rect x="76" y="76" width="24" height="42"/><rect x="214" y="84" width="28" height="34"/><rect x="248" y="94" width="24" height="24"/></g>
+<circle cx="270" cy="32" r="12" fill="#ffa94d"/></svg>""",
     "hk": """<svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#eef0fb"/>
 <path d="M0 90 Q60 30 120 70 Q170 20 230 60 Q280 40 320 70 V150 H0Z" fill="#9fd3a8" stroke="#3f2a22" stroke-width="2.5"/>
 <g fill="#fff" stroke="#3f2a22" stroke-width="2.5"><rect x="40" y="88" width="20" height="40"/><rect x="66" y="74" width="18" height="54"/><rect x="90" y="96" width="22" height="32"/>

@@ -129,6 +129,19 @@
    "attractions": []
   },
   {
+   "id": "fukuoka1",
+   "city": "福岡",
+   "name": "福岡市地下鐵一日券",
+   "currency": "JPY",
+   "rate": 0.21,
+   "price": 640,
+   "type": "all",
+   "transport": true,
+   "transportOnly": true,
+   "note": "1 天內無限搭福岡市地下鐵全線（成人 ¥640）。單程約 ¥210–380；用信用卡感應進站每天上限也是 ¥640。",
+   "attractions": []
+  },
+  {
    "id": "busan24",
    "city": "釜山",
    "name": "Visit Busan Pass 24 小時",
