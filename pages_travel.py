@@ -82,7 +82,7 @@ def index_page(head, foot, T, data) -> str:
     allx = [d for v in deals.get("dests", {}).values() for d in v]
     allx.sort(key=lambda d: d["date"], reverse=True)
     latest_block = (f'<section class="tdeals"><h2>✈️ {T("旅行社最新優惠", "Latest agency deals")}'
-                    f'<small>{T("每天自動整理近 14 天的旅行社與旅遊平台方案", "Auto-collected daily")}</small></h2>'
+                    f'<small>{T("每天自動整理近 30 天的旅行社與旅遊平台方案", "Auto-collected daily")}</small></h2>'
                     f'{deal_rows(allx[:10])}</section>') if allx else ""
     countries = sorted({g["country"] for g in data["guides"]})
     chips = f'<button class="chip on" data-c="">{T("全部", "All")}</button>' + "".join(
@@ -116,8 +116,8 @@ def guide_page(head, foot, T, g, updated) -> str:
 <h2>{T("行程怎麼排", "Suggested route")}</h2><ol class="plan">{plan}</ol>
 <h2>{T("出發前提醒", "Before you go")}</h2><ul class="tips">{tips}</ul>
 <h2>{T("旅行社方案比一比", "Agency packages")}</h2>
-<p class="note">{T("近 14 天旅行社、旅遊平台針對這個目的地的優惠，每天自動更新。跟團或機加酒有時比自由行划算，可以一起比較。", "Recent agency offers for this destination, updated daily.")}</p>
-<div class="tdeals">{deal_rows(load_deals().get("dests", {}).get(g["art"], [])) or '<p class="empty">近 14 天還沒找到這個目的地的旅行社優惠。</p>'}</div>
+<p class="note">{T("近 30 天旅行社、旅遊平台針對這個目的地的優惠，每天自動更新。跟團或機加酒有時比自由行划算，可以一起比較。", "Recent agency offers for this destination, updated daily.")}</p>
+<div class="tdeals">{deal_rows(load_deals().get("dests", {}).get(g["art"], [])) or '<p class="empty">近 30 天還沒找到這個目的地的旅行社優惠。</p>'}</div>
 {f'<a class="tbtn" href="{g["tool"]}">{T("用試算工具算算看", "Try the calculator")} ↗</a>' if "tools/pass" in g["tool"] else ''}
 <p class="fine">本文依官方與旅遊平台公開資訊整理（整理日 {e(updated)}），票價與營業時間以官方公告為準。</p></article>""" + foot(rel)
 

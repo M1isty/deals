@@ -20,7 +20,7 @@ TZ = dt.timezone(dt.timedelta(hours=8))
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT / "tools_data" / "travel_deals.json"
 GUIDES = ROOT / "tools_data" / "travel.json"
-DAYS = 14
+DAYS = 30
 PER_DEST = 6
 
 AGENCIES = [
@@ -31,6 +31,7 @@ AGENCIES = [
 ]
 AGENCY_Q = "雄獅 OR 可樂旅遊 OR 東南旅遊 OR 易遊網 OR 五福旅遊 OR 喜鴻 OR 山富 OR KKday OR Klook OR 旅展"
 DEAL_Q = "優惠 OR 早鳥 OR 特價 OR 機加酒 OR 團費 OR 折扣 OR 限時"
+PKG_RE = re.compile(r"機加酒|團費|跟團|旅行團|套裝行程|自由行.{0,4}(優惠|特價|早鳥)|早鳥")
 DEAL_RE = re.compile(r"優惠|早鳥|特價|機加酒|團費|折|下殺|限時|免費|回饋|\$\d|\d+元|萬元|千元")
 
 # 目的地：顯示名稱、搜尋字、標題比對用的關鍵字
@@ -81,18 +82,19 @@ def collect(fetch=get) -> dict:
         print(f"feeds: {err}", file=sys.stderr)
     by_dest, seen = {}, set()
     for key, (name, q, pat) in DESTS.items():
-        try:
-            rows = sources_news.parse_rss(fetch(rss(f"({q}) ({AGENCY_Q}) ({DEAL_Q})")))
-        except Exception as err:
-            print(f"{name}: {err}", file=sys.stderr)
-            rows = []
+        rows = []
+        for query in (f"({q}) ({AGENCY_Q})", f"({q}) (機加酒 OR 團費 OR 跟團 OR 早鳥 OR 旅行團)"):
+            try:
+                rows += sources_news.parse_rss(fetch(rss(query)))
+            except Exception as err:
+                print(f"{name}: {err}", file=sys.stderr)
         items = []
         for r in sorted(rows, key=lambda r: r["when"], reverse=True):
             t = r["title"]
             k = re.sub(r"\W", "", t)[:30]
             if k in seen or r["when"] < since or not DEAL_RE.search(t) or not re.search(pat, t):
                 continue
-            ag = agency_of(t)
+            ag = agency_of(t) or ("跟團／機加酒" if PKG_RE.search(t) else None)
             if not ag:
                 continue
             seen.add(k)
