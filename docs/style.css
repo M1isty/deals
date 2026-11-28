@@ -312,3 +312,9 @@ section.tdeals{margin-top:34px}.tdeals h2 small{font-size:.8rem;color:var(--sub)
 .kc summary{cursor:pointer;font-weight:700;font-size:.9rem}
 .bd-row{display:flex;justify-content:space-between;font-size:.86rem;padding:3px 0;color:var(--sub)}.bd-row.tot{color:var(--ink);font-weight:700;border-top:1px solid var(--line2)}
 @media (max-width:560px){.khero h1{font-size:1.8rem}.kpct{font-size:2.4rem}}
+.mycards{margin:6px 0 8px;font-size:.88rem}.mycards summary{cursor:pointer;font-weight:700}
+.mybox{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px;margin-top:8px}
+.mybox label{display:flex;align-items:center;gap:6px;font-size:.85rem}.mybox .sw{width:22px;height:15px;border-radius:3px}
+.bd-note{font-size:.78rem;color:var(--sub);margin-top:4px;line-height:1.5}
+.mwarn{margin:8px 0 0;font-size:.82rem;background:#fff4e6;color:#a85a3c;border:1.5px solid #ffc078;border-radius:10px;padding:6px 10px}
+.kinds{margin-bottom:14px;width:max-content;max-width:100%}

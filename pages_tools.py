@@ -51,8 +51,9 @@ def hub_page(head, foot, T) -> str:
 def card_page(head, foot, T) -> str:
     rel = "../../"
     data = json.loads((DATA / "card.json").read_text(encoding="utf-8"))
-    notes = "".join(f'<li><b>{e(c["name"])}</b>：{e(c["levelNote"])}。{e(c["how"])}。'
-                    f'<a href="{e(c["link"])}" target="_blank" rel="noopener">官方說明 ↗</a></li>' for c in data["cards"])
+    notes = "".join(f'<li><b>{e(c["name"])}</b>：{e(c["cond"])}。{e(c["how"])}。'
+                    + (f'<a href="{e(c["link"])}" target="_blank" rel="noopener">官方說明 ↗</a>' if c.get("link") else "") + "</li>"
+                    for c in data["cards"])
     return head("這筆刷哪張？｜省錢工具", rel, "搜尋商家，馬上比較 CUBE、Richart、Unicard 哪張回饋最高") + f"""
 <nav class="pager"><a class="pg" href="../">‹ {T("省錢工具", "Money Tools")}</a><span></span><span></span></nav>
 <section class="khero"><small>{T("結帳前，告訴你", "Before you pay")}</small><h1>{T("刷哪張卡最划算", "Which card pays most")}</h1>
@@ -60,14 +61,16 @@ def card_page(head, foot, T) -> str:
 <div class="msearch"><input id="mq" type="search" autocomplete="off" placeholder="🔍 搜尋商家，例如：蝦皮、新光三越、Netflix" data-en-ph="🔍 Search a store">
 <div id="mlist" class="mlist" hidden></div></div></section>
 <div class="kpanel">
-<div class="kmeta"><h2 id="mtitle"></h2><small id="msub"></small></div>
+<div id="kinds" class="kchips kinds"><button type="button" class="on" data-k="all">{T("全部", "All")}</button><button type="button" data-k="現金">{T("現金回饋", "Cash back")}</button><button type="button" data-k="點數">{T("點數", "Points")}</button></div>
+<div class="kmeta"><h2 id="mtitle"></h2><small id="msub"></small><p id="mwarn" class="mwarn" hidden></p></div>
 <div class="kopts"><div id="chips" class="kchips"><button type="button" class="on" data-p="card">{T("實體卡／Apple Pay", "Card / Apple Pay")}</button><button type="button" data-p="linepay">LINE Pay</button></div>
 <label class="kamt">{T("金額", "Amount")} $<input id="amt" type="number" min="0" step="100" value="3000" inputmode="numeric"></label></div>
-<label class="chk"><input type="checkbox" id="lv2" checked> {T("已設定本行帳戶自動扣繳卡費（CUBE、Richart 升級、Unicard 基本 1%）", "Auto-pay set up with the issuing bank")}</label>
+<details class="mycards"><summary>💳 {T("只看我有的卡", "My cards only")}（<span id="mycount"></span>）</summary><div id="mybox" class="mybox"></div></details>
+<label class="chk"><input type="checkbox" id="lv2" checked> {T("已設定發卡銀行帳戶自動扣繳卡費（CUBE、Richart 升級；Unicard 基本 1%；滙豐 Live+ 加碼 1%）", "Auto-pay set up with the issuing bank")}</label>
 <div id="result" class="kresult"></div></div>
 <div class="fine"><h3>{T("計算說明", "Notes")}</h3><ul>{notes}
-<li>依各銀行公告整理（{e(data["periods"])}），整理日 {e(data["updated"])}。商家歸類是概略分類，實際是否適用、排除項目與上限以銀行官網為準。</li>
-<li>回饋為點數（小樹點、台新 Point、玉山 e point，1 點約 1 元），未計入限時加碼與新戶優惠。本工具僅供試算，不構成理財建議。</li></ul></div>
+<li>依各銀行公告整理（{e(data["periods"])}），整理日 {e(data["updated"])}。某張卡沒出現，代表這類消費沒有確認過的回饋資料。商家歸類是概略分類，Outlet、購物中心是否列入各卡指定通路請以官網為準，實際是否適用、排除項目與上限以銀行官網為準。</li>
+<li>點數卡以 1 點約 1 元估算（小樹點、台新 Point、玉山 e point、LINE POINTS）；現金回饋卡直接以金額顯示。未計入限時加碼與新戶優惠。本工具僅供試算，不構成理財建議。</li></ul></div>
 <script>window.CARD_DATA = {json.dumps(data, ensure_ascii=False)};</script>
 <script src="{rel}card.js?v={VC}"></script>""" + foot(rel)
 
