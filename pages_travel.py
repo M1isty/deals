@@ -55,12 +55,35 @@ def load():
     return json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {"guides": []}
 
 
+DEALS = ROOT / "tools_data" / "travel_deals.json"
+
+
+def load_deals() -> dict:
+    return json.loads(DEALS.read_text(encoding="utf-8")) if DEALS.exists() else {"dests": {}}
+
+
+def deal_rows(items) -> str:
+    out = []
+    for d in items:
+        note = f'<p>{e(d["notes"][0])}</p>' if d.get("notes") else ""
+        out.append(f'<a class="tdeal" href="{e(d["link"])}" target="_blank" rel="noopener nofollow">'
+                   f'<span class="ag">{e(d["agency"])}</span><div><b>{e(d["title"])}</b>{note}</div>'
+                   f'<small>{e(d["dest"])}・{e(d["date"])}</small></a>')
+    return "".join(out)
+
+
 def stat(label, value):
     return f'<div class="st"><small>{e(label)}</small><b>{e(value)}</b></div>'
 
 
 def index_page(head, foot, T, data) -> str:
     rel = "../"
+    deals = load_deals()
+    allx = [d for v in deals.get("dests", {}).values() for d in v]
+    allx.sort(key=lambda d: d["date"], reverse=True)
+    latest_block = (f'<section class="tdeals"><h2>✈️ {T("旅行社最新優惠", "Latest agency deals")}'
+                    f'<small>{T("每天自動整理近 14 天的旅行社與旅遊平台方案", "Auto-collected daily")}</small></h2>'
+                    f'{deal_rows(allx[:10])}</section>') if allx else ""
     countries = sorted({g["country"] for g in data["guides"]})
     chips = f'<button class="chip on" data-c="">{T("全部", "All")}</button>' + "".join(
         f'<button class="chip" data-c="{e(c)}">{e(c)}</button>' for c in countries)
@@ -73,6 +96,7 @@ def index_page(head, foot, T, data) -> str:
 <section class="page-h"><h1>{T("旅遊攻略", "Travel Guides")}</h1><p>{T("票券怎麼買、景點怎麼排，把錢花在刀口上。", "Which passes to buy and how to route your day.")}</p></section>
 <div class="chips">{chips}</div><p class="note">共 {len(data['guides'])} 篇攻略</p>
 <div class="guides">{cards}</div>
+{latest_block}
 <script>
 document.querySelectorAll('.chip').forEach(function(b){{b.onclick=function(){{
 document.querySelectorAll('.chip').forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');
@@ -91,6 +115,9 @@ def guide_page(head, foot, T, g, updated) -> str:
 <div class="gstats">{stat('建議天數', g['days'])}{stat('票券價格', g['pass'])}{stat(g["stat3"][0], g["stat3"][1])}</div>
 <h2>{T("行程怎麼排", "Suggested route")}</h2><ol class="plan">{plan}</ol>
 <h2>{T("出發前提醒", "Before you go")}</h2><ul class="tips">{tips}</ul>
+<h2>{T("旅行社方案比一比", "Agency packages")}</h2>
+<p class="note">{T("近 14 天旅行社、旅遊平台針對這個目的地的優惠，每天自動更新。跟團或機加酒有時比自由行划算，可以一起比較。", "Recent agency offers for this destination, updated daily.")}</p>
+<div class="tdeals">{deal_rows(load_deals().get("dests", {}).get(g["art"], [])) or '<p class="empty">近 14 天還沒找到這個目的地的旅行社優惠。</p>'}</div>
 {f'<a class="tbtn" href="{g["tool"]}">{T("用試算工具算算看", "Try the calculator")} ↗</a>' if "tools/pass" in g["tool"] else ''}
 <p class="fine">本文依官方與旅遊平台公開資訊整理（整理日 {e(updated)}），票價與營業時間以官方公告為準。</p></article>""" + foot(rel)
 

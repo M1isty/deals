@@ -266,3 +266,12 @@ header.site nav::-webkit-scrollbar{display:none}
   .brand span{display:none}.brand .pig{width:38px;height:32px}
   header.site .wrap{gap:6px}header nav a{margin-left:12px;white-space:nowrap}
 }
+/* 旅行社優惠 */
+.tdeals{max-width:900px;display:grid;gap:10px;margin:10px 0}
+section.tdeals{margin-top:34px}.tdeals h2 small{font-size:.8rem;color:var(--sub);font-weight:400;margin-left:8px}
+.tdeal{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1.5px solid var(--line2);border-radius:12px;padding:10px 14px;color:var(--ink)}
+.tdeal:hover{border-color:var(--accent);text-decoration:none}
+.tdeal .ag{flex-shrink:0;font-size:.75rem;font-weight:700;background:var(--gold);color:#3f2a22;border:1.5px solid var(--ink);border-radius:6px;padding:1px 7px}
+.tdeal div{flex:1;min-width:0}.tdeal b{font-weight:500;font-size:.95rem}.tdeal p{margin:2px 0 0;font-size:.82rem;color:var(--sub)}
+.tdeal small{flex-shrink:0;color:var(--sub);font-size:.75rem}
+@media (max-width:560px){.tdeal{flex-wrap:wrap}.tdeal small{width:100%}}

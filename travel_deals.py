@@ -1,0 +1,111 @@
+"""旅行社／旅遊平台優惠：每天用 Google 新聞 RSS 搜尋各目的地近 14 天的旅行社方案，存到 tools_data/travel_deals.json。
+
+旅遊攻略首頁顯示「旅行社最新優惠」，每篇攻略底下顯示該目的地的旅行社方案。
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import pathlib
+import re
+import sys
+import urllib.parse
+
+import requests
+
+import feeds
+import sources_news
+
+TZ = dt.timezone(dt.timedelta(hours=8))
+ROOT = pathlib.Path(__file__).resolve().parent
+OUT = ROOT / "tools_data" / "travel_deals.json"
+GUIDES = ROOT / "tools_data" / "travel.json"
+DAYS = 14
+PER_DEST = 6
+
+AGENCIES = [
+    ("雄獅", r"雄獅"), ("可樂旅遊", r"可樂旅遊|康福"), ("東南旅遊", r"東南旅"), ("易遊網", r"易遊網|ezTravel"),
+    ("五福旅遊", r"五福"), ("喜鴻假期", r"喜鴻"), ("山富旅遊", r"山富"), ("燦星旅遊", r"燦星"),
+    ("KKday", r"KKday"), ("Klook", r"Klook|客路"), ("Trip.com", r"Trip\.com|攜程"), ("Agoda", r"Agoda"),
+    ("旅展", r"旅展|ITF"),
+]
+AGENCY_Q = "雄獅 OR 可樂旅遊 OR 東南旅遊 OR 易遊網 OR 五福旅遊 OR 喜鴻 OR 山富 OR KKday OR Klook OR 旅展"
+DEAL_Q = "優惠 OR 早鳥 OR 特價 OR 機加酒 OR 團費 OR 折扣 OR 限時"
+DEAL_RE = re.compile(r"優惠|早鳥|特價|機加酒|團費|折|下殺|限時|免費|回饋|\$\d|\d+元|萬元|千元")
+
+# 目的地：顯示名稱、搜尋字、標題比對用的關鍵字
+DESTS = {
+    "osaka": ("大阪", "大阪 OR 關西", r"大阪|關西|京阪"),
+    "busan": ("釜山", "釜山", r"釜山"),
+    "hk": ("香港", "香港", r"香港"),
+    "bkk": ("曼谷", "曼谷 OR 泰國", r"曼谷|泰國|芭達雅"),
+    "sg": ("新加坡", "新加坡", r"新加坡"),
+    "dn": ("峴港", "峴港 OR 越南", r"峴港|越南|會安|富國島|芽莊"),
+    "cebu": ("宿霧", "宿霧 OR 菲律賓", r"宿霧|菲律賓|長灘島|薄荷島"),
+}
+
+S = requests.Session()
+S.headers["User-Agent"] = "Mozilla/5.0 (daily-deals-bot)"
+
+
+def rss(q: str) -> str:
+    return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": f"({q}) when:{DAYS}d", "hl": "zh-TW", "gl": "TW", "ceid": "TW:zh-Hant"})
+
+
+def get(url: str) -> str:
+    r = S.get(url, timeout=20)
+    r.raise_for_status()
+    return r.text
+
+
+def agency_of(title: str) -> str | None:
+    for name, pat in AGENCIES:
+        if re.search(pat, title, re.I):
+            return name
+    return None
+
+
+def collect(fetch=get) -> dict:
+    now = dt.datetime.now(TZ)
+    since = now - dt.timedelta(days=DAYS)
+    feed_rows = []
+    try:
+        feed_rows = feeds.window(since, now + dt.timedelta(hours=1))
+    except Exception as err:
+        print(f"feeds: {err}", file=sys.stderr)
+    by_dest, seen = {}, set()
+    for key, (name, q, pat) in DESTS.items():
+        try:
+            rows = sources_news.parse_rss(fetch(rss(f"({q}) ({AGENCY_Q}) ({DEAL_Q})")))
+        except Exception as err:
+            print(f"{name}: {err}", file=sys.stderr)
+            rows = []
+        items = []
+        for r in sorted(rows, key=lambda r: r["when"], reverse=True):
+            t = r["title"]
+            k = re.sub(r"\W", "", t)[:30]
+            if k in seen or r["when"] < since or not DEAL_RE.search(t) or not re.search(pat, t):
+                continue
+            ag = agency_of(t)
+            if not ag:
+                continue
+            seen.add(k)
+            items.append({"title": t, "link": r["link"], "agency": ag, "dest": name, "notes": [],
+                          "date": r["when"].astimezone(TZ).strftime("%m/%d")})
+            if len(items) >= PER_DEST:
+                break
+        sources_news.enrich(items, feed_rows)
+        by_dest[key] = items
+        print(f"{name}：{len(items)} 則", file=sys.stderr)
+    return {"updated": now.isoformat(timespec="minutes"), "days": DAYS, "dests": by_dest}
+
+
+def main():
+    data = collect()
+    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"旅行社優惠共 {sum(len(v) for v in data['dests'].values())} 則")
+
+
+if __name__ == "__main__":
+    main()
