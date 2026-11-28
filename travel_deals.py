@@ -102,6 +102,21 @@ def collect(fetch=get) -> dict:
                           "date": r["when"].astimezone(TZ).strftime("%m/%d")})
             if len(items) >= PER_DEST:
                 break
+        # 媒體 RSS（不經 Google，每小時收集）也找一次
+        for f in sorted(feed_rows, key=lambda r: r["when"], reverse=True):
+            if len(items) >= PER_DEST:
+                break
+            t = f["title"]
+            k = re.sub(r"\W", "", t)[:30]
+            if k in seen or not DEAL_RE.search(t) or not re.search(pat, t):
+                continue
+            ag = agency_of(t) or ("跟團／機加酒" if PKG_RE.search(t) else None)
+            if not ag:
+                continue
+            seen.add(k)
+            items.append({"title": t, "link": f["link"], "agency": ag, "dest": name,
+                          "notes": [sources_news.snippet(f["desc"])] if f.get("desc") else [],
+                          "date": f["when"].astimezone(TZ).strftime("%m/%d")})
         sources_news.enrich(items, feed_rows)
         by_dest[key] = items
         print(f"{name}：{len(items)} 則", file=sys.stderr)
@@ -110,6 +125,14 @@ def collect(fetch=get) -> dict:
 
 def main():
     data = collect()
+    if OUT.exists():
+        old = json.loads(OUT.read_text(encoding="utf-8"))
+        n_new = sum(len(v) for v in data["dests"].values())
+        n_old = sum(len(v) for v in old.get("dests", {}).values())
+        if n_new < n_old:  # 這次來源被限流或失敗：逐個目的地保留較多的那份
+            for k, v in old.get("dests", {}).items():
+                if len(v) > len(data["dests"].get(k, [])):
+                    data["dests"][k] = v
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"旅行社優惠共 {sum(len(v) for v in data['dests'].values())} 則")
 
