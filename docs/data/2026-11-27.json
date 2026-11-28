@@ -3,9 +3,9 @@
  "start": "11/26 17:00",
  "end": "11/27 17:00",
  "scanned": 14,
- "count": 55,
+ "count": 54,
  "ptt_count": 6,
- "news_count": 49,
+ "news_count": 48,
  "sections": {
   "picks": [
    {
@@ -49,6 +49,22 @@
     "posted": "11/27 13:22"
    },
    {
+    "title": "大全聯投票日撒優惠！高麗菜65元、青江菜39元　羊肉爐特價209元",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "全聯",
+    "icon": "🛍️",
+    "price": "$65",
+    "valid": "效期未標示",
+    "notes": [],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNRDcxYVowVWJBbkp6ZUUwbkZHNU9zSXJCMF9oY295UUtBWVlHMnlzUC1tVERWRFlSQlF2dUt4VFp2NjR3Y09BWUJQREvSAVJBVV95cUxOSnlvdkp5WnJ2c3ozRFdaTFNpNEZHVjd6YUNPSWNUVnhUV2IxNS16ZVMwLWxMdEZyLWF1RjJRdDFEcmoybjh4bno1cXJTY3pFc3ln?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:59"
+   },
+   {
     "title": "大全聯「青江菜、小白菜」特價39元　鍋底、火鍋料新品優惠",
     "tag": "新聞",
     "category": "sales",
@@ -63,22 +79,6 @@
     "push": 0,
     "board": "",
     "posted": "11/27 15:10"
-   },
-   {
-    "title": "好市多黑五首個周末最高省3萬！LG除濕機折3400元優惠清單一次看- 生活",
-    "tag": "新聞",
-    "category": "sales",
-    "store": "好市多",
-    "icon": "🛍️",
-    "price": "$3400",
-    "valid": "效期未標示",
-    "notes": [],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DY2NCRmtWdzBQWFJWa0pIQm0wMW1HWjdqemRwX19qR3dyQUppNWJNWFo2aTlabHJDU3ZRdEZqc01UU3BaYkhZNFVraVZPam16OGVTVnY5aTQ0c3pQbGlpS3FnZFZIQlhCVXgxaEV3?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 16:50"
    }
   ],
   "coupons": [
@@ -129,22 +129,6 @@
     "push": 0,
     "board": "",
     "posted": "11/27 16:55"
-   },
-   {
-    "title": "一卡通力助高雄商圈 iPASS MONEY APP5天發出４萬張數位券",
-    "tag": "新聞",
-    "category": "coupons",
-    "store": "信用卡",
-    "icon": "🧧",
-    "price": null,
-    "valid": "效期未標示",
-    "notes": [],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByaDlLRkJYUXhBeEJhUEFMaXZKRUN1ZWhueTJjU2RBS1dvRmg4bFFza3hZRnBXQXJTVGNRWWxnN3NDNDctaXFUTWJoMjc1NnlSM2xNOGZVUUY?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 16:19"
    },
    {
     "title": "好市多黑五700項優惠開搶！85吋電視、日本A4和牛輪番特價，黑鑽會員早1小時入場、新會員再領500元",
@@ -243,22 +227,6 @@
     "posted": "11/27 14:20"
    },
    {
-    "title": "LINE新制將上路！領完免費貼圖「封鎖帳號」就不能用",
-    "tag": "新聞",
-    "category": "coupons",
-    "store": "LINE",
-    "icon": "🧧",
-    "price": null,
-    "valid": "效期未標示",
-    "notes": [],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fTndac3pUQnV0eVRzUW5kbnR0M3ZkdkMwbnJMSHFfTFV1NUhna1FQUEVNbklxWU03WG5Ga0xNTmt1cnVmeFdUSjJvYmZteWFFZ1VFNQ?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 13:35"
-   },
-   {
     "title": "福容大飯店花蓮店16週年慶 身分證對中這三碼住房3折起",
     "tag": "新聞",
     "category": "coupons",
@@ -339,22 +307,6 @@
     "posted": "11/27 16:18"
    },
    {
-    "title": "大全聯投票日撒優惠！高麗菜65元、青江菜39元　羊肉爐特價209元",
-    "tag": "新聞",
-    "category": "coupons",
-    "store": "全聯",
-    "icon": "🧧",
-    "price": "$65",
-    "valid": "效期未標示",
-    "notes": [],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNRDcxYVowVWJBbkp6ZUUwbkZHNU9zSXJCMF9oY295UUtBWVlHMnlzUC1tVERWRFlSQlF2dUt4VFp2NjR3Y09BWUJQREvSAVJBVV95cUxOSnlvdkp5WnJ2c3ozRFdaTFNpNEZHVjd6YUNPSWNUVnhUV2IxNS16ZVMwLWxMdEZyLWF1RjJRdDFEcmoybjh4bno1cXJTY3pFc3ln?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 15:59"
-   },
-   {
     "title": "好市多黑五11/27優惠！LG空氣清淨機省3400元、洗地機現折1800元",
     "tag": "新聞",
     "category": "coupons",
@@ -369,6 +321,22 @@
     "push": 0,
     "board": "",
     "posted": "11/27 14:48"
+   },
+   {
+    "title": "4大超商「咖啡買1送1」陪你返鄉投票！ 飯糰、茶葉蛋備貨量翻倍",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "電影",
+    "icon": "☕",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNc1FyX1NjYzFSQlBIM19oeklaU0pTS0VUNWtDcE9FbXlwSGlrSDBOQ1E4cTZnT1NZTVdwVHNtVEoxSlJvMkI0c1VyQ2FhenBMNXZ2MmxOWnRNM1VEaHZ4NE5VOTBSd1NJLUI4Zzl4V09rcV9QbzNhLTVNNk1qZ2VVUmp1c3BNRC1hSmUwZjlJalNhMElfWTk2eEV6VFJubzVZUE5zbFI0ZWVZNUV3VHZmYkRyOW44QzRVX2FySDlrdTY5S2FfcU8zczA5MlRyVWhmV2J2eE91SGtpdTFrZkdfY3ZvNmhqLXVoVFZCSGhZeER0THIyb0xXUGV5NE03NTJqM1VnTUhqeXpyVXRQNXFHU0c5UzJwUnUyZVVhMWRUNm9qNjFFTzFROTVkR1ZWa0ltc3oySWpsTkR1SnpJVjEyRzBock1FZHBxYXRnNi1ja2NFMS1lcjM0RVpZejNEYXY2LXpaSWZtU2hNd2EzVFRpbQ?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:23"
    },
    {
     "title": "老賴茶棧、紅茶老爹、成真咖啡買一送一！食尚玩家12月優惠18家，再抽住宿券",
@@ -519,6 +487,22 @@
     "push": 0,
     "board": "",
     "posted": "11/27 16:07"
+   },
+   {
+    "title": "好市多黑五首個周末最高省3萬！LG除濕機折3400元優惠清單一次看- 生活",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "好市多",
+    "icon": "🛍️",
+    "price": "$3400",
+    "valid": "效期未標示",
+    "notes": [],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DY2NCRmtWdzBQWFJWa0pIQm0wMW1HWjdqemRwX19qR3dyQUppNWJNWFo2aTlabHJDU3ZRdEZqc01UU3BaYkhZNFVraVZPam16OGVTVnY5aTQ0c3pQbGlpS3FnZFZIQlhCVXgxaEV3?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:50"
    },
    {
     "title": "好市多黑五第六波優惠出爐！金條現省3萬 除濕機、空氣清淨機都下殺",
@@ -761,22 +745,6 @@
     "posted": "11/27 16:10"
    },
    {
-    "title": "4大超商「咖啡買1送1」陪你返鄉投票！ 飯糰、茶葉蛋備貨量翻倍",
-    "tag": "新聞",
-    "category": "sales",
-    "store": "咖啡",
-    "icon": "☕",
-    "price": null,
-    "valid": "效期未標示",
-    "notes": [],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNc1FyX1NjYzFSQlBIM19oeklaU0pTS0VUNWtDcE9FbXlwSGlrSDBOQ1E4cTZnT1NZTVdwVHNtVEoxSlJvMkI0c1VyQ2FhenBMNXZ2MmxOWnRNM1VEaHZ4NE5VOTBSd1NJLUI4Zzl4V09rcV9QbzNhLTVNNk1qZ2VVUmp1c3BNRC1hSmUwZjlJalNhMElfWTk2eEV6VFJubzVZUE5zbFI0ZWVZNUV3VHZmYkRyOW44QzRVX2FySDlrdTY5S2FfcU8zczA5MlRyVWhmV2J2eE91SGtpdTFrZkdfY3ZvNmhqLXVoVFZCSGhZeER0THIyb0xXUGV5NE03NTJqM1VnTUhqeXpyVXRQNXFHU0c5UzJwUnUyZVVhMWRUNm9qNjFFTzFROTVkR1ZWa0ltc3oySWpsTkR1SnpJVjEyRzBock1FZHBxYXRnNi1ja2NFMS1lcjM0RVpZejNEYXY2LXpaSWZtU2hNd2EzVFRpbQ?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 14:23"
-   },
-   {
     "title": "【完整菜單】印尼咖啡Kenangan Coffee 買一送一！新開店進駐西門誠品「杜拜可可」飲品新登場、熱銷TOP 6 大公開",
     "tag": "新聞",
     "category": "sales",
@@ -791,6 +759,22 @@
     "push": 0,
     "board": "",
     "posted": "11/27 14:00"
+   },
+   {
+    "title": "日月潭飯店買一送一！湖景房含早晚餐省下上萬元，太魯閣晶英推投票限定優惠",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "速食",
+    "icon": "✈️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56ckIxWTE1bFZ0ZU53bEdBUTBnZVRUUWdJeVBidWxWZWZTbDZTY2dtcTV5SVhrSVF2SlVMMHFKanpqN3dobmJJc3hmdlpaWENSZ1lOV1ZrYw?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 13:45"
    },
    {
     "title": "自助餐優惠丨利東集團點心片皮鴨放題HK$88起！PayMe週送鮑魚灌湯餃及大閘蟹",
@@ -932,5 +916,5 @@
   "creditcard",
   "fastfood"
  ],
- "generated_at": "2026-11-28T13:32:44+08:00"
+ "generated_at": "2026-11-28T13:35:45+08:00"
 }
