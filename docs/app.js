@@ -144,3 +144,73 @@
     else { set('en'); swapUI(true); setCookie(true); loadTranslator(); }
   });
 })();
+
+// ---- 有 App 的網站：第一次點連結時讓使用者選「App／瀏覽器」，之後記住 ----
+(function () {
+  var ua = navigator.userAgent, AND = /Android/i.test(ua), IOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (!AND && !IOS) return;  // 電腦版直接開網頁
+  // host 比對 → App 設定。deep：App 會接手這個網址（App Links / Universal Links）；否則只能開 App 首頁
+  var APPS = [
+    { id: 'pkcard', name: 'PK雙饗卡', hosts: /(^|\.)(kfcclub|pizzahut|pkcard)\.com\.tw$/, android: 'tw.com.pkcard',
+      ios: 'https://pkcard.com.tw/', androidUrl: 'https://pkcard.com.tw/' },
+    { id: 'costco', name: 'Costco 好市多', hosts: /(^|\.)costco\.com\.tw$/, android: 'tw.com.costco' },
+    { id: 'shopee', name: '蝦皮購物', hosts: /(^|\.)(shopee\.tw|shope\.ee)$/, android: 'com.shopee.tw', deep: true, ios: 'same' },
+    { id: 'momo', name: 'momo購物', hosts: /(^|\.)momoshop\.com\.tw$/, android: 'com.momo.mobile.shoppingv2' }
+  ];
+  var KEY = 'openWith:';
+  function find(u) { for (var i = 0; i < APPS.length; i++) if (APPS[i].hosts.test(u.hostname)) return APPS[i]; return null; }
+  function canApp(a) { return AND ? !!a.android : !!a.ios; }
+  function get(a) { try { return localStorage.getItem(KEY + a.id); } catch (e) { return null; } }
+  function save(a, v) { try { localStorage.setItem(KEY + a.id, v); } catch (e) {} }
+  function toast(t) {
+    var d = document.createElement('div'); d.className = 'otoast'; d.textContent = t; document.body.appendChild(d);
+    setTimeout(function () { d.remove(); }, 2600);
+  }
+  function openApp(a, href, label) {
+    if (label && !a.deep && navigator.clipboard) { navigator.clipboard.writeText(label).then(function () { toast('已複製「' + label + '」，可在 App 內貼上搜尋'); }, function () {}); }
+    if (AND) {
+      var fb = encodeURIComponent(href), u;
+      if (a.deep || a.androidUrl) {
+        var t = new URL(a.deep ? href : a.androidUrl);
+        u = 'intent://' + t.host + t.pathname + t.search + '#Intent;scheme=https;package=' + a.android + ';S.browser_fallback_url=' + fb + ';end';
+      } else {
+        u = 'intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=' + a.android + ';S.browser_fallback_url=' + fb + ';end';
+      }
+      setTimeout(function () { location.href = u; }, label && !a.deep ? 350 : 0);
+    } else {
+      location.href = a.ios === 'same' ? href : a.ios;  // Universal Link：有裝就開 App
+    }
+  }
+  function openWeb(href) { window.open(href, '_blank', 'noopener'); }
+  function ask(a, href, label) {
+    var m = document.createElement('div'); m.className = 'omodal';
+    m.innerHTML = '<div class="obox"><b>要用什麼開啟？</b><p>這個連結可以用「' + a.name + '」App 開啟。</p>' +
+      '<button class="oapp">📱 用 App 開啟</button><button class="oweb">🌐 用瀏覽器開啟</button>' +
+      '<label><input type="checkbox" checked> 記住我的選擇</label><small>之後可在頁尾「重設開啟方式」更改</small></div>';
+    document.body.appendChild(m);
+    var rem = m.querySelector('input');
+    m.addEventListener('click', function (e) {
+      if (e.target === m) { m.remove(); return; }
+      var app = e.target.closest('.oapp'), web = e.target.closest('.oweb');
+      if (!app && !web) return;
+      if (rem.checked) save(a, app ? 'app' : 'web');
+      m.remove();
+      app ? openApp(a, href, label) : openWeb(href);
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('a[href]'); if (!el || e.defaultPrevented) return;
+    var u; try { u = new URL(el.href); } catch (x) { return; }
+    var a = find(u); if (!a || !canApp(a)) return;
+    e.preventDefault();
+    var pn = el.querySelector('.pn'), label = pn ? (pn.firstChild.textContent || '').trim() : '';
+    var pref = get(a);
+    if (pref === 'app') openApp(a, el.href, label);
+    else if (pref === 'web') openWeb(el.href);
+    else ask(a, el.href, label);
+  });
+  var r = document.getElementById('resetOpen');
+  if (r) { r.hidden = false; r.addEventListener('click', function (e) {
+    e.preventDefault(); APPS.forEach(function (a) { try { localStorage.removeItem(KEY + a.id); } catch (x) {} }); toast('已重設，下次點連結會再詢問');
+  }); }
+})();

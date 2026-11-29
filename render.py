@@ -113,7 +113,7 @@ def foot(rel: str) -> str:
 <footer class="site"><div class="wrap">
 <p>🐷 資料每天台北時間 17:00 自動整理自 PTT 省錢、電子優惠券、超商、行動支付等看板的網友分享，以及各大賣場／通路的活動新聞。</p>
 <p>價格、數量與活動條款隨時可能變動，請以各店家官方公告為準。本站與各品牌、PTT、新聞媒體皆無關聯。</p>
-<p class="fl"><a href="{rel or './'}">{T("最新一期", "Latest")}</a><a href="{rel}calendar/">{T("月曆總覽", "Calendar")}</a><a href="{rel}feed.xml">{T("RSS 訂閱", "RSS")}</a></p>
+<p class="fl"><a href="{rel or './'}">{T("最新一期", "Latest")}</a><a href="{rel}calendar/">{T("月曆總覽", "Calendar")}</a><a href="{rel}feed.xml">{T("RSS 訂閱", "RSS")}</a><a href="#" id="resetOpen" hidden>重設開啟方式</a></p>
 </div></footer>
 <script src="{rel}app.js?v={V}"></script>
 </body></html>"""
@@ -354,7 +354,7 @@ def topic_page(tp: dict, all_topics: list[dict]) -> str:
 <div class="tools"><input id="pq" type="search" placeholder="{e(tp.get('ph') or '🔍 搜尋品名或商品編號，例如：衛生紙、152535')}" data-en-ph="🔍 Search">
 <select id="sort"><option value="pct" data-en="Biggest discount">折扣最多</option><option value="save" data-en="Most saved">省最多錢</option><option value="low" data-en="Price: low to high">價格低→高</option><option value="high" data-en="Price: high to low">價格高→低</option></select>
 <label><input type="checkbox" id="hideGone" checked> {T("隱藏已結束", "Hide ended")}</label></div></div>
-<p class="note">{e(tp.get("note") or "價格為好市多官網標示，賣場價格與數量以現場為準。")}點商品會開啟官網頁面。<span id="shown"></span></p>
+<p class="note">{e(tp.get("note") or "價格為好市多官網標示，賣場價格與數量以現場為準。")}點商品會開啟官網頁面；手機上第一次點會問你要用 App 還是瀏覽器開啟。<span id="shown"></span></p>
 <div class="pgrid" id="pgrid">{''.join(pcard(i) for i in items)}</div>
 {f'<p class="others">其他專題：{others}</p>' if others else ''}
 """ + foot(rel)
