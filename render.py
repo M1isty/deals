@@ -299,7 +299,7 @@ def topics_strip(topics: list[dict], rel: str) -> str:
         thumbs = "".join(f'<img src="{e(i["img"])}" alt="" loading="lazy">' for i in top)
         cards.append(f"""<a class="topic" href="{rel}topics/{tp['slug']}/">
 <div class="th">{thumbs}</div><div class="tt"><b>{e(tp['title'])}</b>
-<span>{tp['live_n']} 項特價中・最高省 {max((i.get('pct') or 0) for i in tp['list'])}%</span></div></a>""")
+<span>{tp['live_n']} 項特價中{('・最高省 ' + str(mx) + '%') if (mx := max((i.get('pct') or 0) for i in tp['list'])) else ''}</span></div></a>""")
     return f'<section class="hot"><h2 class="hot-h">🔥 {T("熱門專題", "Hot Topics")}</h2><div class="topics">{"".join(cards)}</div></section>'
 
 
@@ -313,10 +313,13 @@ def pcard(i: dict) -> str:
     save = f'<span class="save">省 {money(i.get("save"))}（{i.get("pct")}%）</span>' if i.get("save") else ""
     lim = f'<span class="lim">每卡限 {i["limit"]}</span>' if i.get("limit") else ""
     q = e((i["name"] + " " + i["code"]).lower())
+    grp = e("|".join(i.get("groups") or []))
+    code = f'<small>#{e(i["code"])}</small>' if str(i.get("code", "")).isdigit() else ""
+    intro = f'<span class="pin">{e(i["intro"])}</span>' if i.get("intro") else ""
     return f"""<a class="pc{'' if i.get('live', True) else ' gone'}" href="{e(i['url'])}" target="_blank" rel="noopener nofollow"
- data-q="{q}" data-start="{start}" data-end="{end}" data-price="{i['price']}" data-pct="{i.get('pct') or 0}" data-save="{i.get('save') or 0}">
+ data-q="{q}" data-grp="{grp}" data-start="{start}" data-end="{end}" data-price="{i['price']}" data-pct="{i.get('pct') or 0}" data-save="{i.get('save') or 0}">
 <div class="pi">{img}{f'<span class="badge">-{i["pct"]}%</span>' if i.get('pct') else ''}</div>
-<div class="pb"><div class="pn">{e(i['name'])}<small>#{e(i['code'])}</small></div>
+<div class="pb"><div class="pn">{e(i['name'])}{code}</div>{intro}
 <div class="pp"><b>{money(i['price'])}</b>{base}</div>
 <div class="pm">{save}{lim}<span class="pe">{endtxt}</span></div></div></a>"""
 
@@ -328,23 +331,30 @@ def topic_page(tp: dict, all_topics: list[dict]) -> str:
     def lab(s):
         d = dt.date.fromisoformat(s)
         return f"{d.month}/{d.day}（{WEEK[d.weekday()]}）起"
-    day_tabs = "".join(
-        f'<button class="dt" data-day="{s}">{lab(s)}<b class="notranslate">{sum(1 for i in items if (i.get("start") or "")[:10] == s)}</b></button>'
-        for s in starts)
+    groups = list(dict.fromkeys(g for i in items for g in (i.get("groups") or [])))
+    if groups:
+        day_tabs = "".join(
+            f'<button class="dt" data-grp="{e(g)}">{e(g)}<b class="notranslate">{sum(1 for i in items if g in (i.get("groups") or []))}</b></button>'
+            for g in groups)
+    else:
+        day_tabs = "".join(
+            f'<button class="dt" data-day="{s}">{lab(s)}<b class="notranslate">{sum(1 for i in items if (i.get("start") or "")[:10] == s)}</b></button>'
+            for s in starts)
+    src = tp.get("source", "好市多官網")
     upd = (tp.get("updated") or "")[:16].replace("T", " ")
     others = "".join(f'<a href="{rel}topics/{o["slug"]}/">{e(o["title"])}</a>'
                      for o in all_topics if o["slug"] != tp["slug"])
     return head(f"{tp['title']}｜{SITE_NAME}", rel, tp.get("desc", "")) + f"""
 <nav class="pager"><a class="pg" href="{rel}">‹ {T("回今日好康", "Back to today")}</a><a class="cal-btn" href="{rel}calendar/">📅 月曆總覽</a><span class="pg off"></span></nav>
 <section class="hero small"><div class="ht"><p class="kicker">HOT TOPIC ／ 熱門專題</p><h1>{e(tp['title'])}</h1>
-<p class="line"><span class="issue">{tp['live_n']} 項特價中</span>最後更新 {e(upd)}・資料來源：好市多官網</p>
+<p class="line"><span class="issue">{tp['live_n']} 項特價中</span>最後更新 {e(upd)}・資料來源：{e(src)}</p>
 <p class="stat">{e(tp.get('desc', ''))}</p></div>{PIG}</section>
 <div class="tabs-wrap topic-tools">
 <div class="dtabs"><button class="dt on" data-day="">{T("全部", "All")}<b class="notranslate">{len(items)}</b></button>{day_tabs}</div>
-<div class="tools"><input id="pq" type="search" placeholder="🔍 搜尋品名或商品編號，例如：衛生紙、152535" data-en-ph="🔍 Search name or item no., e.g. 152535">
+<div class="tools"><input id="pq" type="search" placeholder="{e(tp.get('ph') or '🔍 搜尋品名或商品編號，例如：衛生紙、152535')}" data-en-ph="🔍 Search">
 <select id="sort"><option value="pct" data-en="Biggest discount">折扣最多</option><option value="save" data-en="Most saved">省最多錢</option><option value="low" data-en="Price: low to high">價格低→高</option><option value="high" data-en="Price: high to low">價格高→低</option></select>
 <label><input type="checkbox" id="hideGone" checked> {T("隱藏已結束", "Hide ended")}</label></div></div>
-<p class="note">價格為好市多官網標示，賣場價格與數量以現場為準；點商品會開啟官網頁面。<span id="shown"></span></p>
+<p class="note">{e(tp.get("note") or "價格為好市多官網標示，賣場價格與數量以現場為準。")}點商品會開啟官網頁面。<span id="shown"></span></p>
 <div class="pgrid" id="pgrid">{''.join(pcard(i) for i in items)}</div>
 {f'<p class="others">其他專題：{others}</p>' if others else ''}
 """ + foot(rel)

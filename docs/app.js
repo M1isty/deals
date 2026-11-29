@@ -63,13 +63,14 @@
   var cards = [].slice.call(grid.children);
   var q = document.getElementById('pq'), sort = document.getElementById('sort'),
       hide = document.getElementById('hideGone'), shown = document.getElementById('shown');
-  var day = '';
+  var day = '', grp = '';
   var today = new Date().toISOString().slice(0, 10);
   cards.forEach(function (c) { if (c.dataset.end && c.dataset.end < today) c.classList.add('gone'); });
   function apply() {
     var kw = q.value.trim().toLowerCase(), n = 0;
     cards.forEach(function (c) {
       var off = (kw && c.dataset.q.indexOf(kw) < 0) || (day && c.dataset.start !== day) ||
+                (grp && ('|' + c.dataset.grp + '|').indexOf('|' + grp + '|') < 0) ||
                 (hide.checked && c.classList.contains('gone'));
       c.classList.toggle('hide', !!off); if (!off) n++;
     });
@@ -86,7 +87,7 @@
   [].forEach.call(document.querySelectorAll('.dt'), function (b) {
     b.addEventListener('click', function () {
       [].forEach.call(document.querySelectorAll('.dt'), function (x) { x.classList.remove('on'); });
-      b.classList.add('on'); day = b.dataset.day; apply();
+      b.classList.add('on'); day = b.dataset.day || ''; grp = b.dataset.grp || ''; apply();
     });
   });
   q.addEventListener('input', apply); sort.addEventListener('change', apply); hide.addEventListener('change', apply);

@@ -47,6 +47,9 @@ jobs:
       - name: 熱門專題（好市多官網優惠）
         run: python costco.py
         continue-on-error: true
+      - name: 熱門專題（肯德基官網優惠）
+        run: python kfc.py
+        continue-on-error: true
       - name: 旅行社優惠
         run: python travel_deals.py
         continue-on-error: true

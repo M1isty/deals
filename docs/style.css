@@ -59,7 +59,7 @@ a.pg:hover{color:var(--accent)}
 .t-coupons.on,.t-coupons:hover{background:var(--t-coupons);border-color:var(--c-coupons)}
 .t-sales.on,.t-sales:hover{background:var(--t-sales);border-color:var(--c-sales)}
 .t-draws.on,.t-draws:hover{background:var(--t-draws);border-color:var(--c-draws)}
-.tools{display:flex;gap:14px;align-items:center;margin-top:10px;font-size:.88rem;color:var(--sub)}
+.tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:.88rem;color:var(--sub)}
 .tools input[type=search]{flex:1;max-width:360px;border:2px solid var(--line2);border-radius:12px;padding:7px 12px;background:var(--paper);color:var(--ink);font:inherit}
 .tools input[type=search]:focus{outline:none;border-color:var(--accent)}
 
@@ -318,3 +318,6 @@ section.tdeals{margin-top:34px}.tdeals h2 small{font-size:.8rem;color:var(--sub)
 .bd-note{font-size:.78rem;color:var(--sub);margin-top:4px;line-height:1.5}
 .mwarn{margin:8px 0 0;font-size:.82rem;background:#fff4e6;color:#a85a3c;border:1.5px solid #ffc078;border-radius:10px;padding:6px 10px}
 .kinds{margin-bottom:14px;width:max-content;max-width:100%}
+
+.pin{display:block;font-size:.78rem;color:#868e96;margin:.15rem 0 .3rem;line-height:1.35;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.tools label{white-space:nowrap}
