@@ -152,7 +152,7 @@
   // host 比對 → App 設定。deep：App 會接手這個網址（App Links / Universal Links）；否則只能開 App 首頁
   var APPS = [
     { id: 'pkcard', name: 'PK雙饗卡', hosts: /(^|\.)(kfcclub|pizzahut|pkcard)\.com\.tw$/, android: 'tw.com.pkcard',
-      ios: 'https://pkcard.com.tw/', androidUrl: 'https://pkcard.com.tw/' },
+      ios: 'https://www.pkcard.com.tw/', androidUrl: 'https://www.pkcard.com.tw/' },
     { id: 'costco', name: 'Costco 好市多', hosts: /(^|\.)costco\.com\.tw$/, android: 'tw.com.costco' },
     { id: 'shopee', name: '蝦皮購物', hosts: /(^|\.)(shopee\.tw|shope\.ee)$/, android: 'com.shopee.tw', deep: true, ios: 'same' },
     { id: 'momo', name: 'momo購物', hosts: /(^|\.)momoshop\.com\.tw$/, android: 'com.momo.mobile.shoppingv2' }
@@ -185,7 +185,8 @@
   function ask(a, href, label) {
     var m = document.createElement('div'); m.className = 'omodal';
     m.innerHTML = '<div class="obox"><b>要用什麼開啟？</b><p>這個連結可以用「' + a.name + '」App 開啟。</p>' +
-      '<button class="oapp">📱 用 App 開啟</button><button class="oweb">🌐 用瀏覽器開啟</button>' +
+      (IOS ? '<a class="oapp" href="' + (a.ios === 'same' ? href : a.ios) + '">📱 用 App 開啟</a>' : '<button class="oapp">📱 用 App 開啟</button>') +
+      '<button class="oweb">🌐 用瀏覽器開啟</button>' +
       '<label><input type="checkbox" checked> 記住我的選擇</label><small>之後可在頁尾「重設開啟方式」更改</small></div>';
     document.body.appendChild(m);
     var rem = m.querySelector('input');
@@ -194,17 +195,21 @@
       var app = e.target.closest('.oapp'), web = e.target.closest('.oweb');
       if (!app && !web) return;
       if (rem.checked) save(a, app ? 'app' : 'web');
+      if (app && IOS) { setTimeout(function () { m.remove(); }, 300); return; }  // 讓 <a> 自己導向，iOS 才會交給 App
       m.remove();
       app ? openApp(a, href, label) : openWeb(href);
     });
   }
   document.addEventListener('click', function (e) {
-    var el = e.target.closest('a[href]'); if (!el || e.defaultPrevented) return;
+    var el = e.target.closest('a[href]'); if (!el || e.defaultPrevented || el.closest('.omodal')) return;
     var u; try { u = new URL(el.href); } catch (x) { return; }
     var a = find(u); if (!a || !canApp(a)) return;
-    e.preventDefault();
     var pn = el.querySelector('.pn'), label = pn ? (pn.firstChild.textContent || '').trim() : '';
     var pref = get(a);
+    if (!(pref === 'app' && IOS)) e.preventDefault();
+    if (pref === 'app' && IOS) {  // 直接改連結再讓瀏覽器照常開啟，才算使用者點擊
+      el.href = a.ios === 'same' ? el.href : a.ios; el.target = '_self'; return;
+    }
     if (pref === 'app') openApp(a, el.href, label);
     else if (pref === 'web') openWeb(el.href);
     else ask(a, el.href, label);

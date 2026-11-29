@@ -324,7 +324,7 @@ section.tdeals{margin-top:34px}.tdeals h2 small{font-size:.8rem;color:var(--sub)
 .omodal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;z-index:999}
 .obox{background:var(--paper,#fff);color:var(--ink,#222);width:100%;max-width:420px;border-radius:18px 18px 0 0;padding:18px 18px 22px;display:grid;gap:10px;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
 .obox b{font-size:1.05rem}.obox p{margin:0;color:#868e96;font-size:.88rem}
-.obox button{font:inherit;font-weight:700;padding:12px;border-radius:12px;border:2px solid #3f2a22;background:#fff}
+.obox button,.obox a.oapp{display:block;text-align:center;text-decoration:none;font:inherit;font-weight:700;padding:12px;border-radius:12px;border:2px solid #3f2a22;background:#fff}
 .obox .oapp{background:#ff8a3d;color:#fff;border-color:#3f2a22}
 .obox label{font-size:.88rem}.obox small{color:#adb5bd}
 .otoast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#3f2a22;color:#fff;padding:9px 14px;border-radius:999px;font-size:.85rem;z-index:1000;max-width:90%}
