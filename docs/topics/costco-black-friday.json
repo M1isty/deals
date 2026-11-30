@@ -3,7 +3,7 @@
  "category": "Hero_wowitem",
  "title": "好市多黑色購物週 每日特價",
  "desc": "好市多官網「黑色購物週」優惠，每天自動更新：商品圖、特價、原價、省多少、限購一次看。",
- "updated": "2026-11-30T01:40+08:00",
+ "updated": "2026-12-01T06:22+08:00",
  "items": {
   "152535@2026-11-23": {
    "code": "152535",
@@ -2867,7 +2867,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Tommy-Hilfiger-Mens-Crew-Neck-Sweater/p/2010516",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
-   "live": true
+   "live": false
   },
   "221647@2026-11-30": {
    "code": "221647",
@@ -2972,7 +2972,7 @@
    "base": 549,
    "save": 110,
    "pct": 20,
-   "limit": 5,
+   "limit": 1,
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h53/h29/50344408350750.jpg",
@@ -3132,7 +3132,7 @@
    "base": 1049,
    "save": 250,
    "pct": 24,
-   "limit": 4,
+   "limit": null,
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h21/hb3/509161244426270.jpg",
@@ -3219,7 +3219,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Puma-Mens-Quarter-Socks-6-Pack/p/158505",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
-   "live": true
+   "live": false
   },
   "158062@2026-11-30": {
    "code": "158062",
@@ -3392,7 +3392,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hc2/hbd/384281342967838.jpg",
-   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/198-cm-65-ft-Pre-Lit-LED-Tree/p/1785079",
+   "url": "https://www.costco.com.tw/Bedding/p/1785079",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -3475,7 +3475,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Calvin-Klein-Mens-Polar-Fleece-Shirt-Jacket/p/2010526",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
-   "live": true
+   "live": false
   },
   "139916@2026-11-30": {
    "code": "139916",
@@ -3680,7 +3680,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h0c/hfe/369281203077150.jpg",
-   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Lifetime-Bypass-Folding-Chair-4-Pack-Set-White/p/1896901",
+   "url": "https://www.costco.com.tw/Patio-Furniture/p/1896901",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -3856,7 +3856,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h6e/h8d/87830058631198.jpg",
-   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Youtheory-Turmeric-Extra-Strength-180-Capsules/p/126942",
+   "url": "https://www.costco.com.tw/p/126942",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -4736,7 +4736,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha1/haf/492247825023006.jpg",
-   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/25-inch-LED-Dog-Family-3-Piece-Set/p/1929711",
+   "url": "https://www.costco.com.tw/Bedding/p/1929711",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -4812,7 +4812,7 @@
    "base": 1349,
    "save": 290,
    "pct": 21,
-   "limit": 4,
+   "limit": null,
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h93/hbe/523569935941662.jpg",
@@ -4896,7 +4896,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h4c/hcb/138871497654302.jpg",
-   "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Sports-Energy/aminoVITAL-GOLD-BCAA-47-g-X-30-Pack/p/139733",
+   "url": "https://www.costco.com.tw/Sports-Performance/Sports-Energy/p/139733",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -5008,7 +5008,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hf4/hdc/422090964238366.jpg",
-   "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/SHARP-Sterilization-Warm-Dryer-UD-HB1T-W/p/158971",
+   "url": "https://www.costco.com.tw/Cooling-Heating-Air-Treatment/Heating-Cooling/p/158971",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -5424,7 +5424,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h01/hfa/362804913831966.jpg",
-   "url": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Exterior-Car-Care/Soft99-Glass-Compound-Roll-On-100-ml-X-2-Pack/p/153947",
+   "url": "https://www.costco.com.tw/Automotive/p/153947",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -5763,7 +5763,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Tommy-Hilfiger-Mens-14-Zip-Sweater/p/2010517",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
-   "live": true
+   "live": false
   },
   "163897@2026-11-30": {
    "code": "163897",
@@ -5824,7 +5824,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hab/hbb/506668911067166.jpg",
-   "url": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Hair-Skin-Care-Tools/Nueva-Volta-Face-Massaging-Skincare-Device-NR-05/p/162336",
+   "url": "https://www.costco.com.tw/Hair-Skin-Care-Tools/p/162336",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -5859,7 +5859,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Caterpillar-Mens-Fleece-Hoodie/p/159414",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
-   "live": true
+   "live": false
   },
   "156159@2026-11-30": {
    "code": "156159",
@@ -5952,7 +5952,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hda/h03/223676583051294.jpg",
-   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Reverie-Hydrophilic-Foam-Pillow-62-cm-X-40-cm-X-12-cm/p/143754",
+   "url": "https://www.costco.com.tw/Bedding/p/143754",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -6240,7 +6240,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/he6/h83/185158984695838.jpg",
-   "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/Dyson-HP-Series-Air-Purifier-Filter-2-Pack/p/141920",
+   "url": "https://www.costco.com.tw/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/p/141920",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -6432,7 +6432,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd9/h66/468568715624478.jpg",
-   "url": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Hair-Skin-Care-Tools/Philips-Wet-and-Dry-Epilator-BRE71900/p/161122",
+   "url": "https://www.costco.com.tw/Hair-Skin-Care-Tools/p/161122",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -6464,7 +6464,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h81/hd8/396189776838686.jpg",
-   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/La-Belle-Washable-Cloud-Hug-Comforter-180-cm-X-210-cm-Pink/p/156897",
+   "url": "https://www.costco.com.tw/Bedding/p/156897",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -6656,7 +6656,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/he3/h2b/403519327961118.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Ecodoo-Black-Soap-Liquid-1-L-X-2-Count/p/1137345",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/p/1137345",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -6675,7 +6675,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Lole-Mens-Lightweight-Down-Jacket/p/6321200",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
-   "live": true
+   "live": false
   },
   "1851634@2026-11-30": {
    "code": "1851634",
@@ -7040,7 +7040,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd9/hf4/278946247016478.jpg",
-   "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Aiden-Ivy-Fabric-Modular/p/1812589",
+   "url": "https://www.costco.com.tw/p/1812589",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -8064,7 +8064,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h67/hea/345530192625694.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Pest-Control-Air-Care/-A/p/152658",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/p/152658",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -8080,7 +8080,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hb4/h66/345530190921758.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Pest-Control-Air-Care/-A/p/152657",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/p/152657",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -9907,7 +9907,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/24-inch-Christmas-Decorated-Wreath-Metallic/p/164456",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
-   "live": true
+   "live": false
   },
   "156015@2026-11-30": {
    "code": "156015",
@@ -9939,6 +9939,38 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Coats-Jackets/Gerry-Youth-Softshell-Jacket/p/2009562",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
+   "live": true
+  },
+  "2010516@2026-12-01": {
+   "code": "2010516",
+   "name": "Tommy Hilfiger 男圓領毛衣",
+   "price": 799,
+   "base": 999,
+   "save": 200,
+   "pct": 20,
+   "limit": null,
+   "start": "2026-12-01T00:00+08:00",
+   "end": "2026-12-06T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h60/h36/507675056373790.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Tommy-Hilfiger-Mens-Crew-Neck-Sweater/p/2010516",
+   "online": false,
+   "first_seen": "2026-12-01T06:22+08:00",
+   "live": true
+  },
+  "158505@2026-12-01": {
+   "code": "158505",
+   "name": "Puma 男踝襪 6入",
+   "price": 299,
+   "base": 399,
+   "save": 100,
+   "pct": 25,
+   "limit": 4,
+   "start": "2026-12-01T00:00+08:00",
+   "end": "2026-12-06T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hbd/h56/503356309635102.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Puma-Mens-Quarter-Socks-6-Pack/p/158505",
+   "online": false,
+   "first_seen": "2026-12-01T06:22+08:00",
    "live": true
   }
  }
