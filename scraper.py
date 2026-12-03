@@ -316,8 +316,27 @@ def run(day: dt.date) -> dict:
     }
 
 
+def missing_days(back: int = 4) -> list[dt.date]:
+    """最近幾期中還沒產生的（GitHub 排程常延遲或漏跑，靠這個補齊）。"""
+    last = edition_date(None)
+    days = [last - dt.timedelta(days=i) for i in range(back - 1, -1, -1)]
+    return [d for d in days if not (DATA / f"{d.isoformat()}.json").exists()]
+
+
 def main():
-    day = edition_date(sys.argv[1] if len(sys.argv) > 1 else None)
+    arg = sys.argv[1] if len(sys.argv) > 1 else None
+    if arg == "--missing":
+        print(" ".join(d.isoformat() for d in missing_days()))
+        return
+    if arg:
+        build(dt.date.fromisoformat(arg))
+        return
+    todo = missing_days() or [edition_date(None)]
+    for d in todo:
+        build(d)
+
+
+def build(day: dt.date):
     data = run(day)
     DATA.mkdir(parents=True, exist_ok=True)
     out = DATA / f"{day.isoformat()}.json"

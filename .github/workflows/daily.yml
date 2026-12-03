@@ -2,7 +2,14 @@ name: 每日好康懶人包
 
 on:
   schedule:
-    - cron: "5 9 * * *"   # 每天台北時間 17:05
+    # GitHub 排程常延遲好幾小時甚至漏跑，所以一天排多次；沒有缺期就只更新專題，不重抓新聞
+    - cron: "10 9 * * *"    # 台北 17:10
+    - cron: "40 10 * * *"   # 18:40
+    - cron: "10 12 * * *"   # 20:10
+    - cron: "40 14 * * *"   # 22:40
+    - cron: "10 17 * * *"   # 01:10
+    - cron: "10 21 * * *"   # 05:10
+    - cron: "10 1 * * *"    # 09:10
   push:                    # 程式或設定一更新就自動重跑（機器人的 docs 提交不會觸發）
     branches: [main]
     paths:
@@ -39,10 +46,17 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: 檢查有沒有缺期
+        id: chk
+        run: |
+          M=$(python scraper.py --missing)
+          echo "缺期：${M:-無}"
+          if [ -n "$M" ] || [ "${{ github.event_name }}" != "schedule" ]; then echo "need=1" >> $GITHUB_OUTPUT; fi
       - name: 收集媒體 RSS
         run: python feeds.py
         continue-on-error: true
-      - name: 抓取 PTT 省錢版
+      - name: 抓取 PTT 省錢版（自動補齊缺的期數）
+        if: steps.chk.outputs.need == '1'
         run: python scraper.py ${{ github.event.inputs.date }}
       - name: 熱門專題（好市多官網優惠）
         run: python costco.py
@@ -51,6 +65,7 @@ jobs:
         run: python kfc.py
         continue-on-error: true
       - name: 旅行社優惠
+        if: steps.chk.outputs.need == '1'
         run: python travel_deals.py
         continue-on-error: true
       - name: 產生網頁
