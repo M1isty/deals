@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-05T16:58+08:00",
+ "updated": "2026-12-06T01:56+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -7212,7 +7212,7 @@
    "base": 1199,
    "save": 240,
    "pct": 20,
-   "limit": 5,
+   "limit": null,
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h91/h11/491336047460382.jpg",
@@ -9472,7 +9472,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h2f/h6d/81353816047646.jpg",
-   "url": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Car-Oils-Fluids/Tunap-978-Combustion-Chamber-Cleaner-200-ml-X-2-Pack/p/134297",
+   "url": "https://www.costco.com.tw/Automotive/p/134297",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -10428,7 +10428,7 @@
    "base": 989,
    "save": 200,
    "pct": 20,
-   "limit": 3,
+   "limit": null,
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h0e/ha0/308411336523806.jpg",
@@ -14627,7 +14627,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Teva-Mens-Outdoor-Sandal/p/157325",
    "online": false,
    "first_seen": "2026-12-01T06:22+08:00",
-   "live": true
+   "live": false
   },
   "152052@2026-11-30": {
    "code": "152052",
@@ -15507,6 +15507,22 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Towels/Imabari-100-Cotton-Bath-Towel-70-cm-X-130-cm/p/126386",
    "online": false,
    "first_seen": "2026-12-04T14:59+08:00",
+   "live": true
+  },
+  "157325@": {
+   "code": "157325",
+   "name": "Teva 男戶外機能涼鞋",
+   "price": 1449,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hf0/h0b/485340623044638.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Teva-Mens-Outdoor-Sandal/p/157325",
+   "online": false,
+   "first_seen": "2026-12-06T01:56+08:00",
    "live": true
   }
  }
