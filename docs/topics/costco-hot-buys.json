@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-05T10:53+08:00",
+ "updated": "2026-12-05T16:58+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -7212,7 +7212,7 @@
    "base": 1199,
    "save": 240,
    "pct": 20,
-   "limit": null,
+   "limit": 5,
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h91/h11/491336047460382.jpg",
