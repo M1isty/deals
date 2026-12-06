@@ -3,7 +3,7 @@
  "category": "Hero_wowitem",
  "title": "好市多黑色購物週 每日特價",
  "desc": "好市多官網「黑色購物週」優惠，每天自動更新：商品圖、特價、原價、省多少、限購一次看。",
- "updated": "2026-12-06T10:16+08:00",
+ "updated": "2026-12-06T16:49+08:00",
  "items": {
   "152535@2026-11-23": {
    "code": "152535",
@@ -5212,7 +5212,7 @@
    "base": 299,
    "save": 60,
    "pct": 20,
-   "limit": 5,
+   "limit": null,
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-06T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h3a/hd3/492247744413726.jpg",
