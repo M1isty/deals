@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-07T17:46+08:00",
+ "updated": "2026-12-08T06:47+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -4275,7 +4275,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Prepared-Canned-Food/Kewpie-Roasted-Sesame-Dressing-1-L-X-432-Count/p/3536022",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "3108994@": {
    "code": "3108994",
@@ -16216,10 +16216,10 @@
   "436011@2026-12-07": {
    "code": "436011",
    "name": "品客 章魚燒風味洋芋片 48公克 X 12入",
-   "price": 299,
-   "base": 359,
+   "price": 259,
+   "base": 319,
    "save": 60,
-   "pct": 17,
+   "pct": 19,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
@@ -16451,6 +16451,22 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Tommy-Hilfiger-Mens-Multi-Pocket-Jacket/p/2010514",
    "online": false,
    "first_seen": "2026-12-07T17:46+08:00",
+   "live": true
+  },
+  "3536022@2026-12-07": {
+   "code": "3536022",
+   "name": "Kewpie 焙煎胡麻醬 1公升 X 432入",
+   "price": 85999,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": "2026-12-07T00:00+08:00",
+   "end": "2026-12-13T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h91/h75/452750413430814.jpg",
+   "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Prepared-Canned-Food/Kewpie-Roasted-Sesame-Dressing-1-L-X-432-Count/p/3536022",
+   "online": true,
+   "first_seen": "2026-12-08T06:47+08:00",
    "live": true
   }
  }
