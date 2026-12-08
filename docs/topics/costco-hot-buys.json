@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-08T08:02+08:00",
+ "updated": "2026-12-08T09:51+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3363,7 +3363,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Pocky-Seasonal-Limited-Edition-Matcha-Strawberry-6-Pack-Set/p/437561",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "146876@": {
    "code": "146876",
@@ -16467,6 +16467,22 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Prepared-Canned-Food/Kewpie-Roasted-Sesame-Dressing-1-L-X-432-Count/p/3536022",
    "online": true,
    "first_seen": "2026-12-08T06:47+08:00",
+   "live": true
+  },
+  "1813253@2026-12-08": {
+   "code": "1813253",
+   "name": "Lole 瑜珈墊含彈力帶",
+   "price": 519,
+   "base": 649,
+   "save": 130,
+   "pct": 20,
+   "limit": null,
+   "start": "2026-12-08T00:00+08:00",
+   "end": "2026-12-20T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h94/h59/417417249652766.jpg",
+   "url": "https://www.costco.com.tw/Sports-Lifestyle/Sports-Fitness/Fitness-Equipment-Accessories/Lole-Prima-Yoga-Mat-with-Strap/p/1813253",
+   "online": true,
+   "first_seen": "2026-12-08T09:51+08:00",
    "live": true
   }
  }
