@@ -152,6 +152,24 @@ RANGE_RE = re.compile(
     r"(\d{1,2}/\d{1,2})\s*(?:[（(][一二三四五六日][)）])?\s*(?:\d{1,2}:\d{2})?\s*[-~～至到]\s*"
     r"(\d{1,2}/\d{1,2})")
 ORIG_RE = re.compile(r"原價\s*(?:NT)?\$?\s*([\d,]{2,7})")
+def extract_codes(title: str, body: str) -> list[str]:
+    """抓優惠碼：「優惠碼：XXXX」、中文代碼【就愛烤雞】、肯德基／必勝客 5 位數優惠代號。"""
+    out = list(dict.fromkeys(CODE_RE.findall(body)))
+    zh = CODE_ZH_RE.findall(body)
+    for line in re.split(r"[。\n]", body):  # 同一句提到「碼」的【】『』都算代碼
+        if "碼" in line:
+            zh += re.findall(r"[【『]([^】』\s]{2,12})[】』]", line)
+    for m in zh:
+        if m not in out:
+            out.append(m)
+    if re.search(r"肯德基|KFC|必勝客|Pizza ?Hut", title + body[:300], re.I):
+        for m in re.findall(r"(?<![\d$.,])(\d{5})(?![\d%元])", body):
+            if m not in out and not m.startswith(("19", "20")):
+                out.append(m)
+    return out[:8]
+
+
+CODE_ZH_RE = re.compile(r"(?:優惠碼|折扣碼|代碼|輸入|輸碼)\s*[:：]?\s*[「【『]([^」】』\s]{2,12})[」】』]")
 CODE_RE = re.compile(r"(?:優惠碼|折扣碼|序號|代碼|折扣代碼|promo code)\s*[:：]?\s*([A-Za-z0-9]{4,20})", re.I)
 
 
@@ -232,7 +250,7 @@ def build_item(p: dict) -> dict | None:
     orig = "$" + om.group(1).replace(",", "") if om else None
     rm = RANGE_RE.search(body) or RANGE_RE.search(title)
     valid = f"{rm.group(1)}–{rm.group(2)}" if rm else "效期未標示"
-    codes = sorted(set(CODE_RE.findall(body)))[:4]
+    codes = extract_codes(title, body)
     t = dt.datetime.fromtimestamp(p["ts"], TZ)
     return {
         "title": title,
