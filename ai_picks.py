@@ -1,7 +1,8 @@
 """AI 超值精選：把當期所有好康交給 AI 評分，挑出最划算的幾則並寫一句理由。
 
-在 GitHub Actions 裡用 GitHub Models（免費，靠內建的 GITHUB_TOKEN，不用另外申請金鑰）。
-沒有 token 或呼叫失敗時什麼都不改，網頁會照舊用 PTT 推文數排出的精選。
+用 Claude API（Anthropic）。金鑰放在 GitHub 儲存庫的 Secret：ANTHROPIC_API_KEY。
+沒有金鑰或呼叫失敗時什麼都不改，網頁會照舊用 PTT 推文數排出的精選。
+（GitHub Models 已於 2026/7/30 停止服務，所以不能再用 GITHUB_TOKEN 免費呼叫。）
 
 用法：python ai_picks.py [YYYY-MM-DD ...]   （不給日期 = 最近 3 期中還沒做過 AI 精選的）
 """
@@ -17,8 +18,8 @@ import requests
 
 ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT / "docs" / "data"
-API = "https://models.github.ai/inference/chat/completions"
-MODEL = os.environ.get("AI_MODEL", "openai/gpt-4.1-mini")
+API = "https://api.anthropic.com/v1/messages"
+MODEL = os.environ.get("AI_MODEL", "claude-haiku-5-5")
 N_PICK = 8
 
 PROMPT = """你是台灣省錢社群的編輯。下面是今天收集到的優惠清單（每行：編號｜分類｜店家｜標題｜價格｜重點）。
@@ -52,17 +53,17 @@ def candidates(ed: dict) -> list[dict]:
     return out[:90]  # 免費額度單次輸入有限，最多送 90 則
 
 
-def ask(items: list[dict], token: str) -> list[dict]:
+def ask(items: list[dict], key: str) -> list[dict]:
     lines = "\n".join(f"{n}｜{compact(i)}" for n, i in enumerate(items))
-    r = requests.post(API, timeout=90, headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
-                               "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
-                      json={"model": MODEL, "temperature": 0.2, "response_format": {"type": "json_object"},
+    r = requests.post(API, timeout=120, headers={"x-api-key": key, "anthropic-version": "2023-06-01",
+                                                 "content-type": "application/json"},
+                      json={"model": MODEL, "max_tokens": 1500, "temperature": 0.2,
                             "messages": [{"role": "user", "content": PROMPT.format(n=N_PICK, items=lines)}]})
-    if r.status_code != 200 or not r.text.strip().startswith("{"):
+    if r.status_code != 200:
         raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]!r}")
-    txt = r.json()["choices"][0]["message"]["content"]
-    txt = re.sub(r"^```(json)?|```$", "", txt.strip())
-    return json.loads(txt).get("picks", [])
+    txt = "".join(b.get("text", "") for b in r.json().get("content", []))
+    m = re.search(r"\{.*\}", txt, re.S)
+    return json.loads(m.group(0) if m else txt).get("picks", [])
 
 
 def process(path: pathlib.Path, token: str) -> bool:
@@ -90,9 +91,9 @@ def process(path: pathlib.Path, token: str) -> bool:
 
 
 def main():
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_MODELS_TOKEN")
+    token = os.environ.get("ANTHROPIC_API_KEY")
     if not token:
-        print("[ai] 沒有 GITHUB_TOKEN，略過 AI 精選")
+        print("[ai] 沒有設定 ANTHROPIC_API_KEY，略過 AI 精選（網頁照舊用推文數精選）")
         return
     if len(sys.argv) > 1:
         paths = [DATA / f"{d}.json" for d in sys.argv[1:]]

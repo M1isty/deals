@@ -31,7 +31,6 @@ on:
 
 permissions:
   contents: write
-  models: read
 
 concurrency:
   group: daily-deals
@@ -59,9 +58,9 @@ jobs:
       - name: 抓取 PTT 省錢版（自動補齊缺的期數）
         if: steps.chk.outputs.need == '1'
         run: python scraper.py ${{ github.event.inputs.date }}
-      - name: AI 超值精選（GitHub Models）
+      - name: AI 超值精選（Claude API）
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python ai_picks.py
         continue-on-error: true
       - name: 熱門專題（好市多官網優惠）
