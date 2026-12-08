@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-08T13:23+08:00",
+ "updated": "2026-12-08T13:29+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3475,7 +3475,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Jezebel-Ladies-Tiered-Dress/p/1982075",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "160176@": {
    "code": "160176",
@@ -15059,7 +15059,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Storage-Organization/Storage-Containers-Hooks/3-Tier-Hudson-Bar-Cart/p/172241",
    "online": true,
    "first_seen": "2026-12-02T14:49+08:00",
-   "live": true
+   "live": false
   },
   "1862009@": {
    "code": "1862009",
@@ -15075,7 +15075,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Dining-Sets/Bayside-Furnishings-Gas-Lift-Barstool/p/1862009",
    "online": true,
    "first_seen": "2026-12-02T14:49+08:00",
-   "live": true
+   "live": false
   },
   "7771648@": {
    "code": "7771648",
