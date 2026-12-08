@@ -1,7 +1,11 @@
 """AI 超值精選：把當期所有好康交給 AI 評分，挑出最划算的幾則並寫一句理由。
 
-用 Claude API（Anthropic）。金鑰放在 GitHub 儲存庫的 Secret：ANTHROPIC_API_KEY。
-沒有金鑰或呼叫失敗時什麼都不改，網頁會照舊用 PTT 推文數排出的精選。
+依序嘗試下列 AI（有設定哪個金鑰就用哪個，前一個失敗自動換下一個）：
+  GEMINI_API_KEY    Google AI Studio 免費方案（Gemini Flash，不用信用卡）← 建議
+  GROQ_API_KEY      Groq 免費方案（不用信用卡）
+  OPENROUTER_API_KEY OpenRouter 的 :free 模型
+  ANTHROPIC_API_KEY Claude（付費）
+金鑰放在 GitHub 儲存庫的 Secrets。全部沒有或都失敗時什麼都不改，網頁照舊用 PTT 推文數排出的精選。
 （GitHub Models 已於 2026/7/30 停止服務，所以不能再用 GITHUB_TOKEN 免費呼叫。）
 
 用法：python ai_picks.py [YYYY-MM-DD ...]   （不給日期 = 最近 3 期中還沒做過 AI 精選的）
@@ -18,8 +22,14 @@ import requests
 
 ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT / "docs" / "data"
-API = "https://api.anthropic.com/v1/messages"
-MODEL = os.environ.get("AI_MODEL", "claude-haiku-5-5")
+# (金鑰環境變數, OpenAI 相容端點, 預設模型)
+PROVIDERS = [
+    ("GEMINI_API_KEY", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", "gemini-flash-latest"),
+    ("GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions", "openai/gpt-oss-120b"),
+    ("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions", "openrouter/free"),
+    ("ANTHROPIC_API_KEY", "https://api.anthropic.com/v1/messages", "claude-haiku-5-5"),
+]
+MODEL = ""
 N_PICK = 8
 
 PROMPT = """你是台灣省錢社群的編輯。下面是今天收集到的優惠清單（每行：編號｜分類｜店家｜標題｜價格｜重點）。
@@ -53,17 +63,43 @@ def candidates(ed: dict) -> list[dict]:
     return out[:90]  # 免費額度單次輸入有限，最多送 90 則
 
 
-def ask(items: list[dict], key: str) -> list[dict]:
-    lines = "\n".join(f"{n}｜{compact(i)}" for n, i in enumerate(items))
-    r = requests.post(API, timeout=120, headers={"x-api-key": key, "anthropic-version": "2023-06-01",
-                                                 "content-type": "application/json"},
-                      json={"model": MODEL, "max_tokens": 1500, "temperature": 0.2,
-                            "messages": [{"role": "user", "content": PROMPT.format(n=N_PICK, items=lines)}]})
-    if r.status_code != 200:
-        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]!r}")
-    txt = "".join(b.get("text", "") for b in r.json().get("content", []))
+def _parse(txt: str) -> list[dict]:
     m = re.search(r"\{.*\}", txt, re.S)
     return json.loads(m.group(0) if m else txt).get("picks", [])
+
+
+def ask(items: list[dict], _token: str = "") -> list[dict]:
+    global MODEL
+    prompt = PROMPT.format(n=N_PICK, items="\n".join(f"{n}｜{compact(i)}" for n, i in enumerate(items)))
+    errs = []
+    for env, url, model in PROVIDERS:
+        key = os.environ.get(env)
+        if not key:
+            continue
+        model = os.environ.get(env.replace("_API_KEY", "_MODEL"), model)
+        try:
+            if "anthropic" in url:
+                r = requests.post(url, timeout=120, headers={"x-api-key": key, "anthropic-version": "2023-06-01"},
+                                  json={"model": model, "max_tokens": 1500, "temperature": 0.2,
+                                        "messages": [{"role": "user", "content": prompt}]})
+                ok = r.status_code == 200
+                txt = "".join(b.get("text", "") for b in r.json().get("content", [])) if ok else ""
+            else:
+                r = requests.post(url, timeout=120, headers={"Authorization": f"Bearer {key}"},
+                                  json={"model": model, "temperature": 0.2,
+                                        "messages": [{"role": "user", "content": prompt}]})
+                ok = r.status_code == 200
+                txt = r.json()["choices"][0]["message"]["content"] if ok else ""
+            if not ok:
+                raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]!r}")
+            picks = _parse(txt)
+            if picks:
+                MODEL = model
+                return picks
+            raise RuntimeError("回傳沒有 picks")
+        except Exception as err:
+            errs.append(f"{env}: {err}")
+    raise RuntimeError("；".join(errs) or "沒有可用的 AI 金鑰")
 
 
 def process(path: pathlib.Path, token: str) -> bool:
@@ -91,9 +127,9 @@ def process(path: pathlib.Path, token: str) -> bool:
 
 
 def main():
-    token = os.environ.get("ANTHROPIC_API_KEY")
+    token = "x" if any(os.environ.get(p[0]) for p in PROVIDERS) else ""
     if not token:
-        print("[ai] 沒有設定 ANTHROPIC_API_KEY，略過 AI 精選（網頁照舊用推文數精選）")
+        print("[ai] 沒有設定任何 AI 金鑰（GEMINI_API_KEY 等），略過 AI 精選（網頁照舊用推文數精選）")
         return
     if len(sys.argv) > 1:
         paths = [DATA / f"{d}.json" for d in sys.argv[1:]]
