@@ -17,6 +17,7 @@ import os
 import pathlib
 import re
 import sys
+import time
 
 import requests
 
@@ -24,7 +25,8 @@ ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT / "docs" / "data"
 # (金鑰環境變數, OpenAI 相容端點, 預設模型)
 PROVIDERS = [
-    ("GEMINI_API_KEY", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", "gemini-flash-latest"),
+    ("GEMINI_API_KEY", "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+     "gemini-flash-latest,gemini-flash-lite-latest,gemini-2.5-flash"),
     ("GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions", "openai/gpt-oss-120b"),
     ("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions", "openrouter/free"),
     ("ANTHROPIC_API_KEY", "https://api.anthropic.com/v1/messages", "claude-haiku-5-5"),
@@ -68,6 +70,27 @@ def _parse(txt: str) -> list[dict]:
     return json.loads(m.group(0) if m else txt).get("picks", [])
 
 
+class _Busy(RuntimeError):
+    pass
+
+
+def _call(url: str, key: str, model: str, prompt: str) -> str:
+    if "anthropic" in url:
+        r = requests.post(url, timeout=120, headers={"x-api-key": key, "anthropic-version": "2023-06-01"},
+                          json={"model": model, "max_tokens": 1500, "temperature": 0.2,
+                                "messages": [{"role": "user", "content": prompt}]})
+    else:
+        r = requests.post(url, timeout=120, headers={"Authorization": f"Bearer {key}"},
+                          json={"model": model, "temperature": 0.2, "messages": [{"role": "user", "content": prompt}]})
+    if r.status_code in (429, 500, 502, 503, 529):
+        raise _Busy(f"HTTP {r.status_code}")
+    if r.status_code != 200:
+        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]!r}")
+    if "anthropic" in url:
+        return "".join(b.get("text", "") for b in r.json().get("content", []))
+    return r.json()["choices"][0]["message"]["content"]
+
+
 def ask(items: list[dict], _token: str = "") -> list[dict]:
     global MODEL
     prompt = PROMPT.format(n=N_PICK, items="\n".join(f"{n}｜{compact(i)}" for n, i in enumerate(items)))
@@ -76,29 +99,21 @@ def ask(items: list[dict], _token: str = "") -> list[dict]:
         key = os.environ.get(env)
         if not key:
             continue
-        model = os.environ.get(env.replace("_API_KEY", "_MODEL"), model)
-        try:
-            if "anthropic" in url:
-                r = requests.post(url, timeout=120, headers={"x-api-key": key, "anthropic-version": "2023-06-01"},
-                                  json={"model": model, "max_tokens": 1500, "temperature": 0.2,
-                                        "messages": [{"role": "user", "content": prompt}]})
-                ok = r.status_code == 200
-                txt = "".join(b.get("text", "") for b in r.json().get("content", [])) if ok else ""
-            else:
-                r = requests.post(url, timeout=120, headers={"Authorization": f"Bearer {key}"},
-                                  json={"model": model, "temperature": 0.2,
-                                        "messages": [{"role": "user", "content": prompt}]})
-                ok = r.status_code == 200
-                txt = r.json()["choices"][0]["message"]["content"] if ok else ""
-            if not ok:
-                raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]!r}")
-            picks = _parse(txt)
-            if picks:
-                MODEL = model
-                return picks
-            raise RuntimeError("回傳沒有 picks")
-        except Exception as err:
-            errs.append(f"{env}: {err}")
+        for model in os.environ.get(env.replace("_API_KEY", "_MODEL"), model).split(","):
+          for attempt in range(3):  # 503 忙碌／429 限流 → 等一下再試，再不行換下一個模型
+            try:
+                txt = _call(url, key, model.strip(), prompt)
+                picks = _parse(txt)
+                if picks:
+                    MODEL = model.strip()
+                    return picks
+                raise RuntimeError("回傳沒有 picks")
+            except _Busy as err:
+                errs.append(f"{env}/{model}: {err}")
+                time.sleep(10 * (attempt + 1))
+            except Exception as err:
+                errs.append(f"{env}/{model}: {err}")
+                break
     raise RuntimeError("；".join(errs) or "沒有可用的 AI 金鑰")
 
 
