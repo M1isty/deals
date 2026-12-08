@@ -171,6 +171,8 @@ def _links(it: dict) -> str:
 
 def card(it: dict, big: bool = False, row: bool = False) -> str:
     notes = [n for n in it.get("notes", []) if not n.startswith("來源：")]
+    if it.get("ai_reason"):
+        notes = ["🤖 " + it["ai_reason"]] + notes
     desc = f'<p class="desc">{e(notes[0])}</p>' if notes else ""
     more = "".join(f'<p class="more">{e(n)}</p>' for n in notes[1:])
     codes = "".join(f'<span class="codebox"><code>{e(c)}</code><button class="code notranslate" data-code="{e(c)}" data-en="Copy">複製</button></span>'
@@ -180,13 +182,24 @@ def card(it: dict, big: bool = False, row: bool = False) -> str:
     src = "ptt" if it.get("ptt") else "news"
     search = e((it["title"] + " " + it["store"] + " " + " ".join(notes)).lower())
     cls = "card" + (" big" if big else "") + (" row" if row else "")
+    copyall = ""
+    if row or it.get("codes"):  # 優惠券：一鍵複製整則內容（標題、說明、代碼、期限、連結）
+        txt = [f"【{it['store']}】{it['title']}"] + [n for n in notes if not n.startswith("🤖")]
+        if it.get("codes"):
+            txt.append("代碼：" + "、".join(it["codes"]))
+        if it.get("valid") and it["valid"] != "效期未標示":
+            txt.append("期限：" + it["valid"])
+        if it.get("link") or it.get("ptt"):
+            txt.append(it.get("link") or it.get("ptt"))
+        copyall = f'<button class="code copyall notranslate" data-code="{e(chr(10).join(txt))}" data-en="Copy all">📋 複製內容</button>'
+
     return f"""<article class="{cls}" data-valid="{e(it['valid'])}" data-src="{src}" data-q="{search}">
 <div class="ic">{it['icon']}</div>
 <div class="bd">
 <div class="meta"><b class="store">{e(it['store'])}</b><span class="valid">{e(it['valid'])}</span><span class="ended">{T("已結束", "Ended")}</span>{heat}</div>
 <div class="hd"><h3>{e(it['title'])}</h3>{f'<span class="hl">{e(hl)}</span>' if hl else ''}</div>
 {desc}{more}{f'<div class="codes">{codes}</div>' if codes else ''}
-<p class="links">{_links(it)}<time>{e(it['posted'])}</time></p>
+<p class="links">{copyall}{_links(it)}<time>{e(it['posted'])}</time></p>
 </div></article>"""
 
 
@@ -205,7 +218,10 @@ def daily_box() -> str:
 
 def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: list | None = None) -> str:
     d = dt.date.fromisoformat(ed["date"])
-    secs = ed["sections"]
+    secs = dict(ed["sections"])
+    ai = bool(ed.get("ai_picks"))
+    if ai:  # AI 從全部好康挑出的精選取代「推文數」精選
+        secs["picks"] = ed["ai_picks"]
     tabs = "".join(
         f'<a class="tab t-{k}" href="#{k}">{ic} {T(TAB_NAMES[k], EN[k][0])}<b class="notranslate">{len(secs.get(k, []))}</b></a>'
         for k, ic, _, _ in SECTIONS)
@@ -217,7 +233,7 @@ def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: 
         if k == "draws":
             cards = daily_box() + cards
         body.append(f"""<section id="{k}" class="sec s-{k}">
-<h2><span class="no">{n:02d}</span><span class="t">{ic} {T(name, EN[k][1])}</span><small>{T(sub, EN[k][2])}</small><em>{len(items)} {T("則", "items")}</em></h2>
+<h2><span class="no">{n:02d}</span><span class="t">{ic} {T(name, EN[k][1])}</span><small>{T("🤖 AI 從今天 " + str(ed.get("count", "")) + " 則好康挑出最划算的", "AI-picked best value of the day") if (k == "picks" and ai) else T(sub, EN[k][2])}</small><em>{len(items)} {T("則", "items")}</em></h2>
 <div class="grid{' list' if k == 'coupons' else ''}">{cards}</div></section>""")
     title = f"{d.month}/{d.day} 好康懶人包"
     desc = "、".join(i["title"] for i in secs.get("picks", [])[:4])
