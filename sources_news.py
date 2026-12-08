@@ -107,6 +107,9 @@ def _norm(t: str) -> str:
     return re.sub(r"\W", "", t or "")
 
 
+CODE_RE = re.compile(r"(?:優惠碼|折扣碼|序號|代碼|折扣代碼|promo code)\s*[:：「【]?\s*([A-Za-z0-9]{4,20})", re.I)
+
+
 def enrich(items: list[dict], feed_rows: list[dict]) -> int:
     """用媒體 RSS 幫新聞卡片補上說明，並把連結換成原文網址。"""
     n = 0
@@ -128,6 +131,8 @@ def enrich(items: list[dict], feed_rows: list[dict]) -> int:
         if best and score >= 0.75 and best.get("desc"):
             it["notes"] = [snippet(best["desc"])]
             it["link"] = best["link"]
+            if not it.get("codes"):  # 說明裡有寫優惠碼就抓出來，卡片才有「複製」按鈕
+                it["codes"] = sorted(set(CODE_RE.findall(best["desc"])))[:4]
             n += 1
     return n
 

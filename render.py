@@ -183,15 +183,8 @@ def card(it: dict, big: bool = False, row: bool = False) -> str:
     search = e((it["title"] + " " + it["store"] + " " + " ".join(notes)).lower())
     cls = "card" + (" big" if big else "") + (" row" if row else "")
     copyall = ""
-    if row or it.get("codes"):  # 優惠券：一鍵複製整則內容（標題、說明、代碼、期限、連結）
-        txt = [f"【{it['store']}】{it['title']}"] + [n for n in notes if not n.startswith("🤖")]
-        if it.get("codes"):
-            txt.append("代碼：" + "、".join(it["codes"]))
-        if it.get("valid") and it["valid"] != "效期未標示":
-            txt.append("期限：" + it["valid"])
-        if it.get("link") or it.get("ptt"):
-            txt.append(it.get("link") or it.get("ptt"))
-        copyall = f'<button class="code copyall notranslate" data-code="{e(chr(10).join(txt))}" data-en="Copy all">📋 複製內容</button>'
+    if len(it.get("codes") or []) > 1:  # 多組優惠碼：一鍵全部複製（只複製代碼）
+        copyall = f'<button class="code copyall notranslate" data-code="{e(chr(10).join(it["codes"]))}" data-en="Copy all codes">📋 複製全部優惠碼</button>'
 
     return f"""<article class="{cls}" data-valid="{e(it['valid'])}" data-src="{src}" data-q="{search}">
 <div class="ic">{it['icon']}</div>
