@@ -54,10 +54,12 @@ def candidates(ed: dict) -> list[dict]:
 
 def ask(items: list[dict], token: str) -> list[dict]:
     lines = "\n".join(f"{n}｜{compact(i)}" for n, i in enumerate(items))
-    r = requests.post(API, timeout=90, headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+    r = requests.post(API, timeout=90, headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
+                               "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
                       json={"model": MODEL, "temperature": 0.2, "response_format": {"type": "json_object"},
                             "messages": [{"role": "user", "content": PROMPT.format(n=N_PICK, items=lines)}]})
-    r.raise_for_status()
+    if r.status_code != 200 or not r.text.strip().startswith("{"):
+        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]!r}")
     txt = r.json()["choices"][0]["message"]["content"]
     txt = re.sub(r"^```(json)?|```$", "", txt.strip())
     return json.loads(txt).get("picks", [])
