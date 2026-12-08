@@ -284,7 +284,7 @@ def run(day: dt.date) -> dict:
     # 各大賣場／通路活動（Google 新聞）
     news = []
     if os.environ.get("NEWS", "1") != "0":
-        news = sources_news.collect(get, start, end, sys.modules[__name__])
+        news = sources_news.collect(lambda u: get(u, tries=1), start, end, sys.modules[__name__])
         print(f"賣場新聞: {len(news)} 則", file=sys.stderr)
     ptt_n = len(items)
     items += news

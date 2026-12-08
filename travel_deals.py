@@ -86,6 +86,7 @@ def agency_of(title: str) -> str | None:
 
 
 def collect(fetch=get) -> dict:
+    fetch = sources_news.breaker(fetch)
     now = dt.datetime.now(TZ)
     since = now - dt.timedelta(days=DAYS)
     feed_rows = []

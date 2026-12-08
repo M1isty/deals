@@ -140,8 +140,27 @@ def classify(t: str, helpers, hint: str | None = None) -> str:
     return hint or "sales"
 
 
+def breaker(fetch, limit: int = 3):
+    """Google 新聞擋住 GitHub 主機時，每個查詢都會重試到逾時，整體會拖上一小時。
+    連續失敗 limit 次就直接放棄剩下的查詢（保留前一期資料／只用 PTT）。"""
+    state = {"fail": 0}
+
+    def wrapped(url: str) -> str:
+        if state["fail"] >= limit:
+            raise RuntimeError("Google 新聞暫時無法連線，略過")
+        try:
+            txt = fetch(url)
+            state["fail"] = 0
+            return txt
+        except Exception:
+            state["fail"] += 1
+            raise
+    return wrapped
+
+
 def collect(get, start: dt.datetime, end: dt.datetime, helpers) -> list[dict]:
     """get: 抓網頁的函式；helpers: scraper 模組（共用分類、價格、圖示規則）。"""
+    get = breaker(get)
     items, seen = [], set()
     for name, q in RETAILERS:
         try:
