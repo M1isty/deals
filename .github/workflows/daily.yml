@@ -57,7 +57,9 @@ jobs:
         continue-on-error: true
       - name: 抓取 PTT 省錢版（自動補齊缺的期數）
         if: steps.chk.outputs.need == '1'
-        run: python scraper.py ${{ github.event.inputs.date }}
+        timeout-minutes: 15   # 來源卡住時不要拖住整個流程，後面的專題、AI 精選照跑
+        continue-on-error: true
+        run: python -u scraper.py ${{ github.event.inputs.date }}
       - name: AI 超值精選（Gemini／Groq 免費方案）
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -74,6 +76,7 @@ jobs:
         continue-on-error: true
       - name: 旅行社優惠
         if: steps.chk.outputs.need == '1'
+        timeout-minutes: 10
         run: python travel_deals.py
         continue-on-error: true
       - name: 產生網頁
