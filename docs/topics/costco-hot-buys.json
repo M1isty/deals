@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-09T12:03+08:00",
+ "updated": "2026-12-09T13:38+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3347,7 +3347,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Cheetos-Shots-Multi-Pack-28-g-X-25-Pack/p/558988",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "437561@": {
    "code": "437561",
@@ -3379,7 +3379,7 @@
    "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-Ceramic-Heater-HP12202R/p/146876",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1767102@": {
    "code": "1767102",
@@ -3520,7 +3520,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h83/hf2/473819312979998.jpg",
-   "url": "https://www.costco.com.tw/Automotive/p/125480",
+   "url": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Car-Oils-Fluids/Castrol-EDGE-0W-20-Full-Synthetic-Motor-Oil-946-ml-x-6-Pack/p/125480",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3584,7 +3584,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h5b/had/502597357010974.jpg",
-   "url": "https://www.costco.com.tw/Clothing-Accessories/p/7789780",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Kirkland-Signature-Ladies-Travel-Pants/p/7789780",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3680,7 +3680,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h31/hcc/437687451189278.jpg",
-   "url": "https://www.costco.com.tw/p/1912979",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Tools-Storage/Richelieu-Garage-Organization-System-15-Piece-Set/p/1912979",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3715,7 +3715,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Glacier-Mens-Woven-Jogger/p/158209",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "152245@2026-11-23": {
    "code": "152245",
@@ -3776,7 +3776,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h63/h11/488918893035550.jpg",
-   "url": "https://www.costco.com.tw/Bedding/p/1851578",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Stitch-Bridge-Scene/p/1851578",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3824,7 +3824,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/hb6/86343449346078.jpg",
-   "url": "https://www.costco.com.tw/p/155809-B",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Filtration/EVERPURE-HS288T-PLUS-PurVive-Trio-4C2-Touch-Temperature-Control-Under-Sink-Filtration-System/p/155809-B",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3856,7 +3856,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/h38/421140860698654.jpg",
-   "url": "https://www.costco.com.tw/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/p/152925",
+   "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Hitachi-19-L-Air-Purifying-Dehumidifier-RD-380VC/p/152925",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3888,7 +3888,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha9/hc8/454769478107166.jpg",
-   "url": "https://www.costco.com.tw/p/158354",
+   "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Biore-Cooling-Body-Mist-120-ml-X-3-Pack-Set/p/158354",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3904,7 +3904,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha8/h61/436453463785502.jpg",
-   "url": "https://www.costco.com.tw/Patio-Furniture/p/1768222",
+   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Sunvilla-10-ft-LED-Market-Umbrella-Myra-Graphite/p/1768222",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3920,7 +3920,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha0/h98/326879514886174.jpg",
-   "url": "https://www.costco.com.tw/Patio-Furniture/p/1713402",
+   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Sunvilla-Umbrella-Base-Pembrooke/p/1713402",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3936,7 +3936,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h31/hdd/315743918555166.jpg",
-   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/p/150376",
+   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Sony-PlayStation-Portal-PULSE-Explore-Wireless-Earbuds-White/p/150376",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3952,7 +3952,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h36/hc5/309398618472478.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/Toys/p/147521",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/Toys/Dolls-Pretend-Play/Sanrio-18-inch-Sleeping-Plush-Various-Styles-Available-Ages-6-and-Up/p/147521",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3987,7 +3987,7 @@
    "url": "https://www.costco.com.tw/Large-Appliances/p/156079",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "135736@": {
    "code": "135736",
@@ -4035,7 +4035,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Smiley-World-Kids-Top-2-Pack-Set/p/1977016",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1807288@": {
    "code": "1807288",
@@ -4048,7 +4048,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha5/hee/436453662621726.jpg",
-   "url": "https://www.costco.com.tw/Patio-Furniture/p/1807288",
+   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/ATLeisure-10-ft-Square-Umbrella-with-Roller-Base-Beige/p/1807288",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4064,7 +4064,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h5c/hbc/206972365864990.jpg",
-   "url": "https://www.costco.com.tw/Patio-Furniture/p/1768196",
+   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Harbour-Deep-Seating-4-Piece-Set/p/1768196",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4083,7 +4083,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/1675645",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "161387@": {
    "code": "161387",
@@ -4128,7 +4128,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/hfe/30241882144798.jpg",
-   "url": "https://www.costco.com.tw/p/967585",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/203-ct-Platinum-Round-Diamond-Ring-VVS2E/p/967585",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4144,7 +4144,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h41/h8f/30241880473630.jpg",
-   "url": "https://www.costco.com.tw/p/672472",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/111-ct-Platinum-Round-Diamond-Ring-VVS2E/p/672472",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4160,7 +4160,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha2/hff/30241879588894.jpg",
-   "url": "https://www.costco.com.tw/p/651049",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/109-ct-Platinum-Round-Diamond-Ring-VVS1F/p/651049",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4176,7 +4176,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h6a/h84/30241879490590.jpg",
-   "url": "https://www.costco.com.tw/p/648495",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/163-ct-Platinum-Round-Diamond-Ring-VS2G/p/648495",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4192,7 +4192,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/products/h0a/h25/8826151796766.jpg",
-   "url": "https://www.costco.com.tw/p/644495",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/224-ct-Platinum-Round-Diamond-Ring-VS1G/p/644495",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4208,7 +4208,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/products/h0a/h25/8826151796766.jpg",
-   "url": "https://www.costco.com.tw/p/630894",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/175-ct-Platinum-Round-Diamond-Ring-VS1G/p/630894",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4224,7 +4224,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/products/h0a/h25/8826151796766.jpg",
-   "url": "https://www.costco.com.tw/p/630832",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/201-ct-Platinum-Round-Diamond-Ring-VVS2D/p/630832",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4243,7 +4243,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/Kirkland-Signature-Instant-Coffee-454-g-x-288-Count/p/470825",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "440592@": {
    "code": "440592",
@@ -4256,7 +4256,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/products/h9e/he7/8825177833502.jpg",
-   "url": "https://www.costco.com.tw/p/440592",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/142-ctw-Platinum-Round-Diamond-Ring-VS2I/p/440592",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4291,7 +4291,7 @@
    "url": "https://www.costco.com.tw/Grains-Nuts-Snacks/p/3108994",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "254461@": {
    "code": "254461",
@@ -4307,7 +4307,7 @@
    "url": "https://www.costco.com.tw/Water-Beverages/p/254461",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "240770@": {
    "code": "240770",
@@ -4323,7 +4323,7 @@
    "url": "https://www.costco.com.tw/Water-Beverages/p/240770",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "228782@": {
    "code": "228782",
@@ -4336,7 +4336,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd3/h96/30241876312094.jpg",
-   "url": "https://www.costco.com.tw/p/228782",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/161-ctw-Platinum-Round-Diamond-Ring-VS1E/p/228782",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4355,7 +4355,7 @@
    "url": "https://www.costco.com.tw/Water-Beverages/p/209399",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "201940@": {
    "code": "201940",
@@ -4371,7 +4371,7 @@
    "url": "https://www.costco.com.tw/Water-Beverages/p/201940",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1973134@": {
    "code": "1973134",
@@ -4387,7 +4387,7 @@
    "url": "https://www.costco.com.tw/Water-Beverages/p/1973134",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "197313@": {
    "code": "197313",
@@ -4403,7 +4403,7 @@
    "url": "https://www.costco.com.tw/Water-Beverages/p/197313",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1807357@": {
    "code": "1807357",
@@ -4416,7 +4416,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h23/hfb/346355970572318.jpg",
-   "url": "https://www.costco.com.tw/Patio-Furniture/p/1807357",
+   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Ferrone-Dining-7-Piece-Set/p/1807357",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4432,7 +4432,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha6/h71/436453705154590.jpg",
-   "url": "https://www.costco.com.tw/Patio-Furniture/p/1807317",
+   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Sunvilla-10-ft-Market-Umbrella-Tan-Stripe/p/1807317",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4448,7 +4448,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha2/h94/436453666816030.jpg",
-   "url": "https://www.costco.com.tw/Patio-Furniture/p/1807306",
+   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/ATLeisure-10-ft-Square-Umbrella-with-Roller-Base-Mushroom/p/1807306",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4464,7 +4464,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h24/hbd/436453655937054.jpg",
-   "url": "https://www.costco.com.tw/Patio-Furniture/p/1807256",
+   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Sunvilla-10-ft-Market-Umbrella-Red/p/1807256",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4480,7 +4480,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h9a/h07/436453653315614.jpg",
-   "url": "https://www.costco.com.tw/Patio-Furniture/p/1807248",
+   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/ATLeisure-10-ft-Square-Umbrella-with-Roller-Base-Indigo/p/1807248",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4496,7 +4496,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h90/hd6/436453558157342.jpg",
-   "url": "https://www.costco.com.tw/Patio-Furniture/p/1807201",
+   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/AGIO-Stinsley-4-Piece-Outdoor-Deep-Seating-Set/p/1807201",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4515,7 +4515,7 @@
    "url": "https://www.costco.com.tw/Water-Beverages/p/179922",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "175130@": {
    "code": "175130",
@@ -4531,7 +4531,7 @@
    "url": "https://www.costco.com.tw/Water-Beverages/p/175130",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1744110@": {
    "code": "1744110",
@@ -4576,7 +4576,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd7/had/437687193829406.jpg",
-   "url": "https://www.costco.com.tw/p/159440",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Dining-Sets/Bentley-Designs-Vega-Dining-Set-5-Piece-Set/p/159440",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4595,7 +4595,7 @@
    "url": "https://www.costco.com.tw/Water-Beverages/p/156879",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "156877@": {
    "code": "156877",
@@ -4611,7 +4611,7 @@
    "url": "https://www.costco.com.tw/Water-Beverages/p/156877",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "152487@": {
    "code": "152487",
@@ -4624,7 +4624,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/hcf/333076929970206.jpg",
-   "url": "https://www.costco.com.tw/p/152487",
+   "url": "https://www.costco.com.tw/Sports-Lifestyle/Sports-Fitness/Fitness-Equipment-Accessories/SOLE-SRVO-Smart-Weight-Trainer/p/152487",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -4643,7 +4643,7 @@
    "url": "https://www.costco.com.tw/Household/p/1488431",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "125269@": {
    "code": "125269",
@@ -4659,7 +4659,7 @@
    "url": "https://www.costco.com.tw/Grains-Nuts-Snacks/p/125269",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "121593@": {
    "code": "121593",
@@ -4688,7 +4688,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hfc/hb8/10520064753694.jpg",
-   "url": "https://www.costco.com.tw/p/1024902",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Necklaces/202-ctw-18kt-White-Gold-Round-Diamond-Pendant-VVS1D/p/1024902",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -5856,7 +5856,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h43/492247841210398.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/2452474",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Via-Emilia-Frozen-Three-Cheese-Mushroom-Lasagna-300-g-X-4-Count/p/2452474",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -5875,7 +5875,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/p/260301",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1976255@": {
    "code": "1976255",
@@ -5891,7 +5891,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Huggies-Baby-Bodysuit-5-Piece-Set/p/1976255",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "8526607@": {
    "code": "8526607",
@@ -5907,7 +5907,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/IKALI-Kids-Short-Sleeve-Top-Shorts-Set/p/8526607",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "502287@": {
    "code": "502287",
@@ -5923,7 +5923,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/p/502287",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "491428@": {
    "code": "491428",
@@ -10192,7 +10192,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h1b/hd1/26784563298334.jpg",
-   "url": "https://www.costco.com.tw/Bedding/p/126402-B",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-Cotton-Embroidered-Duvet-4-Piece-Set-180-cm-X-186-cm/p/126402-B",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -10688,7 +10688,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hba/he0/33958145622046.jpg",
-   "url": "https://www.costco.com.tw/Bedding/p/128127-B",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidery-4-Piece-Duvet-Set-180-cm-X-210-cm/p/128127-B",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -10704,7 +10704,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hab/h23/33958139428894.jpg",
-   "url": "https://www.costco.com.tw/Bedding/p/128121-B",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidery-4-Piece-Duvet-Set-150-cm-X-186-cm/p/128121-B",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -11504,7 +11504,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h85/h36/26784561528862.jpg",
-   "url": "https://www.costco.com.tw/Bedding/p/126399-B",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-Cotton-Embroidered-Duvet-4-Piece-Set-150-cm-X-186-cm/p/126399-B",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -12992,7 +12992,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd9/h0d/33958142476318.jpg",
-   "url": "https://www.costco.com.tw/Bedding/p/128124-B",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidery-4-Piece-Duvet-Set-180-cm-X-186-cm/p/128124-B",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -13056,7 +13056,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h84/26784563822622.jpg",
-   "url": "https://www.costco.com.tw/Bedding/p/126405-B",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-Cotton-Embroidered-Duvet-4-Piece-Set-180-cm-X-210-cm/p/126405-B",
    "online": false,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -14496,7 +14496,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-30T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h7b/hdf/349175387291678.jpg",
-   "url": "https://www.costco.com.tw/p/403688",
+   "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Banana-Boat-Kids-Sensitive-Sunscreen-Lotion-SPF-50-PA-90-ml-X-3-Pack/p/403688",
    "online": true,
    "first_seen": "2026-12-01T06:22+08:00",
    "live": true
@@ -15219,7 +15219,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Hardbite-Mango-Habanero-Pepper-Chips-624-g/p/3359535",
    "online": true,
    "first_seen": "2026-12-02T14:49+08:00",
-   "live": true
+   "live": false
   },
   "156857@": {
    "code": "156857",
@@ -15251,7 +15251,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/32-Degrees-Mens-Stretch-Jogger/p/1956423",
    "online": false,
    "first_seen": "2026-12-02T14:49+08:00",
-   "live": true
+   "live": false
   },
   "1860014@": {
    "code": "1860014",
@@ -15379,7 +15379,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/MrBaked-Mini-Potato-Chips-Salted-Seaweed-Flavor-50-g-X-18-Pack/p/154985",
    "online": true,
    "first_seen": "2026-12-03T14:04+08:00",
-   "live": true
+   "live": false
   },
   "178618@2026-12-04": {
    "code": "178618",
@@ -15456,7 +15456,7 @@
    "start": "2026-12-04T00:00+08:00",
    "end": "2026-12-14T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/hec/466558748852254.jpg",
-   "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/p/159985",
+   "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/Security-Cameras-Drones/DJI-Osmo-360-Bundle-Battery-X-2-Selfie-Stick-X-1-Bag-X-1/p/159985",
    "online": true,
    "first_seen": "2026-12-04T14:59+08:00",
    "live": true
@@ -15504,7 +15504,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h02/h82/509160805957662.jpg",
-   "url": "https://www.costco.com.tw/Bedding/p/126386",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Towels/Imabari-100-Cotton-Bath-Towel-70-cm-X-130-cm/p/126386",
    "online": false,
    "first_seen": "2026-12-04T14:59+08:00",
    "live": true
@@ -16096,7 +16096,7 @@
    "start": "2026-12-07T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/hce/490097889476638.jpg",
-   "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/161709",
+   "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/80-Above-TVs/TCL-98-inch-C7L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-98C7L/p/161709",
    "online": true,
    "first_seen": "2026-12-07T01:50+08:00",
    "live": true
@@ -16416,7 +16416,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/hf1/501514861117470.jpg",
-   "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/161730",
+   "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TCL-75-inch-Premium-QLED-Art-Smart-Monitor-without-Tuner-Box-75A400/p/161730",
    "online": true,
    "first_seen": "2026-12-07T10:28+08:00",
    "live": true
@@ -16448,7 +16448,7 @@
    "start": "2026-12-07T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hb2/h7a/527372092833822.jpg",
-   "url": "https://www.costco.com.tw/Clothing-Accessories/p/2010514",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Tommy-Hilfiger-Mens-Multi-Pocket-Jacket/p/2010514",
    "online": false,
    "first_seen": "2026-12-07T17:46+08:00",
    "live": true
@@ -16467,7 +16467,7 @@
    "url": "https://www.costco.com.tw/Prepared-Canned-Food/p/3536022",
    "online": true,
    "first_seen": "2026-12-08T06:47+08:00",
-   "live": true
+   "live": false
   },
   "1813253@2026-12-08": {
    "code": "1813253",
@@ -16496,7 +16496,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h13/hd8/436453826789406.jpg",
-   "url": "https://www.costco.com.tw/p/2032777",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Pearl/Pearl-Necklaces/Freshwater-Pearl-Pendant-14K-Yellow-Gold-7-mm-75-mm/p/2032777",
    "online": true,
    "first_seen": "2026-12-08T11:45+08:00",
    "live": true
@@ -16547,6 +16547,22 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Chilled-Fresh-Food/Air-Freighted-Japanese-Shimane-Dried-Persimmon-12-kg/p/158219",
    "online": true,
    "first_seen": "2026-12-09T12:03+08:00",
+   "live": true
+  },
+  "1763817@": {
+   "code": "1763817",
+   "name": "BURBERRY 男長版風衣外套",
+   "price": 29997,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h3b/h48/260516998873118.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/BURBERRY-Mens-Kensington-Heritage-Trench-Coat/p/1763817",
+   "online": false,
+   "first_seen": "2026-12-09T13:38+08:00",
    "live": true
   }
  }
