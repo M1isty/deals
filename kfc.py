@@ -80,7 +80,7 @@ def normalize(group: str, d: dict) -> dict | None:
     }
 
 
-COUPON_OUT = ROOT / "docs" / "topics" / "kfc-coupons.json"
+COUPON_OUT = ROOT / "docs" / "topics" / "coupons-kfc.json"
 
 
 def coupons() -> None:
@@ -102,7 +102,7 @@ def coupons() -> None:
         out.append({"code": code, "name": name, "price": c.get("Price"), "orig": m.group(1) if m else None,
                     "intro": intro, "category": c.get("Category")})
     if out:
-        COUPON_OUT.write_text(json.dumps({"updated": now.isoformat(timespec="minutes"), "url": "https://www.kfcclub.com.tw/coupon",
+        COUPON_OUT.write_text(json.dumps({"brand": "肯德基", "icon": "🍗", "updated": now.isoformat(timespec="minutes"), "url": "https://www.kfcclub.com.tw/coupon",
                                           "coupons": out}, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"[kfc] 官方優惠代碼 {len(out)} 組")
 

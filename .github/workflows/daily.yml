@@ -74,6 +74,11 @@ jobs:
       - name: 熱門專題（肯德基官網優惠）
         run: python kfc.py
         continue-on-error: true
+      - name: 官方優惠代碼（必勝客、漢堡王）
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python official_coupons.py
+        continue-on-error: true
       - name: 旅行社優惠
         if: steps.chk.outputs.need == '1'
         timeout-minutes: 10
