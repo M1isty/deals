@@ -1,5 +1,7 @@
 {
- "updated": "2026-12-09T10:37+08:00",
+ "brand": "肯德基",
+ "icon": "🍗",
+ "updated": "2026-12-09T12:03+08:00",
  "url": "https://www.kfcclub.com.tw/coupon",
  "coupons": [
   {
@@ -106,7 +108,5 @@
    "intro": "原味蛋撻x1+經典冰奶茶x1+橢圓薯餅x1",
    "category": "APP專屬優惠"
   }
- ],
- "brand": "肯德基",
- "icon": "🍗"
+ ]
 }
