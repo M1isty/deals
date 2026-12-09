@@ -80,7 +80,35 @@ def normalize(group: str, d: dict) -> dict | None:
     }
 
 
+COUPON_OUT = ROOT / "docs" / "topics" / "kfc-coupons.json"
+
+
+def coupons() -> None:
+    """官網「所有優惠代碼」頁的優惠代碼（50566 這類），給每日懶人包的優惠券區用。"""
+    now = dt.datetime.now(TZ)
+    try:
+        rows = post("QueryCoupons", {"mealPeriod": "2", "orderType": "2", "orderDate": now.strftime("%Y/%m/%d")})
+    except Exception as err:
+        print(f"[kfc] 優惠代碼抓取失敗，保留舊資料：{err}", file=sys.stderr)
+        return
+    out = []
+    for c in rows if isinstance(rows, list) else []:
+        code = str(c.get("CouponCode") or "").strip()
+        if not code:
+            continue
+        name = re.sub(r"^\d{5}-", "", (c.get("NewName") or "").strip())
+        intro = (c.get("Intro") or "").strip()
+        m = re.search(r"原價\s*\$?(\d+)", intro)
+        out.append({"code": code, "name": name, "price": c.get("Price"), "orig": m.group(1) if m else None,
+                    "intro": intro, "category": c.get("Category")})
+    if out:
+        COUPON_OUT.write_text(json.dumps({"updated": now.isoformat(timespec="minutes"), "url": "https://www.kfcclub.com.tw/coupon",
+                                          "coupons": out}, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"[kfc] 官方優惠代碼 {len(out)} 組")
+
+
 def main():
+    coupons()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"items": {}}
     items: dict = old.get("items", {})

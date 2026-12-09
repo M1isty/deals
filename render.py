@@ -160,7 +160,7 @@ def headline(it: dict) -> str:
 def _links(it: dict) -> str:
     links = []
     if it.get("link"):
-        lab = T("原連結", "Source") if it.get("ptt") else T("活動新聞", "News")
+        lab = T("原連結", "Source") if it.get("ptt") else (T("官網優惠券頁", "Official") if it.get("kfc_official") else T("活動新聞", "News"))
         links.append(f'<a href="{e(it["link"])}" target="_blank" rel="noopener nofollow">{lab} ↗</a>')
     if it.get("ptt"):
         links.append(f'<a href="{e(it["ptt"])}" target="_blank" rel="noopener">PTT {e(it.get("board", ""))} ↗</a>')
@@ -209,9 +209,30 @@ def daily_box() -> str:
     return f'<div class="daily"><h3>📌 {T("每日固定好康", "Daily Freebies")}<small>{T("每天都能做，別忘了", "Do these every day")}</small></h3><ul>{"".join(rows)}</ul></div>'
 
 
+def kfc_coupon_card(day: dt.date) -> dict | None:
+    """docs/topics/kfc-coupons.json（kfc.py 每天抓的官網優惠代碼）→ 一張優惠券卡片。
+    只放在抓取當天（含前一天）的那期，舊期數不會被新代碼覆蓋。"""
+    p = DOCS / "topics" / "kfc-coupons.json"
+    if not p.exists():
+        return None
+    k = json.loads(p.read_text(encoding="utf-8"))
+    upd = dt.date.fromisoformat(k["updated"][:10])
+    if not (0 <= (upd - day).days <= 1) or not k.get("coupons"):
+        return None
+    cs = k["coupons"]
+    lines = [f"{c['code']} {c['name']} ${c['price']}" + (f"（原價${c['orig']}）" if c.get("orig") else "") for c in cs]
+    return {"title": f"肯德基官方優惠代碼（{len(cs)} 組）", "store": "肯德基", "category": "coupons", "tag": "官方",
+            "icon": "🍗", "valid": "效期以官網為準", "price": None, "orig": None,
+            "notes": ["；".join(lines)], "codes": [c["code"] for c in cs], "link": k.get("url"),
+            "ptt": None, "push": 0, "board": "", "posted": "官網", "kfc_official": True}
+
+
 def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: list | None = None) -> str:
     d = dt.date.fromisoformat(ed["date"])
     secs = dict(ed["sections"])
+    kc = kfc_coupon_card(d)
+    if kc:  # 肯德基官網優惠代碼放在優惠券區最上面
+        secs["coupons"] = [kc] + [i for i in secs.get("coupons", []) if not i.get("kfc_official")]
     ai = bool(ed.get("ai_picks"))
     if ai:  # AI 從全部好康挑出的精選取代「推文數」精選
         secs["picks"] = ed["ai_picks"]

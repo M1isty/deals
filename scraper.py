@@ -156,10 +156,12 @@ def extract_codes(title: str, body: str) -> list[str]:
     """抓優惠碼：「優惠碼：XXXX」、中文代碼【就愛烤雞】、肯德基／必勝客 5 位數優惠代號。"""
     out = list(dict.fromkeys(CODE_RE.findall(body)))
     zh = CODE_ZH_RE.findall(body)
-    for line in re.split(r"[。\n]", body):  # 同一句提到「碼」的【】『』都算代碼
-        if "碼" in line:
+    for line in re.split(r"[。\n]", body):  # 同一句明確寫「優惠碼／折扣碼／輸入」的【】『』才算代碼
+        if re.search(r"優惠碼|折扣碼|兌換碼|輸入|輸碼|兩組碼|組碼", line):
             zh += re.findall(r"[【『]([^】』\s]{2,12})[】』]", line)
     for m in zh:
+        if BAD_CODE_RE.search(m):  # 【新戶加碼10%】這種是標題，不是代碼
+            continue
         if m not in out:
             out.append(m)
     if re.search(r"肯德基|KFC|必勝客|Pizza ?Hut", title + body[:300], re.I):
@@ -169,6 +171,7 @@ def extract_codes(title: str, body: str) -> list[str]:
     return out[:8]
 
 
+BAD_CODE_RE = re.compile(r"[%％$＄]|加碼|回饋|活動|優惠|期間|方式|連結|限定|新戶|說明|注意")
 CODE_ZH_RE = re.compile(r"(?:優惠碼|折扣碼|代碼|輸入|輸碼)\s*[:：]?\s*[「【『]([^」】』\s]{2,12})[」】』]")
 CODE_RE = re.compile(r"(?:優惠碼|折扣碼|序號|代碼|折扣代碼|promo code)\s*[:：]?\s*([A-Za-z0-9]{4,20})", re.I)
 
@@ -223,6 +226,8 @@ def summarize(body: str, title: str) -> list[str]:
             continue
         if re.match(r"^(作者|看板|標題|時間|發信站|文章網址)", ln):
             continue
+        if re.fullmatch(r"[^：:]{1,8}[：:]", ln) or re.match(r"^(活動|原文|相關)?連結[：:]", ln):
+            continue  # 只有欄位名稱（活動方式：）或連結欄位的行沒有資訊
         lines.append(ln[:90] + ("…" if len(ln) > 90 else ""))
         if len(lines) >= 3:
             break
