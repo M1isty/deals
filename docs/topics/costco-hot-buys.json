@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-10T13:14+08:00",
+ "updated": "2026-12-10T14:48+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3747,7 +3747,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/United-Colors-of-Benetton-Mens-Chino-Pant/p/152215",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1987633@": {
    "code": "1987633",
@@ -5843,7 +5843,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Golden-Island-Korean-BBQ-Pork-Jerky-410-g/p/916186",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "2452474@": {
    "code": "2452474",
@@ -15203,7 +15203,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/AR-Freeze-Dried-Strawberries-Coated-in-Dark-Chocolate-250-g/p/4744884",
    "online": true,
    "first_seen": "2026-12-02T14:49+08:00",
-   "live": true
+   "live": false
   },
   "3359535@": {
    "code": "3359535",
@@ -16115,7 +16115,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/United-Colors-of-Benetton-Mens-Short-Sleeve-Polo-Shirt/p/152245",
    "online": false,
    "first_seen": "2026-12-07T01:50+08:00",
-   "live": true
+   "live": false
   },
   "132478@2026-12-07": {
    "code": "132478",
