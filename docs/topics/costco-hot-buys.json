@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-10T08:00+08:00",
+ "updated": "2026-12-10T09:07+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -15459,7 +15459,7 @@
    "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/Security-Cameras-Drones/DJI-Osmo-360-Bundle-Battery-X-2-Selfie-Stick-X-1-Bag-X-1/p/159985",
    "online": true,
    "first_seen": "2026-12-04T14:59+08:00",
-   "live": true
+   "live": false
   },
   "8524663@2026-12-04": {
    "code": "8524663",
