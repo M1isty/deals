@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-09T20:44+08:00",
+ "updated": "2026-12-10T08:00+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3936,7 +3936,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h31/hdd/315743918555166.jpg",
-   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Sony-PlayStation-Portal-PULSE-Explore-Wireless-Earbuds-White/p/150376",
+   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/p/150376",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -14496,7 +14496,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-30T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h7b/hdf/349175387291678.jpg",
-   "url": "https://www.costco.com.tw/p/403688",
+   "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Banana-Boat-Kids-Sensitive-Sunscreen-Lotion-SPF-50-PA-90-ml-X-3-Pack/p/403688",
    "online": true,
    "first_seen": "2026-12-01T06:22+08:00",
    "live": true
@@ -15000,7 +15000,7 @@
   "165320@": {
    "code": "165320",
    "name": "李錦記 勁麻青花椒油 300毫升",
-   "price": 259,
+   "price": 197,
    "base": null,
    "save": null,
    "pct": null,
@@ -15456,7 +15456,7 @@
    "start": "2026-12-04T00:00+08:00",
    "end": "2026-12-14T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/hec/466558748852254.jpg",
-   "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/p/159985",
+   "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/Security-Cameras-Drones/DJI-Osmo-360-Bundle-Battery-X-2-Selfie-Stick-X-1-Bag-X-1/p/159985",
    "online": true,
    "first_seen": "2026-12-04T14:59+08:00",
    "live": true
@@ -15875,7 +15875,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Weatherproof-Vintage-Womens-Corduroy-Vest/p/159690",
    "online": false,
    "first_seen": "2026-12-07T01:50+08:00",
-   "live": true
+   "live": false
   },
   "7771775@2026-12-07": {
    "code": "7771775",
@@ -16096,7 +16096,7 @@
    "start": "2026-12-07T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/hce/490097889476638.jpg",
-   "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/161709",
+   "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/80-Above-TVs/TCL-98-inch-C7L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-98C7L/p/161709",
    "online": true,
    "first_seen": "2026-12-07T01:50+08:00",
    "live": true
