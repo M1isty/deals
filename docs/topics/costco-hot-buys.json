@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-10T09:07+08:00",
+ "updated": "2026-12-10T10:53+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3936,7 +3936,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h31/hdd/315743918555166.jpg",
-   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/p/150376",
+   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Sony-PlayStation-Portal-PULSE-Explore-Wireless-Earbuds-White/p/150376",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -15459,7 +15459,7 @@
    "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/Security-Cameras-Drones/DJI-Osmo-360-Bundle-Battery-X-2-Selfie-Stick-X-1-Bag-X-1/p/159985",
    "online": true,
    "first_seen": "2026-12-04T14:59+08:00",
-   "live": false
+   "live": true
   },
   "8524663@2026-12-04": {
    "code": "8524663",
@@ -15875,7 +15875,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Weatherproof-Vintage-Womens-Corduroy-Vest/p/159690",
    "online": false,
    "first_seen": "2026-12-07T01:50+08:00",
-   "live": false
+   "live": true
   },
   "7771775@2026-12-07": {
    "code": "7771775",
@@ -16563,6 +16563,118 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/BURBERRY-Mens-Kensington-Heritage-Trench-Coat/p/1763817",
    "online": false,
    "first_seen": "2026-12-09T13:38+08:00",
+   "live": true
+  },
+  "1785046@2026-12-10": {
+   "code": "1785046",
+   "name": "137公分 / 4.5呎 LED 盆裝聖誕樹",
+   "price": 2989,
+   "base": 3919,
+   "save": 930,
+   "pct": 24,
+   "limit": null,
+   "start": "2026-12-10T00:00+08:00",
+   "end": "2026-12-25T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h42/h52/384281324912670.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/137-cm-45-ft-Pre-Lit-LED-Potted-Tree/p/1785046",
+   "online": true,
+   "first_seen": "2026-12-10T10:53+08:00",
+   "live": true
+  },
+  "1851686@2026-12-10": {
+   "code": "1851686",
+   "name": "10吋 金屬雪人擺飾",
+   "price": 429,
+   "base": 629,
+   "save": 200,
+   "pct": 32,
+   "limit": null,
+   "start": "2026-12-10T00:00+08:00",
+   "end": "2026-12-25T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h19/h0e/491324529999902.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/10-inch-Metal-Snowman/p/1851686",
+   "online": true,
+   "first_seen": "2026-12-10T10:53+08:00",
+   "live": true
+  },
+  "1851634@2026-12-10": {
+   "code": "1851634",
+   "name": "聖誕節擺飾 4件組",
+   "price": 719,
+   "base": 1069,
+   "save": 350,
+   "pct": 33,
+   "limit": null,
+   "start": "2026-12-10T00:00+08:00",
+   "end": "2026-12-25T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/ha0/h62/502597123506206.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Licensed-Ornaments-4-Piece-Set/p/1851634",
+   "online": false,
+   "first_seen": "2026-12-10T10:53+08:00",
+   "live": true
+  },
+  "1851683@2026-12-10": {
+   "code": "1851683",
+   "name": "LED 旋轉玻璃球聖誕擺飾 2件組",
+   "price": 575,
+   "base": 975,
+   "save": 400,
+   "pct": 41,
+   "limit": null,
+   "start": "2026-12-10T00:00+08:00",
+   "end": "2026-12-25T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hee/h13/501515007459358.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683",
+   "online": false,
+   "first_seen": "2026-12-10T10:53+08:00",
+   "live": true
+  },
+  "1851592@2026-12-10": {
+   "code": "1851592",
+   "name": "LED 璀璨耶誕擺飾 2件組",
+   "price": 699,
+   "base": 929,
+   "save": 230,
+   "pct": 25,
+   "limit": null,
+   "start": "2026-12-10T00:00+08:00",
+   "end": "2026-12-25T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hc8/he8/501515000643614.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592",
+   "online": false,
+   "first_seen": "2026-12-10T10:53+08:00",
+   "live": true
+  },
+  "693793@2026-12-10": {
+   "code": "693793",
+   "name": "聖誕玩偶音樂裝飾 2件組 / 3歲以上",
+   "price": 469,
+   "base": 1069,
+   "save": 600,
+   "pct": 56,
+   "limit": null,
+   "start": "2026-12-10T00:00+08:00",
+   "end": "2026-12-25T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h94/h84/492247863361566.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Animated-Christmas-Plush-2-Piece-Set-Ages-3-and-up/p/693793",
+   "online": true,
+   "first_seen": "2026-12-10T10:53+08:00",
+   "live": true
+  },
+  "1487739@2026-12-10": {
+   "code": "1487739",
+   "name": "科克蘭 雙面包裝紙 多種款式選擇",
+   "price": 465,
+   "base": 599,
+   "save": 134,
+   "pct": 22,
+   "limit": null,
+   "start": "2026-12-10T00:00+08:00",
+   "end": "2026-12-25T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h85/h73/524872811249694.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
+   "online": false,
+   "first_seen": "2026-12-10T10:53+08:00",
    "live": true
   }
  }
