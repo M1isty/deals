@@ -1,9 +1,17 @@
 {
  "brand": "肯德基",
  "icon": "🍗",
- "updated": "2026-12-10T23:20+08:00",
+ "updated": "2026-12-11T10:33+08:00",
  "url": "https://www.kfcclub.com.tw/coupon",
  "coupons": [
+  {
+   "code": "50541",
+   "name": "原味蛋撻買6顆送6顆",
+   "price": "294",
+   "orig": "588",
+   "intro": "原味蛋撻x12 $294(原價$588)",
+   "category": "嗑翻雙12"
+  },
   {
    "code": "50566",
    "name": "買大堡送小堡",
