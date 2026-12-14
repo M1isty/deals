@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-14T10:11+08:00",
+ "updated": "2026-12-14T11:43+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -17395,7 +17395,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Charming-Food-Taiwan-Frozen-Air-Chilled-Chopped-Chicken-Half-600g-X-8-Count/p/141709",
    "online": true,
    "first_seen": "2026-12-14T08:48+08:00",
-   "live": false
+   "live": true
   },
   "161796@2026-12-14": {
    "code": "161796",
@@ -17635,6 +17635,22 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Stockmeyer-Musical-Tin-with-Butter-Biscuit-300-g/p/1339241",
    "online": true,
    "first_seen": "2026-12-14T10:11+08:00",
+   "live": true
+  },
+  "130843@": {
+   "code": "130843",
+   "name": "Magic Waffles 冷凍比利時巧克力鬆餅 80公克 X 16入",
+   "price": 297,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hda/ha7/52747090001950.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Desserts-Ice-Cream/Magic-Waffles-Frozen-Belgian-Chocolate-Filled-Waffles-80G-X-16-Count/p/130843",
+   "online": true,
+   "first_seen": "2026-12-14T11:43+08:00",
    "live": true
   }
  }
