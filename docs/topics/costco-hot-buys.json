@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-14T13:17+08:00",
+ "updated": "2026-12-14T15:01+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -16771,7 +16771,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Jinbo-Pink-Salt-Lemonade-500-ml-X-12-Count/p/142480",
    "online": true,
    "first_seen": "2026-12-10T17:32+08:00",
-   "live": true
+   "live": false
   },
   "246436@": {
    "code": "246436",
