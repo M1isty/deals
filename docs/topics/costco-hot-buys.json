@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-17T06:19+08:00",
+ "updated": "2026-12-17T07:25+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -13328,7 +13328,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h37/h96/397423337504798.jpg",
-   "url": "https://www.costco.com.tw/p/976575",
+   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/Stresstabs-Plus-Zinc-200-Tablet/p/976575",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -13520,7 +13520,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h1a/h33/434451453739038.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/p/157719",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Chun-Shui-Selection-Soy-Milk-Hot-Pot-Base-with-Spicy-Sesame-Sauce-1200-g-X-2-Pack/p/157719",
    "online": true,
    "first_seen": "2026-11-30T01:40+08:00",
    "live": true
@@ -15696,7 +15696,7 @@
    "start": "2026-12-07T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hb8/hf6/185159079493662.jpg",
-   "url": "https://www.costco.com.tw/p/225605",
+   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/trunature-Maca-750mg-Capsule-180-Capsule/p/225605",
    "online": true,
    "first_seen": "2026-12-07T01:50+08:00",
    "live": true
@@ -16723,7 +16723,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kirkland-Signature-Shelled-Walnuts-136-kg/p/999987",
    "online": true,
    "first_seen": "2026-12-10T13:14+08:00",
-   "live": false
+   "live": true
   },
   "299987@": {
    "code": "299987",
@@ -17360,7 +17360,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h7c/h93/455933380067358.jpg",
-   "url": "https://www.costco.com.tw/p/159776",
+   "url": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Shampoo-Conditioner/AROMASE-3-Piece-Scalp-Treatment-Set/p/159776",
    "online": true,
    "first_seen": "2026-12-14T08:48+08:00",
    "live": true
@@ -17504,7 +17504,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h78/h3d/519858868584478.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/251225",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Doritos-Christmas-Party-Box-143-g-X-6-Pack/p/251225",
    "online": true,
    "first_seen": "2026-12-14T10:11+08:00",
    "live": true
