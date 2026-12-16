@@ -510,20 +510,6 @@
 "source": "ETtoday",
 "when": "2026-12-14T04:30+08:00"
 },
-"https://www.ettoday.net/news/20261214/3288174.htm": {
-"title": "台中普發現金要來了？何欣純承諾上任「馬上做2件事」",
-"link": "https://www.ettoday.net/news/20261214/3288174.htm",
-"desc": "何欣純將於12月25日就任台中市長，選前提出的「普發現金」政見備受關注，她13日受訪時再度表態支持普發現金，還承諾一上任就會立即盤點市府財政，若有盈餘且不必舉債，將在議會第一會期提出追加預算案，兌現競選承諾。",
-"source": "ETtoday",
-"when": "2026-12-14T02:24+08:00"
-},
-"https://www.ettoday.net/news/20261214/3288185.htm": {
-"title": "《復仇者5》之前必看哪些？　導演曝片單「只要補2部」",
-"link": "https://www.ettoday.net/news/20261214/3288185.htm",
-"desc": "《復仇者聯盟：末日之戰》將於12月18日上映，預告中一句「不認識在場一半的人」台詞，讓觀眾相當有感。漫威電影宇宙作品，電影與影集劇情彼此交錯，許多觀眾難以追完，不過導演羅素兄弟透露，這次復5其實只要看過《復仇者聯盟：終局之戰》與影集《洛基1》、《洛基2》3部，就能掌握新一集復仇者所需的重要背景。",
-"source": "ETtoday",
-"when": "2026-12-14T02:06+08:00"
-},
 "https://ec.ltn.com.tw/article/breakingnews/5671966": {
 "title": "焦點股》華通：借券異常大增有貓膩？重挫逼近跌停",
 "link": "https://ec.ltn.com.tw/article/breakingnews/5671966",
@@ -12052,5 +12038,26 @@
 "desc": "巨大集團16日宣布，美國海關暨邊境保護局已撤除對台灣廠區的暫扣令，歷經近15個月卡關，旗下自行車、零配件及相關產品即日起全面恢復輸美。巨大表示，已落實零招聘費、退費補償、改善移工住宿及申訴機制等措施；解禁後將恢復供應美國市場高階車款，相關改善費用已於前期認列。",
 "source": "ETtoday",
 "when": "2026-12-16T22:28+08:00"
+},
+"https://ec.ltn.com.tw/article/breakingnews/5675147": {
+"title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
+"link": "https://ec.ltn.com.tw/article/breakingnews/5675147",
+"desc": "美國聯準會負責銀行監管業務的最高官員警告，推動人工智慧（AI）熱潮的不透明融資模式恐引發市場劇烈拋售與信貸緊縮。當前各國監管機關愈發擔憂相關風險可能危及金融穩定。 英國「金融時報」指出，聯",
+"source": "自由時報",
+"when": "2026-12-17T02:21+08:00"
+},
+"https://ec.ltn.com.tw/article/breakingnews/5675118": {
+"title": "美國撤除暫扣令 巨大台灣製自行車恢復輸美",
+"link": "https://ec.ltn.com.tw/article/breakingnews/5675118",
+"desc": "自行車大廠巨大（9921）集團16日晚間宣布，美國海關暨邊境保護局（U.S. Customs and Border Protection, CBP）已於12月16日（美東時間）",
+"source": "自由時報",
+"when": "2026-12-17T02:15+08:00"
+},
+"https://ec.ltn.com.tw/article/breakingnews/5675146": {
+"title": "市場憂AI前景　歐股收跌",
+"link": "https://ec.ltn.com.tw/article/breakingnews/5675146",
+"desc": "市場持續質疑人工智慧（AI）發展前景，加上全球利率似乎將走升，歐洲主要股市今天收跌。 倫敦FTSE 100指數下跌108.25點或1.02%，報10496.61點。 法蘭克福DAX指數下",
+"source": "自由時報",
+"when": "2026-12-17T02:12+08:00"
 }
 }
