@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-16T17:31+08:00",
+ "updated": "2026-12-16T20:19+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -15680,7 +15680,7 @@
    "start": "2026-12-07T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h99/hd1/29596038463518.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/KF-Goods-Organic-Sesame-Cluster-25-g-X-20-Pack/p/116754",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/116754",
    "online": true,
    "first_seen": "2026-12-07T01:50+08:00",
    "live": true
@@ -16752,7 +16752,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h87/h0b/365330136006686.jpg",
-   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/Webber-Naturals-Chewable-Vitamin-D-240-Tablet/p/151257",
+   "url": "https://www.costco.com.tw/p/151257",
    "online": true,
    "first_seen": "2026-12-10T17:32+08:00",
    "live": true
@@ -16976,7 +16976,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/ha6/139437316833310.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Karakida-Soba-Noodles-200-g-X-5-Pack/p/551230",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/p/551230",
    "online": true,
    "first_seen": "2026-12-11T13:47+08:00",
    "live": true
