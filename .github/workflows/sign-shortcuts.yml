@@ -1,0 +1,22 @@
+name: 簽署 iOS 捷徑
+on:
+  push:
+    branches: [shortcut-sign]
+jobs:
+  sign:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: sign
+        run: |
+          sw_vers
+          mkdir -p out
+          for f in shortcuts/*.shortcut; do
+            n=$(basename "$f")
+            shortcuts sign --mode anyone --input "$f" --output "out/$n" -v || echo "FAILED $n"
+          done
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed
+          path: out
