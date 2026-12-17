@@ -1,5 +1,5 @@
 [
- {"icon": "🦐", "store": "蝦皮", "title": "每日簽到領蝦幣", "how": "蝦皮購物 App →「我的」→「我的蝦幣」每天簽到", "link": null},
+ {"icon": "🦐", "store": "蝦皮", "title": "每日簽到領蝦幣", "how": "蝦皮購物 App →「我的」→「我的蝦幣」每天簽到", "link": "https://shopee.tw/shopee-coins"},
  {"icon": "🎡", "store": "momo", "title": "每月幸運大轉盤", "how": "momo 購物網活動頁，每月更新獎項", "link": "https://www.momoshop.com.tw/edm/cmmedm.jsp?lpn=O7Cf5Gbd1Zy"},
  {"icon": "⚡", "store": "Yahoo", "title": "秒殺時時樂", "how": "Yahoo 購物中心每天 08:00／15:00／21:00 三檔限時下殺", "link": "https://tw.buy.yahoo.com/rushbuy"}
 ]
