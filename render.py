@@ -175,8 +175,23 @@ def card(it: dict, big: bool = False, row: bool = False) -> str:
         notes = ["🤖 " + it["ai_reason"]] + notes
     desc = f'<p class="desc">{e(notes[0])}</p>' if notes else ""
     more = "".join(f'<p class="more">{e(n)}</p>' for n in notes[1:])
-    codes = "".join(f'<span class="codebox"><code>{e(c)}</code><button class="code notranslate" data-code="{e(c)}" data-en="Copy">複製</button></span>'
-                    for c in it.get("codes", []))
+    if it.get("rows"):  # 官方優惠代碼：一列一張券（代碼｜內容｜價格），點代碼就複製
+        def _li(c):
+            return (
+            f'<li><button class="code cpc notranslate" data-code="{e(c["code"])}" title="複製 {e(c["code"])}"><b>{e(c["code"])}</b><span>複製</span></button>'
+            f'<span class="cpn">{e(c["name"])}</span>'
+            f'<span class="cpp notranslate">{("$" + e(str(c["price"]))) if c.get("price") else ""}{("<s>$" + e(str(c["orig"])) + "</s>") if c.get("orig") else ""}</span></li>')
+        rows = it["rows"]
+        head, rest = rows[:8], rows[8:]
+        lis = "".join(_li(c) for c in head)
+        if rest:  # 太多組時先顯示 8 組，其餘收合
+            lis += (f'<li class="cpmore"><details><summary>再看 {len(rest)} 組 ▾</summary>'
+                    f'<ul class="cplist">{"".join(_li(c) for c in rest)}</ul></details></li>')
+        codes = ""
+        desc, more = f'<ul class="cplist">{lis}</ul>', ""
+    else:
+        codes = "".join(f'<span class="codebox"><code>{e(c)}</code><button class="code notranslate" data-code="{e(c)}" data-en="Copy">複製</button></span>'
+                        for c in it.get("codes", []))
     hl = headline(it)
     heat = f'<span class="heat">🔥 {it["push"] if it["push"] < 100 else "爆"}</span>' if it.get("push", 0) >= 10 else ""
     src = "ptt" if it.get("ptt") else "news"
@@ -209,6 +224,16 @@ def daily_box() -> str:
     return f'<div class="daily"><h3>📌 {T("每日固定好康", "Daily Freebies")}<small>{T("每天都能做，別忘了", "Do these every day")}</small></h3><ul>{"".join(rows)}</ul></div>'
 
 
+def _cp_name(c: dict) -> str:
+    """券名太籠統（例如只寫「優惠券」）時改用內容說明，並拿掉重複的價格字樣。"""
+    name = (c.get("name") or "").strip()
+    if (not name or name in ("優惠券", "優惠", "折價券")) and c.get("intro"):
+        name = c["intro"]
+    name = re.sub(r"\s*\$\s*\d+\s*(起)?\s*(\(|（)?原價\s*\$?\d+(\)|）)?", "", name)
+    name = name.replace(f"${c.get('price')}", "").strip(" -－")
+    return name or c.get("name") or ""
+
+
 BRAND_ORDER = ["肯德基", "必勝客", "漢堡王", "麥當勞", "達美樂"]
 
 
@@ -227,6 +252,8 @@ def official_coupon_cards(day: dt.date) -> list[dict]:
         cards.append({"title": f"{k['brand']}官方優惠代碼（{len(cs)} 組）", "store": k["brand"], "category": "coupons",
                       "tag": "官方", "icon": k.get("icon", "🎟️"), "valid": k.get("valid") or "效期以官網為準",
                       "price": None, "orig": None, "notes": ["；".join(lines)], "codes": [c["code"] for c in cs],
+                      "rows": [{"code": c["code"], "name": _cp_name(c),
+                                "price": c.get("price"), "orig": c.get("orig")} for c in cs],
                       "link": k.get("url"), "ptt": None, "push": 0, "board": "", "posted": "官網", "official": True})
     order = {b: n for n, b in enumerate(BRAND_ORDER)}
     return sorted(cards, key=lambda c: order.get(c["store"], 99))

@@ -94,7 +94,7 @@ a.pg:hover{color:var(--accent)}
 .desc{margin:2px 0;font-size:.9rem;line-height:1.7}
 .more{margin:2px 0 2px 1.4em;font-size:.88rem;line-height:1.7;color:var(--sub)}
 .codes{margin:6px 0 2px;display:flex;flex-wrap:wrap;gap:8px}
-.codebox{display:inline-flex;align-items:stretch;border:1.5px dashed #c0846a;border-radius:8px;overflow:hidden;background:#fff}
+.codebox{display:inline-flex;align-items:stretch;border:1.5px dashed #c0846a;border-radius:8px;overflow:hidden;background:var(--paper)}
 .codebox code{font:600 .85rem ui-monospace,Menlo,monospace;padding:4px 10px;color:var(--ink);background:transparent}
 .code{font:inherit;font-size:.82rem;font-weight:700;border:0;border-left:1.5px dashed #c0846a;background:#fbe9d7;color:#8a3b23;padding:0 10px;cursor:pointer}
 .code.ok{background:#8a3b23;color:#fff}
@@ -330,3 +330,21 @@ section.tdeals{margin-top:34px}.tdeals h2 small{font-size:.8rem;color:var(--sub)
 .otoast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#3f2a22;color:#fff;padding:9px 14px;border-radius:999px;font-size:.85rem;z-index:1000;max-width:90%}
 
 .code.copyall{border:1.5px solid #c0846a;border-radius:999px;padding:3px 12px;margin-right:4px}
+
+/* 官方優惠代碼：一列一張券 */
+.cplist{list-style:none;margin:8px 0 4px;padding:0;display:grid;gap:6px}
+.cplist li{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;padding:6px 8px;border-radius:10px;background:color-mix(in srgb,var(--accent,#e8590c) 6%,var(--paper))}
+.cplist li:nth-child(odd){background:color-mix(in srgb,var(--accent,#e8590c) 11%,var(--paper))}
+.code.cpc{display:inline-flex;align-items:center;gap:6px;border:1.5px dashed #c0846a;border-radius:8px;padding:4px 8px;background:var(--paper);color:var(--ink);min-width:118px;justify-content:space-between}
+.code.cpc b{font:700 .9rem ui-monospace,Menlo,monospace;letter-spacing:.5px}
+.code.cpc span{font-size:.72rem;color:#fff;background:#c2410c;border-radius:6px;padding:1px 6px}
+.code.cpc.ok{background:#8a3b23;border-color:#8a3b23;color:#fff}.code.cpc.ok span{background:transparent}
+.cpn{font-size:.9rem;line-height:1.35}
+.cpp{font-weight:800;color:#c2410c;white-space:nowrap;text-align:right}
+.cpp s{display:block;font-weight:400;font-size:.75rem;color:var(--sub)}
+@media (prefers-color-scheme:dark){.cpp{color:#ffa36b}.code.cpc span{background:#e8590c}}
+@media (max-width:520px){.cplist li{grid-template-columns:auto 1fr;row-gap:0;column-gap:10px}.cplist .cpc{grid-row:span 2;min-width:0;flex-direction:column;gap:2px;padding:4px 8px}.cpn{font-size:.86rem}.cpp{grid-column:2;text-align:left;line-height:1.3}.cpp s{display:inline;margin-left:6px}}
+.cplist li.cpmore{display:block;background:none;padding:0}
+.cpmore summary{cursor:pointer;font-weight:700;color:#c2410c;padding:6px 8px;list-style:none}
+.cpmore summary::-webkit-details-marker{display:none}
+.cpmore details[open] summary{display:none}

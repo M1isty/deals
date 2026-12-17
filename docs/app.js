@@ -35,15 +35,15 @@
   document.addEventListener('click', function (ev) {
     var b = ev.target.closest && ev.target.closest('.code');
     if (!b) return;
-    var t = b.dataset.code, label = b.textContent;
+    var t = b.dataset.code, label = b.innerHTML;
     function fallback() {  // 部分 App 內建瀏覽器沒有 clipboard API
       var ta = document.createElement('textarea'); ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0';
       document.body.appendChild(ta); ta.select(); var ok = document.execCommand('copy'); ta.remove();
       return ok ? Promise.resolve() : Promise.reject();
     }
     (navigator.clipboard ? navigator.clipboard.writeText(t).catch(fallback) : fallback()).then(function () {
-      b.classList.add('ok'); b.textContent = '已複製 ✓';
-      setTimeout(function () { b.classList.remove('ok'); b.textContent = label; }, 1400);
+      b.classList.add('ok'); b.innerHTML = b.classList.contains('cpc') ? '<b>' + t + '</b><span>已複製 ✓</span>' : '已複製 ✓';
+      setTimeout(function () { b.classList.remove('ok'); b.innerHTML = label; }, 1400);
     }).catch(function () {});
   });
 
