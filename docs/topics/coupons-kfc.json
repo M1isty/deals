@@ -1,17 +1,9 @@
 {
  "brand": "肯德基",
  "icon": "🍗",
- "updated": "2026-12-17T23:50+08:00",
+ "updated": "2026-12-18T00:56+08:00",
  "url": "https://www.kfcclub.com.tw/coupon",
  "coupons": [
-  {
-   "code": "50550",
-   "name": "紙包雞套餐買一送一",
-   "price": "181",
-   "orig": "362",
-   "intro": "義式香草紙包雞x2+雞汁風味飯x2 $181(原價$362)",
-   "category": "買炸雞送蛋撻"
-  },
   {
    "code": "50497",
    "name": "經典分享桶",
