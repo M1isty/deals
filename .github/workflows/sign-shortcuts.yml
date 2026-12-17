@@ -13,7 +13,7 @@ jobs:
           mkdir -p out
           for f in shortcuts/*.shortcut; do
             n=$(basename "$f")
-            shortcuts sign --mode anyone --input "$f" --output "out/$n" -v || echo "FAILED $n"
+            shortcuts sign --mode anyone --input "$f" --output "out/$n" 2>&1 || echo "FAILED $n"
           done
           ls -la out
       - uses: actions/upload-artifact@v4
