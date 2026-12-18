@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-18T23:46+08:00",
+ "updated": "2026-12-19T00:29+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3416,7 +3416,7 @@
   "142531@": {
    "code": "142531",
    "name": "Intex 單人充氣沙發",
-   "price": 347,
+   "price": 247,
    "base": null,
    "save": null,
    "pct": null,
@@ -3432,7 +3432,7 @@
   "7771776@": {
    "code": "7771776",
    "name": "科克蘭 女連帽外套",
-   "price": 247,
+   "price": 147,
    "base": null,
    "save": null,
    "pct": null,
@@ -4008,7 +4008,7 @@
   "678571@": {
    "code": "678571",
    "name": "Water Buddies 20吋 浮板",
-   "price": 247,
+   "price": 359,
    "base": null,
    "save": null,
    "pct": null,
@@ -14878,12 +14878,12 @@
    "pct": 21,
    "limit": null,
    "start": "2026-12-02T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hbf/h80/422090923311134.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Palladium-Ladies-Vibram-Traction-Lug-Shoe/p/156947",
    "online": false,
    "first_seen": "2026-12-02T14:49+08:00",
-   "live": false
+   "live": true
   },
   "322985@2026-12-02": {
    "code": "322985",
@@ -15822,7 +15822,7 @@
    "pct": 19,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/h81/51290119733278.jpg",
    "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Tools/Scotch-Brite-Handsfree-Mop-Large-With-3-Refill/p/226349",
    "online": true,
@@ -16078,7 +16078,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hbb/h4f/504930971451422.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Draper-James-Ladies-Sweater/p/2010438",
    "online": false,
@@ -16206,7 +16206,7 @@
    "pct": 19,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h34/h42/507675074658334.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/GODIVA-X-Toy-Story-Naps-Assorted-Gift-Box-2-Pack-Set-205-g/p/2026100",
    "online": true,
@@ -16243,7 +16243,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Palladium-Ladies-Vibram-Traction-Lug-Shoe/p/156947",
    "online": false,
    "first_seen": "2026-12-07T10:28+08:00",
-   "live": true
+   "live": false
   },
   "483935@2026-12-07": {
    "code": "483935",
@@ -16254,7 +16254,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h4c/h27/344500581171230.jpg",
    "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Kleenex-Anti-Bacterial-Wipes-15-Sheet-X-36-Count/p/483935",
    "online": true,
@@ -16568,10 +16568,10 @@
   "1785046@2026-12-10": {
    "code": "1785046",
    "name": "137公分 / 4.5呎 LED 盆裝聖誕樹",
-   "price": 2554,
+   "price": 2519,
    "base": 3919,
-   "save": 1365,
-   "pct": 35,
+   "save": 1400,
+   "pct": 36,
    "limit": null,
    "start": "2026-12-10T00:00+08:00",
    "end": "2026-12-25T23:59+08:00",
@@ -16600,10 +16600,10 @@
   "1851634@2026-12-10": {
    "code": "1851634",
    "name": "聖誕節擺飾 4件組",
-   "price": 544,
+   "price": 539,
    "base": 1069,
-   "save": 525,
-   "pct": 49,
+   "save": 530,
+   "pct": 50,
    "limit": null,
    "start": "2026-12-10T00:00+08:00",
    "end": "2026-12-25T23:59+08:00",
@@ -16616,10 +16616,10 @@
   "1851683@2026-12-10": {
    "code": "1851683",
    "name": "LED 旋轉玻璃球聖誕擺飾 2件組",
-   "price": 408,
+   "price": 375,
    "base": 975,
-   "save": 567,
-   "pct": 58,
+   "save": 600,
+   "pct": 62,
    "limit": null,
    "start": "2026-12-10T00:00+08:00",
    "end": "2026-12-25T23:59+08:00",
@@ -16648,10 +16648,10 @@
   "693793@2026-12-10": {
    "code": "693793",
    "name": "聖誕玩偶音樂裝飾 2件組 / 3歲以上",
-   "price": 334,
+   "price": 319,
    "base": 1069,
-   "save": 735,
-   "pct": 69,
+   "save": 750,
+   "pct": 70,
    "limit": null,
    "start": "2026-12-10T00:00+08:00",
    "end": "2026-12-25T23:59+08:00",
@@ -16664,9 +16664,9 @@
   "1487739@2026-12-10": {
    "code": "1487739",
    "name": "科克蘭 雙面包裝紙 多種款式選擇",
-   "price": 420,
+   "price": 419,
    "base": 599,
-   "save": 179,
+   "save": 180,
    "pct": 30,
    "limit": null,
    "start": "2026-12-10T00:00+08:00",
@@ -16947,7 +16947,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CJ-Bibigo-Frozen-Japchae-with-Mushroom-295-g-X-4-Pack/p/132478",
    "online": true,
    "first_seen": "2026-12-11T10:33+08:00",
-   "live": false
+   "live": true
   },
   "147174@": {
    "code": "147174",
@@ -17219,7 +17219,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CJ-Bibigo-Frozen-Japchae-with-Mushroom-295-g-X-4-Pack/p/132478",
    "online": true,
    "first_seen": "2026-12-12T00:20+08:00",
-   "live": true
+   "live": false
   },
   "133133@2026-12-14": {
    "code": "133133",
@@ -17950,7 +17950,7 @@
    "pct": 20,
    "limit": 4,
    "start": "2026-12-16T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/he2/h2f/15809937997854.jpg",
    "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/Zojirushi-VE-Hybrid-Water-Boiler-and-Warmer-CV-DXF40/p/122574",
    "online": true,
@@ -18158,7 +18158,7 @@
    "pct": 20,
    "limit": 4,
    "start": "2026-12-16T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h79/h3a/421140989411358.jpg",
    "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/3M-Filtrete-20-L-Air-Purifier-Dehumidifier-FD-Y200L-Plus/p/157136",
    "online": true,
@@ -18771,6 +18771,22 @@
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Toffee-Nut-Latte-Caramel-Macchiato-Capsule-Pack-48-Count-NESCAFE-Dolce-Gusto-Compatible/p/136549",
    "online": true,
    "first_seen": "2026-12-18T14:30+08:00",
+   "live": true
+  },
+  "159052@2026-12-19": {
+   "code": "159052",
+   "name": "24K黃金項鍊 古法琺瑯 267厘",
+   "price": 49799,
+   "base": 66299,
+   "save": 16500,
+   "pct": 25,
+   "limit": null,
+   "start": "2026-12-19T00:00+08:00",
+   "end": "2026-12-27T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h9d/h36/436453404803102.jpg",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-267-li/p/159052",
+   "online": true,
+   "first_seen": "2026-12-19T00:29+08:00",
    "live": true
   }
  }
