@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-19T05:06+08:00",
+ "updated": "2026-12-19T08:23+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3395,7 +3395,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kirkland-Signature-Dried-Mango-Sweetened-992-g/p/1767102",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "155246@": {
    "code": "155246",
@@ -17411,7 +17411,7 @@
    "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Sony-PlayStation-5-DualSense-Wireless-Controller-Pearl-White-Charging-Station/p/161796",
    "online": true,
    "first_seen": "2026-12-14T08:48+08:00",
-   "live": true
+   "live": false
   },
   "156743@2026-12-14": {
    "code": "156743",
