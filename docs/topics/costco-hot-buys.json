@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-22T06:12+08:00",
+ "updated": "2026-12-22T07:32+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -20899,7 +20899,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Food/A-Core-One-Rice-Gift-Pack-3-kg-X-3-Case/p/108431",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "163732@2026-12-21": {
    "code": "163732",
