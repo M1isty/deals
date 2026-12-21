@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-21T04:33+08:00",
+ "updated": "2026-12-21T08:22+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -20496,7 +20496,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2026-12-31T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/h42/315744203112478.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Nestle-Breakfast-Cereal-Variety-Pack-560-g/p/199766",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/199766",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
