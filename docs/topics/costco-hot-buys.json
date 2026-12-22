@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-22T15:29+08:00",
+ "updated": "2026-12-23T00:43+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -5960,7 +5960,7 @@
   "150241@": {
    "code": "150241",
    "name": "千成堂 綠色酥脆開心果 208公克",
-   "price": 247,
+   "price": 309,
    "base": null,
    "save": null,
    "pct": null,
@@ -15008,7 +15008,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h9a/h54/416282390954014.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/p/165320",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Lee-Kum-Kee-Tingly-Green-Peppercorn-Oil-300-ml/p/165320",
    "online": true,
    "first_seen": "2026-12-02T14:49+08:00",
    "live": true
@@ -17347,7 +17347,7 @@
    "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Ricola-Swiss-Herb-Candy-Original-330-g-X-2-Pack/p/142478",
    "online": true,
    "first_seen": "2026-12-14T08:48+08:00",
-   "live": true
+   "live": false
   },
   "159776@2026-12-14": {
    "code": "159776",
@@ -17420,9 +17420,9 @@
    "base": 579,
    "save": 100,
    "pct": 17,
-   "limit": 2,
+   "limit": null,
    "start": "2026-12-14T00:00+08:00",
-   "end": "2026-12-22T23:59+08:00",
+   "end": "2026-12-24T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h6f/he0/400800567361566.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Taro-Duck-Meatballs-440-g/p/156743",
    "online": true,
@@ -18448,7 +18448,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha3/hd6/415043988946974.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/p/158083",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/KIKANBO-Spicy-Miso-Ramen-138-g-X-10-Pack/p/158083",
    "online": true,
    "first_seen": "2026-12-17T15:11+08:00",
    "live": true
@@ -18768,7 +18768,7 @@
    "start": "2026-12-18T00:00+08:00",
    "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hae/h3e/506937885392926.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/136549",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Toffee-Nut-Latte-Caramel-Macchiato-Capsule-Pack-48-Count-NESCAFE-Dolce-Gusto-Compatible/p/136549",
    "online": true,
    "first_seen": "2026-12-18T14:30+08:00",
    "live": true
@@ -18912,7 +18912,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h94/h01/188147730382878.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/p/488431",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/ARM-HAMMER-Pure-Baking-Soda-612-kg/p/488431",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20208,7 +20208,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h38/h1b/350052657856542.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/p/96387",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Great-Day-Seafood-Congee-40-g-X-30-Pack/p/96387",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20288,7 +20288,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2026-12-25T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h38/haa/399196699983902.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/p/115917",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Knorr-Hot-Sour-Soup-466-g-X-10-Pack/p/115917",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20464,7 +20464,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h9a/h33/86218147561502.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/p/148994",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Tseng-Spicy-Shrimp-Stewed-Noodles-121-g-X-8-Pack/p/148994",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20640,7 +20640,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h3f/hfb/382509558038558.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/136621",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Pike-Place-Roast-House-Blend-Capsule-Pack-72-Count-NESCAFE-Dolce-Gusto-Compatible/p/136621",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20752,7 +20752,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h1e/hc6/503356583116830.jpg",
-   "url": "https://www.costco.com.tw/p/2051518",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cooking-Accessories/Cuisinart-Gourmet-Tool-7-Piece-Set/p/2051518",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20992,7 +20992,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h0a/hc0/50024740126750.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/125506",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CP-Frozen-Boneless-Fried-Chicken-24-kg/p/125506",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -21104,7 +21104,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h09/h95/362186501292062.jpg",
-   "url": "https://www.costco.com.tw/Automotive/p/1806537",
+   "url": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Yankee-Candle-Car-Jar-Air-Freshener-5-Pack/p/1806537",
    "online": true,
    "first_seen": "2026-12-21T15:12+08:00",
    "live": true
@@ -21120,7 +21120,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h94/ha3/506938158153758.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/2057139",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Roka-Gouda-Cheese-Crisps-Sticks-600-g/p/2057139",
    "online": true,
    "first_seen": "2026-12-21T15:12+08:00",
    "live": true
@@ -21552,7 +21552,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h14/he5/361110760194078.jpg",
-   "url": "https://www.costco.com.tw/p/888120",
+   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/DrB-Vitamin-B-Complex-30-Tablet-X-2-Pack/p/888120",
    "online": true,
    "first_seen": "2026-12-21T15:12+08:00",
    "live": true
@@ -21568,7 +21568,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h4f/h7c/361110552903710.jpg",
-   "url": "https://www.costco.com.tw/p/296689",
+   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Kids-Health/DrB-Kids-Multivitamin-60-Tablet-X-2-Pack/p/296689",
    "online": true,
    "first_seen": "2026-12-21T15:12+08:00",
    "live": true
