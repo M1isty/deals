@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-24T00:34+08:00",
+ "updated": "2026-12-24T01:34+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3528,7 +3528,7 @@
   "1864508@": {
    "code": "1864508",
    "name": "Adidas 兒童休閒鞋",
-   "price": 357,
+   "price": 247,
    "base": null,
    "save": null,
    "pct": null,
@@ -16632,10 +16632,10 @@
   "1851592@2026-12-10": {
    "code": "1851592",
    "name": "LED 璀璨耶誕擺飾 2件組",
-   "price": 699,
+   "price": 279,
    "base": 929,
-   "save": 230,
-   "pct": 25,
+   "save": 650,
+   "pct": 70,
    "limit": null,
    "start": "2026-12-10T00:00+08:00",
    "end": "2026-12-25T23:59+08:00",
@@ -16643,7 +16643,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592",
    "online": false,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": false
+   "live": true
   },
   "693793@2026-12-10": {
    "code": "693793",
@@ -16856,7 +16856,7 @@
   "154891@": {
    "code": "154891",
    "name": "Adidas 女戶外涼鞋",
-   "price": 497,
+   "price": 447,
    "base": null,
    "save": null,
    "pct": null,
@@ -17294,7 +17294,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-14T00:00+08:00",
-   "end": "2026-12-27T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h69/hf4/263832344920094.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/MALTESERS-Milk-Chocolate-Bag-528-g/p/137722",
    "online": true,
@@ -20014,7 +20014,7 @@
    "pct": 19,
    "limit": 2,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2026-12-23T23:59+08:00",
+   "end": "2026-12-25T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h44/hff/11874783068190.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Delicious-Idea-Frozen-Mutton-Hot-Pot-12-kg-X-2-Pack/p/61487",
    "online": true,
@@ -21971,7 +21971,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592",
    "online": false,
    "first_seen": "2026-12-23T15:10+08:00",
-   "live": true
+   "live": false
   }
  }
 }
