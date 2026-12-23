@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-23T05:54+08:00",
+ "updated": "2026-12-23T09:16+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -21875,6 +21875,22 @@
    "url": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/PIAA-Umbrella-Sunshade-Size-ML/p/158979",
    "online": false,
    "first_seen": "2026-12-22T15:29+08:00",
+   "live": true
+  },
+  "468577@2026-12-23": {
+   "code": "468577",
+   "name": "Magnum 藍山調合咖啡豆 907公克",
+   "price": 599,
+   "base": 739,
+   "save": 140,
+   "pct": 19,
+   "limit": null,
+   "start": "2026-12-23T00:00+08:00",
+   "end": "2026-12-26T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h41/h86/135957904457758.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Magnum-Blue-Mountain-Blend-Coffee-907-g/p/468577",
+   "online": true,
+   "first_seen": "2026-12-23T09:16+08:00",
    "live": true
   }
  }
