@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-23T15:10+08:00",
+ "updated": "2026-12-24T00:34+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -13992,7 +13992,7 @@
   "7700015-B@": {
    "code": "7700015-B",
    "name": "科克蘭 男彈性平口褲 4入",
-   "price": 579,
+   "price": 397,
    "base": null,
    "save": null,
    "pct": null,
@@ -16366,7 +16366,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-27T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h29/h36/380917977514014.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/32-Degrees-Mens-Down-Vest/p/1789710",
    "online": false,
@@ -16616,10 +16616,10 @@
   "1851683@2026-12-10": {
    "code": "1851683",
    "name": "LED 旋轉玻璃球聖誕擺飾 2件組",
-   "price": 375,
+   "price": 285,
    "base": 975,
-   "save": 600,
-   "pct": 62,
+   "save": 690,
+   "pct": 71,
    "limit": null,
    "start": "2026-12-10T00:00+08:00",
    "end": "2026-12-25T23:59+08:00",
@@ -16627,7 +16627,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683",
    "online": false,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": false
+   "live": true
   },
   "1851592@2026-12-10": {
    "code": "1851592",
@@ -16664,10 +16664,10 @@
   "1487739@2026-12-10": {
    "code": "1487739",
    "name": "科克蘭 雙面包裝紙 多種款式選擇",
-   "price": 349,
+   "price": 179,
    "base": 599,
-   "save": 250,
-   "pct": 42,
+   "save": 420,
+   "pct": 70,
    "limit": null,
    "start": "2026-12-10T00:00+08:00",
    "end": "2026-12-25T23:59+08:00",
@@ -16675,7 +16675,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
    "online": false,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": false
+   "live": true
   },
   "1851698@": {
    "code": "1851698",
@@ -17630,7 +17630,7 @@
    "pct": 18,
    "limit": null,
    "start": "2026-12-14T00:00+08:00",
-   "end": "2026-12-27T23:59+08:00",
+   "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hf7/h64/492429839859742.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Stockmeyer-Musical-Tin-with-Butter-Biscuit-300-g/p/1339241",
    "online": true,
@@ -21907,7 +21907,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683",
    "online": false,
    "first_seen": "2026-12-23T15:10+08:00",
-   "live": true
+   "live": false
   },
   "1487739@": {
    "code": "1487739",
@@ -21923,7 +21923,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
    "online": false,
    "first_seen": "2026-12-23T15:10+08:00",
-   "live": true
+   "live": false
   },
   "692731@": {
    "code": "692731",
