@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-23T09:16+08:00",
+ "updated": "2026-12-23T15:10+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3427,7 +3427,7 @@
    "url": "https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Tents-Camping-Gear/Intex-Inflatable-Empire-Chair/p/142531",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "7771776@": {
    "code": "7771776",
@@ -5971,7 +5971,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Sennarido-Green-Snack-Pistachio-208-g/p/150241",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "136662@2026-11-27": {
    "code": "136662",
@@ -16627,7 +16627,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683",
    "online": false,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": true
+   "live": false
   },
   "1851592@2026-12-10": {
    "code": "1851592",
@@ -16643,7 +16643,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592",
    "online": false,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": true
+   "live": false
   },
   "693793@2026-12-10": {
    "code": "693793",
@@ -16675,7 +16675,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
    "online": false,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": true
+   "live": false
   },
   "1851698@": {
    "code": "1851698",
@@ -16787,7 +16787,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Chi-Mei-Frozen-Dim-Sum-Set-960g/p/246436",
    "online": true,
    "first_seen": "2026-12-10T17:32+08:00",
-   "live": true
+   "live": false
   },
   "136164@": {
    "code": "136164",
@@ -18195,7 +18195,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Tommy-Hilfiger-Ladies-Low-Cut-Socks-5-Pack/p/157487",
    "online": false,
    "first_seen": "2026-12-16T12:16+08:00",
-   "live": true
+   "live": false
   },
   "67643@": {
    "code": "67643",
@@ -21891,6 +21891,86 @@
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Magnum-Blue-Mountain-Blend-Coffee-907-g/p/468577",
    "online": true,
    "first_seen": "2026-12-23T09:16+08:00",
+   "live": true
+  },
+  "1851683@": {
+   "code": "1851683",
+   "name": "LED 旋轉玻璃球聖誕擺飾 2件組",
+   "price": 285,
+   "base": 975,
+   "save": 690,
+   "pct": 71,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hee/h13/501515007459358.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683",
+   "online": false,
+   "first_seen": "2026-12-23T15:10+08:00",
+   "live": true
+  },
+  "1487739@": {
+   "code": "1487739",
+   "name": "科克蘭 雙面包裝紙 多種款式選擇",
+   "price": 179,
+   "base": 599,
+   "save": 420,
+   "pct": 70,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h85/h73/524872811249694.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
+   "online": false,
+   "first_seen": "2026-12-23T15:10+08:00",
+   "live": true
+  },
+  "692731@": {
+   "code": "692731",
+   "name": "科克蘭 有機特級初榨橄欖油 2公升",
+   "price": 629,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h23/hd4/489268632649758.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kirkland-Signature-Organic-Extra-Virgin-Olive-Oil-2-L/p/692731",
+   "online": true,
+   "first_seen": "2026-12-23T15:10+08:00",
+   "live": true
+  },
+  "7771737@": {
+   "code": "7771737",
+   "name": "科克蘭 中性款毛絨拖鞋",
+   "price": 747,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hb8/h51/509161263235102.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Kirkland-Signature-Unisex-Shearling-Slipper/p/7771737",
+   "online": false,
+   "first_seen": "2026-12-23T15:10+08:00",
+   "live": true
+  },
+  "1851592@": {
+   "code": "1851592",
+   "name": "LED 璀璨耶誕擺飾 2件組",
+   "price": 279,
+   "base": 929,
+   "save": 650,
+   "pct": 70,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hc8/he8/501515000643614.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592",
+   "online": false,
+   "first_seen": "2026-12-23T15:10+08:00",
    "live": true
   }
  }
