@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-25T00:28+08:00",
+ "updated": "2026-12-25T01:27+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -1955,7 +1955,7 @@
    "url": "https://www.costco.com.tw/Asia-Farm/Asia-Farm-Frozen-Mixed-Berries-15-kg-X-6-Pack/p/1866580",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "146964@2026-11-27": {
    "code": "146964",
@@ -3672,7 +3672,7 @@
   "1912979@": {
    "code": "1912979",
    "name": "Richelieu 車庫收納掛勾 15件組",
-   "price": 447,
+   "price": 347,
    "base": null,
    "save": null,
    "pct": null,
@@ -16163,7 +16163,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022",
    "online": true,
    "first_seen": "2026-12-07T10:28+08:00",
-   "live": true
+   "live": false
   },
   "235621@2026-12-07": {
    "code": "235621",
@@ -17427,7 +17427,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Taro-Duck-Meatballs-440-g/p/156743",
    "online": true,
    "first_seen": "2026-12-14T08:48+08:00",
-   "live": true
+   "live": false
   },
   "140066@2026-12-14": {
    "code": "140066",
@@ -17518,7 +17518,7 @@
    "pct": 21,
    "limit": null,
    "start": "2026-12-14T00:00+08:00",
-   "end": "2026-12-27T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h17/hb9/520917034008606.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Puma-Mens-Active-Thermal-Base-Layer-Set-2-Pack-Set/p/1930280",
    "online": false,
@@ -17566,7 +17566,7 @@
    "pct": 19,
    "limit": null,
    "start": "2026-12-14T00:00+08:00",
-   "end": "2026-12-27T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/hef/470130472321054.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Nescafe-Excella-Black-Coffee-No-Sugar-900-ml-X-12-Count/p/161342",
    "online": true,
@@ -17886,7 +17886,7 @@
    "pct": 19,
    "limit": 6,
    "start": "2026-12-16T00:00+08:00",
-   "end": "2026-12-27T23:59+08:00",
+   "end": "2027-01-01T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h85/hbb/226392004198430.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Verona-Coffee-Bean-113-kg/p/408462",
    "online": true,
@@ -18014,7 +18014,7 @@
    "pct": 21,
    "limit": null,
    "start": "2026-12-16T00:00+08:00",
-   "end": "2026-12-27T23:59+08:00",
+   "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h22/h81/490481174315038.jpg",
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Aynsley-Floral-Mugs-320-ml-X-4-Piece-Set/p/8527792",
    "online": true,
@@ -18494,7 +18494,7 @@
    "pct": 15,
    "limit": null,
    "start": "2026-12-18T00:00+08:00",
-   "end": "2026-12-24T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h84/hcf/332150608658462.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Bibigo-Frozen-Whole-Shrimp-Mandu-600g/p/151411",
    "online": true,
@@ -18542,7 +18542,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-18T00:00+08:00",
-   "end": "2026-12-27T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hbc/hd0/488032028950558.jpg",
    "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Scented-Candles-Diffusers/SNUGGLE-Essential-Oil-Room-Diffuser-Set-150-ml-X-2-Pack/p/160643",
    "online": true,
@@ -18606,7 +18606,7 @@
    "pct": 17,
    "limit": null,
    "start": "2026-12-18T00:00+08:00",
-   "end": "2026-12-31T23:59+08:00",
+   "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h16/h95/488919002152990.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Luggage-Backpacks/Totes-Backpacks/Costco-Canvas-Tote-2-Pack-Set/p/2015334",
    "online": true,
@@ -20062,7 +20062,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2026-12-25T23:59+08:00",
+   "end": "2026-12-29T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h7f/he7/383052825853982.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
    "online": true,
@@ -20238,7 +20238,7 @@
    "pct": 19,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2026-12-27T23:59+08:00",
+   "end": "2026-12-30T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h27/h3c/415043975970846.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/VONO-Potato-Clam-Chowder-Soup-169-g-X-32-Pack/p/157484",
    "online": true,
@@ -20286,7 +20286,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2026-12-25T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h38/haa/399196699983902.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Knorr-Hot-Sour-Soup-466-g-X-10-Pack/p/115917",
    "online": true,
@@ -20302,7 +20302,7 @@
    "pct": 19,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2026-12-27T23:59+08:00",
+   "end": "2027-01-02T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h4b/hb5/316046263353374.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Gerber-Fruit-Pouches-80-g-X-16-Pack/p/149590",
    "online": true,
@@ -21972,6 +21972,22 @@
    "online": false,
    "first_seen": "2026-12-23T15:10+08:00",
    "live": false
+  },
+  "2536022@": {
+   "code": "2536022",
+   "name": "Kewpie 焙煎胡麻醬１公升",
+   "price": 225,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hea/h1e/434799000879134.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022",
+   "online": true,
+   "first_seen": "2026-12-25T01:27+08:00",
+   "live": true
   }
  }
 }
