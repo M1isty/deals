@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-24T09:22+08:00",
+ "updated": "2026-12-24T15:21+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -5939,7 +5939,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Ocean-Pier-Frozen-Seasoned-Lobster-Tail-Skewers-270-g/p/491428",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "160409-B@": {
    "code": "160409-B",
@@ -18179,7 +18179,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Wanchai-Ferry-Frozen-Scallop-Pork-Water-Dumpling-450-g-X-3-Pack/p/162403",
    "online": true,
    "first_seen": "2026-12-16T12:16+08:00",
-   "live": true
+   "live": false
   },
   "157487@": {
    "code": "157487",
