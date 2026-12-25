@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-25T09:15+08:00",
+ "updated": "2026-12-25T15:38+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -18019,7 +18019,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Aynsley-Floral-Mugs-320-ml-X-4-Piece-Set/p/8527792",
    "online": true,
    "first_seen": "2026-12-16T12:16+08:00",
-   "live": true
+   "live": false
   },
   "160787@2026-12-16": {
    "code": "160787",
@@ -18547,7 +18547,7 @@
    "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Scented-Candles-Diffusers/SNUGGLE-Essential-Oil-Room-Diffuser-Set-150-ml-X-2-Pack/p/160643",
    "online": true,
    "first_seen": "2026-12-18T14:30+08:00",
-   "live": true
+   "live": false
   },
   "152142@2026-12-18": {
    "code": "152142",
@@ -21987,6 +21987,38 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022",
    "online": true,
    "first_seen": "2026-12-25T01:27+08:00",
+   "live": true
+  },
+  "160643@2026-12-25": {
+   "code": "160643",
+   "name": "SNUGGLE 精油香氛室內擴香組 150毫升 X 2入",
+   "price": 439,
+   "base": 549,
+   "save": 110,
+   "pct": 20,
+   "limit": null,
+   "start": "2026-12-25T00:00+08:00",
+   "end": "2027-01-03T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hbc/hd0/488032028950558.jpg",
+   "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Scented-Candles-Diffusers/SNUGGLE-Essential-Oil-Room-Diffuser-Set-150-ml-X-2-Pack/p/160643",
+   "online": true,
+   "first_seen": "2026-12-25T15:38+08:00",
+   "live": true
+  },
+  "8527792@2026-12-25": {
+   "code": "8527792",
+   "name": "Aynsley 彩繪花紋馬克杯 320毫升 X 4件組",
+   "price": 499,
+   "base": 629,
+   "save": 130,
+   "pct": 21,
+   "limit": null,
+   "start": "2026-12-25T00:00+08:00",
+   "end": "2027-01-10T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h22/h81/490481174315038.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Aynsley-Floral-Mugs-320-ml-X-4-Piece-Set/p/8527792",
+   "online": true,
+   "first_seen": "2026-12-25T15:38+08:00",
    "live": true
   }
  }
