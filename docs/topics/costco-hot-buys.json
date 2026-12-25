@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-25T15:38+08:00",
+ "updated": "2026-12-26T00:33+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3960,7 +3960,7 @@
   "247719@": {
    "code": "247719",
    "name": "LILI 女童紗裙3件組",
-   "price": 549,
+   "price": 397,
    "base": null,
    "save": null,
    "pct": null,
@@ -15016,7 +15016,7 @@
   "152867@": {
    "code": "152867",
    "name": "Dinto 水光鏡面唇釉 3.5公克 X 3入",
-   "price": 797,
+   "price": 497,
    "base": null,
    "save": null,
    "pct": null,
@@ -15032,7 +15032,7 @@
   "8527544@": {
    "code": "8527544",
    "name": "Brush Finch 男短袖Polo衫",
-   "price": 597,
+   "price": 497,
    "base": null,
    "save": null,
    "pct": null,
@@ -15080,7 +15080,7 @@
   "7771648@": {
    "code": "7771648",
    "name": "科克蘭 男長袖免燙襯衫",
-   "price": 547,
+   "price": 347,
    "base": null,
    "save": null,
    "pct": null,
@@ -15507,7 +15507,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Towels/Imabari-100-Cotton-Bath-Towel-70-cm-X-130-cm/p/126386",
    "online": false,
    "first_seen": "2026-12-04T14:59+08:00",
-   "live": false
+   "live": true
   },
   "157325@": {
    "code": "157325",
@@ -15683,7 +15683,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/KF-Goods-Organic-Sesame-Cluster-25-g-X-20-Pack/p/116754",
    "online": true,
    "first_seen": "2026-12-07T01:50+08:00",
-   "live": true
+   "live": false
   },
   "225605@2026-12-07": {
    "code": "225605",
@@ -16531,7 +16531,7 @@
    "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/Security-Cameras-Drones/Insta360-GO-Ultra-Action-Camera-Set/p/155144",
    "online": true,
    "first_seen": "2026-12-09T10:32+08:00",
-   "live": true
+   "live": false
   },
   "158219@": {
    "code": "158219",
@@ -16611,7 +16611,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Licensed-Ornaments-4-Piece-Set/p/1851634",
    "online": false,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": true
+   "live": false
   },
   "1851683@2026-12-10": {
    "code": "1851683",
@@ -16627,7 +16627,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683",
    "online": false,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": true
+   "live": false
   },
   "1851592@2026-12-10": {
    "code": "1851592",
@@ -16643,7 +16643,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592",
    "online": false,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": true
+   "live": false
   },
   "693793@2026-12-10": {
    "code": "693793",
@@ -16659,7 +16659,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Animated-Christmas-Plush-2-Piece-Set-Ages-3-and-up/p/693793",
    "online": true,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": true
+   "live": false
   },
   "1487739@2026-12-10": {
    "code": "1487739",
@@ -16675,7 +16675,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
    "online": false,
    "first_seen": "2026-12-10T10:53+08:00",
-   "live": true
+   "live": false
   },
   "1851698@": {
    "code": "1851698",
@@ -16744,7 +16744,7 @@
   "151257@": {
    "code": "151257",
    "name": "Webber Naturals 維生素 D 咀嚼錠 240錠",
-   "price": 357,
+   "price": 297,
    "base": null,
    "save": null,
    "pct": null,
@@ -16808,7 +16808,7 @@
   "160709@": {
    "code": "160709",
    "name": "Oh!Sunny 兒童防曬外套",
-   "price": 347,
+   "price": 197,
    "base": null,
    "save": null,
    "pct": null,
@@ -18259,7 +18259,7 @@
    "url": "https://www.costco.com.tw/Household-Baby-Toys/Toys/Dolls-Pretend-Play/Super-Mario-Advent-Calendar-Ages-3-and-Up/p/163967",
    "online": true,
    "first_seen": "2026-12-17T15:11+08:00",
-   "live": true
+   "live": false
   },
   "152339@2026-12-17": {
    "code": "152339",
@@ -18499,7 +18499,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Bibigo-Frozen-Whole-Shrimp-Mandu-600g/p/151411",
    "online": true,
    "first_seen": "2026-12-18T14:30+08:00",
-   "live": true
+   "live": false
   },
   "2053463@2026-12-18": {
    "code": "2053463",
@@ -18579,7 +18579,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/25-inch-LED-Dog-Family-3-Piece-Set/p/1929711",
    "online": true,
    "first_seen": "2026-12-18T14:30+08:00",
-   "live": true
+   "live": false
   },
   "161097@2026-12-18": {
    "code": "161097",
@@ -19971,7 +19971,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Japan-Niigata-Uonuma-Koshihikari-Japan-Rice-5-kg/p/580213",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "417742@2026-12-21": {
    "code": "417742",
@@ -20019,7 +20019,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Delicious-Idea-Frozen-Mutton-Hot-Pot-12-kg-X-2-Pack/p/61487",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "121461@2026-12-21": {
    "code": "121461",
@@ -20067,7 +20067,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "220232@2026-12-21": {
    "code": "220232",
@@ -20291,7 +20291,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Knorr-Hot-Sour-Soup-466-g-X-10-Pack/p/115917",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "149590@2026-12-21": {
    "code": "149590",
@@ -21411,7 +21411,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Towels/Imabari-100-Cotton-Bath-Towel-70-cm-X-130-cm/p/126386",
    "online": false,
    "first_seen": "2026-12-21T15:12+08:00",
-   "live": true
+   "live": false
   },
   "159690@": {
    "code": "159690",
