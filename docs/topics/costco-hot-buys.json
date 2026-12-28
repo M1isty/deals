@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-28T08:57+08:00",
+ "updated": "2026-12-28T15:59+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3315,7 +3315,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kirkland-Signature-Spanish-Extra-Virgin-Olive-Oil-3-L/p/1310208",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "145691@": {
    "code": "145691",
@@ -3443,7 +3443,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Kirkland-Signature-Ladies-Hoodie-Jacket/p/7771776",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "160518@": {
    "code": "160518",
@@ -3635,7 +3635,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Nepa-Ladies-Casual-Shorts/p/1956391",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "2010488@": {
    "code": "2010488",
@@ -3920,7 +3920,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha0/h98/326879514886174.jpg",
-   "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Sunvilla-Umbrella-Base-Pembrooke/p/1713402",
+   "url": "https://www.costco.com.tw/Patio-Furniture/p/1713402",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -15507,7 +15507,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Towels/Imabari-100-Cotton-Bath-Towel-70-cm-X-130-cm/p/126386",
    "online": false,
    "first_seen": "2026-12-04T14:59+08:00",
-   "live": true
+   "live": false
   },
   "157325@": {
    "code": "157325",
@@ -17568,7 +17568,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/hef/470130472321054.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Nescafe-Excella-Black-Coffee-No-Sugar-900-ml-X-12-Count/p/161342",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/161342",
    "online": true,
    "first_seen": "2026-12-14T10:11+08:00",
    "live": true
@@ -17891,7 +17891,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Verona-Coffee-Bean-113-kg/p/408462",
    "online": true,
    "first_seen": "2026-12-16T12:16+08:00",
-   "live": false
+   "live": true
   },
   "73655@2026-12-16": {
    "code": "73655",
@@ -18496,7 +18496,7 @@
    "start": "2026-12-18T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h84/hcf/332150608658462.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Bibigo-Frozen-Whole-Shrimp-Mandu-600g/p/151411",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/151411",
    "online": true,
    "first_seen": "2026-12-18T14:30+08:00",
    "live": true
@@ -18723,7 +18723,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/16-inch-Knit-Holiday-Self-Sitter-2-Piece-Set/p/1929688",
    "online": false,
    "first_seen": "2026-12-18T14:30+08:00",
-   "live": true
+   "live": false
   },
   "1929699@": {
    "code": "1929699",
@@ -18755,7 +18755,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Holiday-Snow-Globe/p/1929686",
    "online": false,
    "first_seen": "2026-12-18T14:30+08:00",
-   "live": true
+   "live": false
   },
   "136549@2026-12-18": {
    "code": "136549",
@@ -19056,7 +19056,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/h78/431395510026270.jpg",
-   "url": "https://www.costco.com.tw/c/p/207970",
+   "url": "https://www.costco.com.tw/c/Lifree-Adult-Rehabilitation-Pants-M-Size-64-Piece/p/207970",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19503,11 +19503,11 @@
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
-   "img": "https://www.costco.com.tw/medias/sys_master/images/h9c/hb6/505689473974302.jpg",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hdb/h6e/505689477120030.jpg",
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Life-Comfort-Ultimate-Throw-152-cm-X-177-cm/p/1796171",
    "online": false,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": false
+   "live": true
   },
   "153312@2026-12-21": {
    "code": "153312",
@@ -19904,7 +19904,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h3e/ha0/522084034052126.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/526453",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/OREO-Vanilla-Flavor-Sandwich-Cookies-105-g-X-21-Pack/p/526453",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20067,7 +20067,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": false
+   "live": true
   },
   "220232@2026-12-21": {
    "code": "220232",
@@ -20192,7 +20192,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h8f/h75/14720807108638.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/95816",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Eclipse-Peppermint-33-g-X-8-Count/p/95816",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20243,7 +20243,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/VONO-Potato-Clam-Chowder-Soup-169-g-X-32-Pack/p/157484",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": false
+   "live": true
   },
   "166932@2026-12-21": {
    "code": "166932",
@@ -20291,7 +20291,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Knorr-Hot-Sour-Soup-466-g-X-10-Pack/p/115917",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": false
+   "live": true
   },
   "149590@2026-12-21": {
    "code": "149590",
@@ -20307,7 +20307,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Gerber-Fruit-Pouches-80-g-X-16-Pack/p/149590",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": false
+   "live": true
   },
   "210916@2026-12-21": {
    "code": "210916",
@@ -20576,7 +20576,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h5d/hbb/280208091775006.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/243895",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/SHJ-Cracker-1525-g-X-4-Box/p/243895",
    "online": false,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20624,7 +20624,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h6a/hc3/368770433613854.jpg",
-   "url": "https://www.costco.com.tw/Hair-Skin-Care-Tools/p/152520",
+   "url": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Hair-Skin-Care-Tools/Tescom-Negative-Ion-Hair-Dryer-TD570TW/p/152520",
    "online": false,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20736,7 +20736,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h9d/h03/298414610186270.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Frozen-Crab-Meat-500-g-X-4-Count/p/338256",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/p/338256",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20768,7 +20768,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h81/he3/490097906319390.jpg",
-   "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/80-Above-TVs/TCL-85-inch-A400M-Premium-QD-Mini-LED-Smart-Monitor-without-Tuner-Box-85A400M/p/161724",
+   "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/161724",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20960,7 +20960,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd4/h83/455933388849182.jpg",
-   "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/KOSE-Sekkisei-MYV-Actirise-Emulsion-140-ml-X-2-Pack/p/160329",
+   "url": "https://www.costco.com.tw/p/160329",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20992,7 +20992,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h0a/hc0/50024740126750.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CP-Frozen-Boneless-Fried-Chicken-24-kg/p/125506",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/125506",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -21120,7 +21120,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h94/ha3/506938158153758.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Roka-Gouda-Cheese-Crisps-Sticks-600-g/p/2057139",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/2057139",
    "online": true,
    "first_seen": "2026-12-21T15:12+08:00",
    "live": true
@@ -21232,7 +21232,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h96/hee/503697459511326.jpg",
-   "url": "https://www.costco.com.tw/Clothing-Accessories/p/1869167",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Calvin-Klein-Ladies-Balance-Wirefree-Bra-2-Pack-Set/p/1869167",
    "online": false,
    "first_seen": "2026-12-21T15:12+08:00",
    "live": true
@@ -21475,7 +21475,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Puma-Ladies-Running-Sneaker/p/1957334",
    "online": false,
    "first_seen": "2026-12-21T15:12+08:00",
-   "live": true
+   "live": false
   },
   "140444@": {
    "code": "140444",
@@ -22035,7 +22035,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Life-Comfort-Ultimate-Throw-152-cm-X-177-cm/p/1796171",
    "online": false,
    "first_seen": "2026-12-28T01:06+08:00",
-   "live": true
+   "live": false
   },
   "398703@2026-12-28": {
    "code": "398703",
@@ -22611,6 +22611,278 @@
    "url": "https://www.costco.com.tw/Sports-Lifestyle/Sports-Fitness/Team-Sports/KASACA-Premium-Pickleball-Balls-15-Pack-Set/p/161126",
    "online": true,
    "first_seen": "2026-12-28T08:57+08:00",
+   "live": true
+  },
+  "2536022@2026-12-28": {
+   "code": "2536022",
+   "name": "Kewpie 焙煎胡麻醬１公升",
+   "price": 166,
+   "base": 225,
+   "save": 59,
+   "pct": 26,
+   "limit": 10,
+   "start": "2026-12-28T00:00+08:00",
+   "end": "2027-01-17T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hea/h1e/434799000879134.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022",
+   "online": true,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "145382@2026-12-28": {
+   "code": "145382",
+   "name": "星巴克 陽光典藏咖啡豆 1.13公斤",
+   "price": 835,
+   "base": 1035,
+   "save": 200,
+   "pct": 19,
+   "limit": 6,
+   "start": "2026-12-28T00:00+08:00",
+   "end": "2027-01-03T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h80/hdc/228120201232414.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Blonde-Espresso-Roast-113-kg/p/145382",
+   "online": true,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "126386@2026-12-28": {
+   "code": "126386",
+   "name": "日本今治 純棉浴巾 70公分 X 130公分",
+   "price": 495,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": "2026-12-28T00:00+08:00",
+   "end": "2027-01-01T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h02/h82/509160805957662.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Towels/Imabari-100-Cotton-Bath-Towel-70-cm-X-130-cm/p/126386",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "162981@": {
+   "code": "162981",
+   "name": "Caliphil PrimaLoft 科技長纖萊賽爾雲朵被 150公分 X 210公分",
+   "price": 1797,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hb4/he4/520191973851166.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Caliphil-PrimaLoft-Lyocell-Comforter-150-cm-X-210-cm/p/162981",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "1592680@": {
+   "code": "1592680",
+   "name": "32 Degrees 男羽絨外套",
+   "price": 1037,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h92/hcf/502266071089182.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/32-Degrees-Mens-Down-Jacket/p/1592680",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "6618291@": {
+   "code": "6618291",
+   "name": "Tailor Vintage 女工裝束口長褲",
+   "price": 447,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h46/h78/488919042719774.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Tailor-Vintage-Ladies-Jogger/p/6618291",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "1405363@": {
+   "code": "1405363",
+   "name": "Puma 男童內褲六件組 XL號",
+   "price": 397,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hbc/he5/361957844254750.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Socks-Underwear/Puma-Boys-Boxer-Brief-6-Pack-Set-Size-XL/p/1405363",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "2010437@": {
+   "code": "2010437",
+   "name": "Hilary Radley 女寬褲",
+   "price": 447,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hf0/h2a/507675036581918.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Hilary-Radley-Ladies-Wide-Leg-Pant/p/2010437",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "1953732@": {
+   "code": "1953732",
+   "name": "Steve Madden 女針織拖鞋",
+   "price": 747,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hf3/h90/488918996254750.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Steve-Madden-Ladies-Knit-Slide/p/1953732",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "251679@": {
+   "code": "251679",
+   "name": "Kate Spade 太陽眼鏡 KS KIYA 2/G/S 086HA 玳瑁色",
+   "price": 1297,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h44/h3c/433626134380574.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Kate-Spade-Sunglasses-KS-KIYA-2GS-Havana/p/251679",
+   "online": true,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "2010489@": {
+   "code": "2010489",
+   "name": "Advent 女雙面穿外套",
+   "price": 847,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h79/hec/506668956352542.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Advent-Ladies-Reversible-Sherpa-Jacket/p/2010489",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "2010451@": {
+   "code": "2010451",
+   "name": "Tommy Hilfiger 女短版仿羊毛外套",
+   "price": 2247,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h57/hec/523569924407326.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Tommy-Hilfiger-Ladies-Cropped-Faux-Wool-Jacket/p/2010451",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "8523774@": {
+   "code": "8523774",
+   "name": "Jurassic World 兒童軟殼外套",
+   "price": 597,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h15/he1/419358484561950.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Jurassic-World-Kids-Jacket/p/8523774",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "251675@": {
+   "code": "251675",
+   "name": "Kate Spade 太陽眼鏡 JEZEBEL/G/S 086HA 玳瑁色",
+   "price": 1297,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h79/h64/433626126417950.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Kate-Spade-Sunglasses-JEZEBELGS-086HA-Havana/p/251675",
+   "online": true,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "250022@": {
+   "code": "250022",
+   "name": "Kate Spade 太陽眼鏡 MARLOWE/G/S 3H2 粉紅色",
+   "price": 1297,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h8b/hf2/433626117439518.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Kate-Spade-Sunglasses-MARLOWEGS-3H2-Pink/p/250022",
+   "online": true,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "1901800@": {
+   "code": "1901800",
+   "name": "Corkcicle 不鏽鋼保冷保溫隨行杯 651毫升 + 887毫升",
+   "price": 957,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h66/hfb/452308904312862.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/Corkcicle-Insulated-Stainless-Steel-Tumbler-651-ml-887-ml/p/1901800",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
+   "live": true
+  },
+  "153789@": {
+   "code": "153789",
+   "name": "Super Mario 4吋公仔 3入組 / 3歲以上",
+   "price": 467,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/ha7/h7a/401755736440862.jpg",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/Toys/Building-Sets-Blocks/Super-Mario-4-inch-Figures-3-Pack-Set-Ages-3-and-Up/p/153789",
+   "online": false,
+   "first_seen": "2026-12-28T15:59+08:00",
    "live": true
   }
  }
