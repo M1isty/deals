@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-29T06:19+08:00",
+ "updated": "2026-12-29T07:56+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -16752,7 +16752,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h87/h0b/365330136006686.jpg",
-   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/Webber-Naturals-Chewable-Vitamin-D-240-Tablet/p/151257",
+   "url": "https://www.costco.com.tw/p/151257",
    "online": true,
    "first_seen": "2026-12-10T17:32+08:00",
    "live": true
@@ -19184,7 +19184,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hee/hfc/434798988591134.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/KLIM-Senior-Milk-Powder-Multicare-19-kg/p/224757",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/224757",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20064,7 +20064,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2026-12-29T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h7f/he7/383052825853982.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/p/215918",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20288,7 +20288,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h38/haa/399196699983902.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Knorr-Hot-Sour-Soup-466-g-X-10-Pack/p/115917",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/p/115917",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20419,7 +20419,7 @@
    "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Cath-Kidston-Hand-Cream-30-ml-X-8-Pack/p/253374",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "2066426@2026-12-21": {
    "code": "2066426",
@@ -20736,7 +20736,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h9d/h03/298414610186270.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/p/338256",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Frozen-Crab-Meat-500-g-X-4-Count/p/338256",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20960,7 +20960,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd4/h83/455933388849182.jpg",
-   "url": "https://www.costco.com.tw/p/160329",
+   "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/KOSE-Sekkisei-MYV-Actirise-Emulsion-140-ml-X-2-Pack/p/160329",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20992,7 +20992,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h0a/hc0/50024740126750.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CP-Frozen-Boneless-Fried-Chicken-24-kg/p/125506",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/125506",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
