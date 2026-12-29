@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-29T11:38+08:00",
+ "updated": "2026-12-29T16:15+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3283,7 +3283,7 @@
    "url": "https://www.costco.com.tw/c/Kirkland-Signature-3-Ply-Interfold-Bath-Tissue-120-Sheet-X-72-Count/p/189999",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "145690@": {
    "code": "145690",
@@ -3411,7 +3411,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Nautica-Ladies-Crew-Neck-Short-Sleeve-Logo-T-Shirt/p/155246",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "142531@": {
    "code": "142531",
@@ -3443,7 +3443,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Kirkland-Signature-Ladies-Hoodie-Jacket/p/7771776",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "160518@": {
    "code": "160518",
@@ -3507,7 +3507,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/DKNY-Jeans-Ladies-Short-Sleeve-Sweater/p/2010448",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "125480@": {
    "code": "125480",
@@ -17699,7 +17699,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Skechers-Ladies-Swift-Fit-Shoes-US-75/p/7482109",
    "online": false,
    "first_seen": "2026-12-15T14:32+08:00",
-   "live": true
+   "live": false
   },
   "7482110@": {
    "code": "7482110",
@@ -17747,7 +17747,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Skechers-Ladies-Swift-Fit-Shoes-US-7/p/7482108",
    "online": false,
    "first_seen": "2026-12-15T14:32+08:00",
-   "live": true
+   "live": false
   },
   "260304@": {
    "code": "260304",
@@ -17795,7 +17795,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Puma-Ladies-Sport-Bra-X-2-Pack-S/p/2588670",
    "online": false,
    "first_seen": "2026-12-15T14:32+08:00",
-   "live": true
+   "live": false
   },
   "251678@": {
    "code": "251678",
@@ -18927,7 +18927,7 @@
    "limit": 1,
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
-   "img": "https://www.costco.com.tw/medias/sys_master/images/h36/hab/32200998682654.jpg",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hde/h14/539398886293534.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Hanwha-Korean-Roasted-Seaweed-5-g-X-36-Pack/p/98701",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
@@ -19232,7 +19232,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h5c/h68/466199221305374.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/p/246569",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Pampers-Ichiban-Tape-Size-S-232-Piece/p/246569",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19552,7 +19552,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd3/h64/156752513990686.jpg",
-   "url": "https://www.costco.com.tw/p/86999",
+   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/CKJ-Korean-Ginseng-Essence-100-ml-X-20-Bottle/p/86999",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20115,7 +20115,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/PopCorners-Sweet-Salty-Kettle-Corn-Style-Flavoured-Popped-Corn-Chips-567-g/p/228888",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": false
+   "live": true
   },
   "143283@2026-12-21": {
    "code": "143283",
@@ -20272,7 +20272,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd7/hea/14323127975966.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/206346",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Virtues-Worship-Malt-Drink-500-ml-X-18-Can/p/206346",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20499,7 +20499,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Nestle-Breakfast-Cereal-Variety-Pack-560-g/p/199766",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": false
+   "live": true
   },
   "675749@2026-12-21": {
    "code": "675749",
@@ -20547,7 +20547,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Hotel-Suite-Goose-Down-Fiber-Comforter-180-cm-X-210-cm/p/136305",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "126799@2026-12-21": {
    "code": "126799",
@@ -21475,7 +21475,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Puma-Ladies-Running-Sneaker/p/1957334",
    "online": false,
    "first_seen": "2026-12-21T15:12+08:00",
-   "live": false
+   "live": true
   },
   "140444@": {
    "code": "140444",
