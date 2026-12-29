@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-29T16:15+08:00",
+ "updated": "2026-12-30T01:14+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -20067,7 +20067,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "220232@2026-12-21": {
    "code": "220232",
@@ -20270,7 +20270,7 @@
    "pct": 18,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd7/hea/14323127975966.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Virtues-Worship-Malt-Drink-500-ml-X-18-Can/p/206346",
    "online": true,
@@ -20814,7 +20814,7 @@
    "pct": 4,
    "limit": 1,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/hca/507674886504478.jpg",
    "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Nintendo-Switch-2-Bundle-Pokemon-Legends-Z-A-Pokemon-Pokopia/p/163907",
    "online": true,
@@ -21358,7 +21358,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/h64/487711258738718.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Teddi-Rose-Ladies-Casual-Pant/p/2009094",
    "online": false,
@@ -21374,7 +21374,7 @@
    "pct": 27,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hfd/hb7/506668665733150.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Well-Worn-Ladies-Faux-Mink-Crew-Neck-Sweater/p/159711",
    "online": false,
@@ -21790,7 +21790,7 @@
    "pct": 21,
    "limit": null,
    "start": "2026-12-22T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha7/h4d/508719913304094.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/32-Degrees-Ladies-Quilted-Hooded-Jacket/p/2010460",
    "online": false,
@@ -22200,10 +22200,10 @@
   "2189436@2026-12-28": {
    "code": "2189436",
    "name": "Clorox 高樂氏 萬用清潔擦拭濕巾 85張 X 5入",
-   "price": 579,
-   "base": 719,
-   "save": 140,
-   "pct": 19,
+   "price": 719,
+   "base": null,
+   "save": null,
+   "pct": null,
    "limit": null,
    "start": "2026-12-28T00:00+08:00",
    "end": "2027-01-10T23:59+08:00",
@@ -22915,6 +22915,22 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Janitorial-Supplies/Household/Kirkland-Signature-Premium-Big-Roll-Create-A-Size-Kitchen-Towel-160-Sheet-X-12-Roll-X-24-Count/p/2768085",
    "online": true,
    "first_seen": "2026-12-29T11:38+08:00",
+   "live": true
+  },
+  "215918@": {
+   "code": "215918",
+   "name": "康寶 金黃玉米濃湯 56.3公克 X 10包",
+   "price": 349,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h7f/he7/383052825853982.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
+   "online": true,
+   "first_seen": "2026-12-30T01:14+08:00",
    "live": true
   }
  }
