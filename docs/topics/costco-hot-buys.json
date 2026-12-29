@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-29T09:03+08:00",
+ "updated": "2026-12-29T11:38+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -16752,7 +16752,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h87/h0b/365330136006686.jpg",
-   "url": "https://www.costco.com.tw/p/151257",
+   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/Webber-Naturals-Chewable-Vitamin-D-240-Tablet/p/151257",
    "online": true,
    "first_seen": "2026-12-10T17:32+08:00",
    "live": true
@@ -17824,7 +17824,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h65/h61/403085719765022.jpg",
-   "url": "https://www.costco.com.tw/Office-Supplies-School-Electronics/p/216068",
+   "url": "https://www.costco.com.tw/Business-Delivery/Office-Supplies-School-Electronics/Office-Equipment/PE-Plastic-Wrap-500-m-X-15-X-128-Count/p/216068",
    "online": true,
    "first_seen": "2026-12-15T14:32+08:00",
    "live": true
@@ -18944,7 +18944,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h93/h42/466199224778782.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/p/246570",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Pampers-Ichiban-Tape-Size-M-186-Piece/p/246570",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19184,7 +19184,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hee/hfc/434798988591134.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/224757",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/KLIM-Senior-Milk-Powder-Multicare-19-kg/p/224757",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19232,7 +19232,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h5c/h68/466199221305374.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Pampers-Ichiban-Tape-Size-S-232-Piece/p/246569",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/p/246569",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19283,7 +19283,7 @@
    "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Vital-Proteins-Collagen-Peptides-Unflavored-680-g/p/1303463",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": false
+   "live": true
   },
   "1128769@2026-12-21": {
    "code": "1128769",
@@ -19552,7 +19552,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd3/h64/156752513990686.jpg",
-   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/CKJ-Korean-Ginseng-Essence-100-ml-X-20-Bottle/p/86999",
+   "url": "https://www.costco.com.tw/p/86999",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20064,7 +20064,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2026-12-29T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h7f/he7/383052825853982.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/p/215918",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20115,7 +20115,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/PopCorners-Sweet-Salty-Kettle-Corn-Style-Flavoured-Popped-Corn-Chips-567-g/p/228888",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "143283@2026-12-21": {
    "code": "143283",
@@ -20272,7 +20272,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd7/hea/14323127975966.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Virtues-Worship-Malt-Drink-500-ml-X-18-Can/p/206346",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/206346",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20288,7 +20288,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h38/haa/399196699983902.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/p/115917",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Knorr-Hot-Sour-Soup-466-g-X-10-Pack/p/115917",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20419,7 +20419,7 @@
    "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Cath-Kidston-Hand-Cream-30-ml-X-8-Pack/p/253374",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": false
+   "live": true
   },
   "2066426@2026-12-21": {
    "code": "2066426",
@@ -20499,7 +20499,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Nestle-Breakfast-Cereal-Variety-Pack-560-g/p/199766",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "675749@2026-12-21": {
    "code": "675749",
@@ -20992,7 +20992,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h0a/hc0/50024740126750.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/125506",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CP-Frozen-Boneless-Fried-Chicken-24-kg/p/125506",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -21200,7 +21200,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h25/hd1/343414014803998.jpg",
-   "url": "https://www.costco.com.tw/p/1881606",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Food-Preservation/Kirkland-Signature-Freezer-Bag-Large-32-Bag-X-6-Count/p/1881606",
    "online": true,
    "first_seen": "2026-12-21T15:12+08:00",
    "live": true
@@ -22899,6 +22899,22 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Lays-Pink-Party-Box-15-Pack-501-g/p/558588",
    "online": true,
    "first_seen": "2026-12-29T04:09+08:00",
+   "live": true
+  },
+  "2768085@": {
+   "code": "2768085",
+   "name": "科克蘭 兩層隨意撕特級廚房紙巾 160張 X 12捲 X 24入",
+   "price": 14889,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/h71/261466021199902.jpg",
+   "url": "https://www.costco.com.tw/Business-Delivery/Janitorial-Supplies/Household/Kirkland-Signature-Premium-Big-Roll-Create-A-Size-Kitchen-Towel-160-Sheet-X-12-Roll-X-24-Count/p/2768085",
+   "online": true,
+   "first_seen": "2026-12-29T11:38+08:00",
    "live": true
   }
  }
