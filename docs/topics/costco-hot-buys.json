@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-30T09:50+08:00",
+ "updated": "2026-12-30T15:51+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3827,7 +3827,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Filtration/EVERPURE-HS288T-PLUS-PurVive-Trio-4C2-Touch-Temperature-Control-Under-Sink-Filtration-System/p/155809-B",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "157456@": {
    "code": "157456",
@@ -3955,7 +3955,7 @@
    "url": "https://www.costco.com.tw/Household-Baby-Toys/Toys/Dolls-Pretend-Play/Sanrio-18-inch-Sleeping-Plush-Various-Styles-Available-Ages-6-and-Up/p/147521",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "247719@": {
    "code": "247719",
@@ -4163,7 +4163,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/109-ct-Platinum-Round-Diamond-Ring-VVS1F/p/651049",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "648495@": {
    "code": "648495",
@@ -4179,7 +4179,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/163-ct-Platinum-Round-Diamond-Ring-VS2G/p/648495",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "644495@": {
    "code": "644495",
@@ -4195,7 +4195,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/224-ct-Platinum-Round-Diamond-Ring-VS1G/p/644495",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "630894@": {
    "code": "630894",
@@ -4211,7 +4211,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/175-ct-Platinum-Round-Diamond-Ring-VS1G/p/630894",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "630832@": {
    "code": "630832",
@@ -4227,7 +4227,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/201-ct-Platinum-Round-Diamond-Ring-VVS2D/p/630832",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "470825@": {
    "code": "470825",
@@ -4259,7 +4259,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/142-ctw-Platinum-Round-Diamond-Ring-VS2I/p/440592",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "3536022@": {
    "code": "3536022",
@@ -17632,7 +17632,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hf7/h64/492429839859742.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Stockmeyer-Musical-Tin-with-Butter-Biscuit-300-g/p/1339241",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/1339241",
    "online": true,
    "first_seen": "2026-12-14T10:11+08:00",
    "live": true
@@ -20816,7 +20816,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/hca/507674886504478.jpg",
-   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Nintendo-Switch-2-Bundle-Pokemon-Legends-Z-A-Pokemon-Pokopia/p/163907",
+   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/p/163907",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -21379,7 +21379,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Well-Worn-Ladies-Faux-Mink-Crew-Neck-Sweater/p/159711",
    "online": false,
    "first_seen": "2026-12-21T15:12+08:00",
-   "live": false
+   "live": true
   },
   "157954@2026-12-21": {
    "code": "157954",
@@ -22915,7 +22915,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Janitorial-Supplies/Household/Kirkland-Signature-Premium-Big-Roll-Create-A-Size-Kitchen-Towel-160-Sheet-X-12-Roll-X-24-Count/p/2768085",
    "online": true,
    "first_seen": "2026-12-29T11:38+08:00",
-   "live": false
+   "live": true
   },
   "215918@": {
    "code": "215918",
@@ -23011,6 +23011,38 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-240-li/p/158932",
    "online": true,
    "first_seen": "2026-12-30T09:50+08:00",
+   "live": true
+  },
+  "122672@": {
+   "code": "122672",
+   "name": "USii優系 高效鎖鮮夾鏈袋組 57入",
+   "price": 339,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hb4/h4a/379897716342814.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Food-Preservation/Usii-Produce-Zipper-Bags-57-Count/p/122672",
+   "online": true,
+   "first_seen": "2026-12-30T15:51+08:00",
+   "live": true
+  },
+  "157495@": {
+   "code": "157495",
+   "name": "Gallery Wigmore 布面雙人沙發",
+   "price": 9997,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h30/h3d/434798770257950.jpg",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Gallery-Wigmore-Fabric-Two-Seater-Sofa/p/157495",
+   "online": true,
+   "first_seen": "2026-12-30T15:51+08:00",
    "live": true
   }
  }
