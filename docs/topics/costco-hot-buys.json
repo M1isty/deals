@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-30T06:41+08:00",
+ "updated": "2026-12-30T09:50+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3827,7 +3827,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Filtration/EVERPURE-HS288T-PLUS-PurVive-Trio-4C2-Touch-Temperature-Control-Under-Sink-Filtration-System/p/155809-B",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "157456@": {
    "code": "157456",
@@ -3955,7 +3955,7 @@
    "url": "https://www.costco.com.tw/Household-Baby-Toys/Toys/Dolls-Pretend-Play/Sanrio-18-inch-Sleeping-Plush-Various-Styles-Available-Ages-6-and-Up/p/147521",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "247719@": {
    "code": "247719",
@@ -4163,7 +4163,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/109-ct-Platinum-Round-Diamond-Ring-VVS1F/p/651049",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "648495@": {
    "code": "648495",
@@ -4179,7 +4179,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/163-ct-Platinum-Round-Diamond-Ring-VS2G/p/648495",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "644495@": {
    "code": "644495",
@@ -4195,7 +4195,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/224-ct-Platinum-Round-Diamond-Ring-VS1G/p/644495",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "630894@": {
    "code": "630894",
@@ -4211,7 +4211,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/175-ct-Platinum-Round-Diamond-Ring-VS1G/p/630894",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "630832@": {
    "code": "630832",
@@ -4227,7 +4227,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/201-ct-Platinum-Round-Diamond-Ring-VVS2D/p/630832",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "470825@": {
    "code": "470825",
@@ -4259,7 +4259,7 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Rings/142-ctw-Platinum-Round-Diamond-Ring-VS2I/p/440592",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "3536022@": {
    "code": "3536022",
@@ -21379,7 +21379,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Well-Worn-Ladies-Faux-Mink-Crew-Neck-Sweater/p/159711",
    "online": false,
    "first_seen": "2026-12-21T15:12+08:00",
-   "live": true
+   "live": false
   },
   "157954@2026-12-21": {
    "code": "157954",
@@ -22211,7 +22211,7 @@
    "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Tools/Clorox-Disinfecting-Wipes-85-Sheet-X-5-Count/p/2189436",
    "online": true,
    "first_seen": "2026-12-28T01:06+08:00",
-   "live": true
+   "live": false
   },
   "6005500@2026-12-25": {
    "code": "6005500",
@@ -22915,7 +22915,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Janitorial-Supplies/Household/Kirkland-Signature-Premium-Big-Roll-Create-A-Size-Kitchen-Towel-160-Sheet-X-12-Roll-X-24-Count/p/2768085",
    "online": true,
    "first_seen": "2026-12-29T11:38+08:00",
-   "live": true
+   "live": false
   },
   "215918@": {
    "code": "215918",
@@ -22931,6 +22931,86 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
    "online": true,
    "first_seen": "2026-12-30T01:14+08:00",
+   "live": false
+  },
+  "159237@2026-12-30": {
+   "code": "159237",
+   "name": "24K黃金項鍊 古法馬胖鎖 200厘",
+   "price": 37999,
+   "base": 48999,
+   "save": 11000,
+   "pct": 22,
+   "limit": null,
+   "start": "2026-12-30T00:00+08:00",
+   "end": "2027-01-10T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/h9b/436453408800798.jpg",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-200-li/p/159237",
+   "online": true,
+   "first_seen": "2026-12-30T09:50+08:00",
+   "live": true
+  },
+  "159228@2026-12-30": {
+   "code": "159228",
+   "name": "24K黃金項鍊 5G龍鱗 320厘",
+   "price": 56899,
+   "base": 72899,
+   "save": 16000,
+   "pct": 22,
+   "limit": null,
+   "start": "2026-12-30T00:00+08:00",
+   "end": "2027-01-10T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h8c/h68/434451519668254.jpg",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-320-li/p/159228",
+   "online": true,
+   "first_seen": "2026-12-30T09:50+08:00",
+   "live": true
+  },
+  "159066@2026-12-30": {
+   "code": "159066",
+   "name": "24K黃金項鍊 平安無事 666厘",
+   "price": 124999,
+   "base": 158999,
+   "save": 34000,
+   "pct": 21,
+   "limit": null,
+   "start": "2026-12-30T00:00+08:00",
+   "end": "2027-01-10T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h55/h5c/436453408342046.jpg",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-666-li/p/159066",
+   "online": true,
+   "first_seen": "2026-12-30T09:50+08:00",
+   "live": true
+  },
+  "159049@2026-12-30": {
+   "code": "159049",
+   "name": "24K黃金手鐲 CNC時尚 546厘",
+   "price": 102099,
+   "base": 121099,
+   "save": 19000,
+   "pct": 16,
+   "limit": null,
+   "start": "2026-12-30T00:00+08:00",
+   "end": "2027-01-10T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hea/hff/436453403754526.jpg",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Bracelets/24K-Gold-Bangle-546-li/p/159049",
+   "online": true,
+   "first_seen": "2026-12-30T09:50+08:00",
+   "live": true
+  },
+  "158932@2026-12-30": {
+   "code": "158932",
+   "name": "24K黃金項鍊 精品馬年 240厘",
+   "price": 45599,
+   "base": 57599,
+   "save": 12000,
+   "pct": 21,
+   "limit": null,
+   "start": "2026-12-30T00:00+08:00",
+   "end": "2027-01-10T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h44/hfa/434451519799326.jpg",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-240-li/p/158932",
+   "online": true,
+   "first_seen": "2026-12-30T09:50+08:00",
    "live": true
   }
  }
