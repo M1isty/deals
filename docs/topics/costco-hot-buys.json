@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-30T15:51+08:00",
+ "updated": "2026-12-31T01:00+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -14499,7 +14499,7 @@
    "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Banana-Boat-Kids-Sensitive-Sunscreen-Lotion-SPF-50-PA-90-ml-X-3-Pack/p/403688",
    "online": true,
    "first_seen": "2026-12-01T06:22+08:00",
-   "live": true
+   "live": false
   },
   "1941421@2026-11-30": {
    "code": "1941421",
@@ -16206,7 +16206,7 @@
    "pct": 32,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h34/h42/507675074658334.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/GODIVA-X-Toy-Story-Naps-Assorted-Gift-Box-2-Pack-Set-205-g/p/2026100",
    "online": true,
@@ -17632,7 +17632,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hf7/h64/492429839859742.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/1339241",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Stockmeyer-Musical-Tin-with-Butter-Biscuit-300-g/p/1339241",
    "online": true,
    "first_seen": "2026-12-14T10:11+08:00",
    "live": true
@@ -18510,7 +18510,7 @@
    "pct": 19,
    "limit": null,
    "start": "2026-12-18T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-07T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/haf/hbb/491324543172638.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Winter-Tales-Cookie-Tin-696-g/p/2053463",
    "online": true,
@@ -19934,7 +19934,7 @@
    "pct": 19,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hce/h08/12522591453214.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/BigFoot-Himalayan-Salt-Lemon-Candy-900-g/p/121206",
    "online": true,
@@ -20040,13 +20040,13 @@
   "109665@2026-12-21": {
    "code": "109665",
    "name": "天然谷 綜合口味燕麥棒 42公克 X 40條",
-   "price": 419,
+   "price": 339,
    "base": 519,
-   "save": 100,
-   "pct": 19,
+   "save": 180,
+   "pct": 35,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h10/h69/10422890102814.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Nature-Valley-Crunchy-Granola-Bar-Variety-Pack-42-g-X-40-Count/p/109665",
    "online": true,
@@ -20190,7 +20190,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h8f/h75/14720807108638.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Eclipse-Peppermint-33-g-X-8-Count/p/95816",
    "online": true,
@@ -20243,7 +20243,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/VONO-Potato-Clam-Chowder-Soup-169-g-X-32-Pack/p/157484",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "166932@2026-12-21": {
    "code": "166932",
@@ -20816,7 +20816,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/hca/507674886504478.jpg",
-   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/p/163907",
+   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Nintendo-Switch-2-Bundle-Pokemon-Legends-Z-A-Pokemon-Pokopia/p/163907",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -22142,7 +22142,7 @@
    "pct": 16,
    "limit": null,
    "start": "2026-12-28T00:00+08:00",
-   "end": "2026-12-30T23:59+08:00",
+   "end": "2027-01-01T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hf6/hfb/520916773273630.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Yuan-Jin-Chuang-Frozen-Chicken-Soup-with-Sesame-Oil-12-kg-X-2-Count/p/1134089",
    "online": true,
@@ -23043,6 +23043,38 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Gallery-Wigmore-Fabric-Two-Seater-Sofa/p/157495",
    "online": true,
    "first_seen": "2026-12-30T15:51+08:00",
+   "live": true
+  },
+  "157484@": {
+   "code": "157484",
+   "name": "VONO 馬鈴薯蛤蜊濃湯 16.9公克 X 32包",
+   "price": 529,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h27/h3c/415043975970846.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/VONO-Potato-Clam-Chowder-Soup-169-g-X-32-Pack/p/157484",
+   "online": true,
+   "first_seen": "2026-12-31T01:00+08:00",
+   "live": true
+  },
+  "403688@": {
+   "code": "403688",
+   "name": "香蕉船 兒童防曬乳液 SPF 50+ PA++++ 90毫升 X 3入",
+   "price": 599,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h7b/hdf/349175387291678.jpg",
+   "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Banana-Boat-Kids-Sensitive-Sunscreen-Lotion-SPF-50-PA-90-ml-X-3-Pack/p/403688",
+   "online": true,
+   "first_seen": "2026-12-31T01:00+08:00",
    "live": true
   }
  }
