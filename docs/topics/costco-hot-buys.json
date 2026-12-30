@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-31T02:01+08:00",
+ "updated": "2026-12-31T03:26+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -16848,7 +16848,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h06/ha3/473820073787422.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Great-Day-Mung-Bean-Smoothie-with-Oats-300-g-X-6-Pack/p/161308",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/161308",
    "online": true,
    "first_seen": "2026-12-10T17:32+08:00",
    "live": true
@@ -17296,7 +17296,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h69/hf4/263832344920094.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/MALTESERS-Milk-Chocolate-Bag-528-g/p/137722",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/137722",
    "online": true,
    "first_seen": "2026-12-14T08:48+08:00",
    "live": true
@@ -18992,7 +18992,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h2a/h53/118701813432350.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Lotte-Milkis-Soda-Drink-250-ml-X-30-Count/p/133053",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/133053",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19248,7 +19248,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h6f/h7b/206972373663774.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Binggrae-Strawberry-Flavored-Milk-Drink-200-ml-X-24-Pack/p/298720",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/298720",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -20032,7 +20032,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h9f/hed/349916399501342.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Quaker-Organic-Oat-Drink-300-ml-X-12-Count/p/121461",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/121461",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -22240,7 +22240,7 @@
    "start": "2026-12-28T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h86/he9/69511096107038.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Pocky-Chocolate-Biscuit-Sticks-40-g-X-12-Pack/p/103454",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/103454",
    "online": true,
    "first_seen": "2026-12-28T08:57+08:00",
    "live": true
