@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-31T06:45+08:00",
+ "updated": "2026-12-31T09:40+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -17296,7 +17296,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h69/hf4/263832344920094.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/137722",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/MALTESERS-Milk-Chocolate-Bag-528-g/p/137722",
    "online": true,
    "first_seen": "2026-12-14T08:48+08:00",
    "live": true
@@ -18608,7 +18608,7 @@
    "start": "2026-12-18T00:00+08:00",
    "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h16/h95/488919002152990.jpg",
-   "url": "https://www.costco.com.tw/Clothing-Accessories/p/2015334",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Luggage-Backpacks/Totes-Backpacks/Costco-Canvas-Tote-2-Pack-Set/p/2015334",
    "online": true,
    "first_seen": "2026-12-18T14:30+08:00",
    "live": true
@@ -19072,7 +19072,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/h80/34118069878814.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/213492",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Hanwha-Roasted-Seaweed-Flakes-80-g-X-4-Pack/p/213492",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19248,7 +19248,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h6f/h7b/206972373663774.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/298720",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Binggrae-Strawberry-Flavored-Milk-Drink-200-ml-X-24-Pack/p/298720",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19891,7 +19891,7 @@
    "url": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Oral-Care/3M-Double-line-Disposable-flosser-Combo-Pack-950-Piece/p/327109",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "526453@2026-12-21": {
    "code": "526453",
@@ -20032,7 +20032,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h9f/hed/349916399501342.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/121461",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Quaker-Organic-Oat-Drink-300-ml-X-12-Count/p/121461",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -22240,7 +22240,7 @@
    "start": "2026-12-28T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h86/he9/69511096107038.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/103454",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Pocky-Chocolate-Biscuit-Sticks-40-g-X-12-Pack/p/103454",
    "online": true,
    "first_seen": "2026-12-28T08:57+08:00",
    "live": true
@@ -23059,7 +23059,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/VONO-Potato-Clam-Chowder-Soup-169-g-X-32-Pack/p/157484",
    "online": true,
    "first_seen": "2026-12-31T01:00+08:00",
-   "live": true
+   "live": false
   },
   "403688@": {
    "code": "403688",
@@ -23075,6 +23075,54 @@
    "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Banana-Boat-Kids-Sensitive-Sunscreen-Lotion-SPF-50-PA-90-ml-X-3-Pack/p/403688",
    "online": true,
    "first_seen": "2026-12-31T01:00+08:00",
+   "live": false
+  },
+  "1307818@2026-12-31": {
+   "code": "1307818",
+   "name": "Layer Zero 男保暖發熱衣2件組",
+   "price": 519,
+   "base": 649,
+   "save": 130,
+   "pct": 20,
+   "limit": null,
+   "start": "2026-12-31T00:00+08:00",
+   "end": "2027-01-10T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hb7/hdd/507674565574686.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Layer-Zero-Mens-Heat-Tee-2-Pack-Set/p/1307818",
+   "online": false,
+   "first_seen": "2026-12-31T09:40+08:00",
+   "live": true
+  },
+  "144743@2026-12-31": {
+   "code": "144743",
+   "name": "32 Degrees 兒童保暖衣 2件組",
+   "price": 349,
+   "base": 449,
+   "save": 100,
+   "pct": 22,
+   "limit": null,
+   "start": "2026-12-31T00:00+08:00",
+   "end": "2027-01-03T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h75/h2d/519858638618654.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Tops/32-Degrees-Kids-Heat-Tee-2-Pack-Set/p/144743",
+   "online": false,
+   "first_seen": "2026-12-31T09:40+08:00",
+   "live": true
+  },
+  "2010514@2026-12-31": {
+   "code": "2010514",
+   "name": "Tommy Hilfiger 男多口袋外套",
+   "price": 1629,
+   "base": 2049,
+   "save": 420,
+   "pct": 20,
+   "limit": null,
+   "start": "2026-12-31T00:00+08:00",
+   "end": "2027-01-10T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hb2/h7a/527372092833822.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Tommy-Hilfiger-Mens-Multi-Pocket-Jacket/p/2010514",
+   "online": false,
+   "first_seen": "2026-12-31T09:40+08:00",
    "live": true
   }
  }
