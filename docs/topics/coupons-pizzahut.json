@@ -2,7 +2,7 @@
  "brand": "必勝客",
  "icon": "🍕",
  "url": "https://www.pizzahut.com.tw/promotions/?mode=cpSch&type=plu",
- "updated": "2026-12-31T15:54+08:00",
+ "updated": "2027-01-01T01:10+08:00",
  "coupons": [
   {
    "code": "94555",
@@ -31,13 +31,6 @@
    "price": "399",
    "orig": null,
    "intro": "指定大比薩+黃金和風鱈魚塊(5塊)+巧克力QQ球(5顆)+酥炸嫩雞球"
-  },
-  {
-   "code": "93022",
-   "name": "火山熔岩歡聚餐$597",
-   "price": "597",
-   "orig": null,
-   "intro": "火山熔岩大比薩+大比薩 特價$597起！"
   },
   {
    "code": "93002",
