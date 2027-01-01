@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2027-01-01T16:08+08:00",
+ "updated": "2027-01-02T01:23+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -15507,7 +15507,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Towels/Imabari-100-Cotton-Bath-Towel-70-cm-X-130-cm/p/126386",
    "online": false,
    "first_seen": "2026-12-04T14:59+08:00",
-   "live": false
+   "live": true
   },
   "157325@": {
    "code": "157325",
@@ -20163,7 +20163,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Tommy-Hilfiger-Mens-Lightweight-Softshell-Jacket/p/2007566",
    "online": false,
    "first_seen": "2026-12-21T01:12+08:00",
-   "live": true
+   "live": false
   },
   "151738@2026-12-21": {
    "code": "151738",
@@ -21155,7 +21155,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Tommy-Hilfiger-Ladies-Anorak/p/178618",
    "online": false,
    "first_seen": "2026-12-21T15:12+08:00",
-   "live": true
+   "live": false
   },
   "158599@2026-12-21": {
    "code": "158599",
@@ -22147,7 +22147,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Yuan-Jin-Chuang-Frozen-Chicken-Soup-with-Sesame-Oil-12-kg-X-2-Count/p/1134089",
    "online": true,
    "first_seen": "2026-12-28T01:06+08:00",
-   "live": true
+   "live": false
   },
   "142516@2026-12-28": {
    "code": "142516",
@@ -22659,7 +22659,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Towels/Imabari-100-Cotton-Bath-Towel-70-cm-X-130-cm/p/126386",
    "online": false,
    "first_seen": "2026-12-28T15:59+08:00",
-   "live": true
+   "live": false
   },
   "162981@": {
    "code": "162981",
@@ -23139,6 +23139,38 @@
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Water-Sparkling-Water/FIJI-Natural-Artesian-Water-1500-ml-X-12-Count/p/109256",
    "online": true,
    "first_seen": "2026-12-31T15:54+08:00",
+   "live": true
+  },
+  "2007566@2026-12-31": {
+   "code": "2007566",
+   "name": "Tommy Hilfiger 男輕量軟殼外套",
+   "price": 1279,
+   "base": 1599,
+   "save": 320,
+   "pct": 20,
+   "limit": null,
+   "start": "2026-12-31T00:00+08:00",
+   "end": "2027-01-17T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h5c/h3f/509161198813214.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Tommy-Hilfiger-Mens-Lightweight-Softshell-Jacket/p/2007566",
+   "online": false,
+   "first_seen": "2027-01-02T01:23+08:00",
+   "live": true
+  },
+  "178618@2027-01-01": {
+   "code": "178618",
+   "name": "Tommy Hilfiger 女連帽外套",
+   "price": 1269,
+   "base": 1599,
+   "save": 330,
+   "pct": 21,
+   "limit": null,
+   "start": "2027-01-01T00:00+08:00",
+   "end": "2027-01-17T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h2e/hfd/507674938867742.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Tommy-Hilfiger-Ladies-Anorak/p/178618",
+   "online": false,
+   "first_seen": "2027-01-02T01:23+08:00",
    "live": true
   }
  }

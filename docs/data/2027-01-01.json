@@ -1,0 +1,657 @@
+{
+ "date": "2027-01-01",
+ "start": "12/31 17:00",
+ "end": "01/01 17:00",
+ "scanned": 31,
+ "count": 22,
+ "ptt_count": 21,
+ "news_count": 1,
+ "sections": {
+  "picks": [
+   {
+    "title": "蝦皮7-11商品卡",
+    "tag": "情報",
+    "category": "sales",
+    "store": "7-ELEVEN",
+    "icon": "🛍️",
+    "price": "$500",
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)",
+     "20張500元，面額一萬元，售價8526元  (每個人帳號點到的價錢可能不一定一樣)",
+     "所以蝦皮還有賺，到底跟7-11買到多少折數的價錢，"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798789491.A.A6C.html",
+    "push": 48,
+    "board": "Lifeismoney",
+    "posted": "01/01 15:44"
+   },
+   {
+    "title": "line禮物 12-8新年小確幸",
+    "tag": "情報",
+    "category": "sales",
+    "store": "LINE 禮物",
+    "icon": "🛍️",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "直接在最上面",
+     "新年應該不會搞什麼分眾吧",
+     "去看看吧 又是僅送好友！！注意"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798770401.A.E26.html",
+    "push": 31,
+    "board": "Lifeismoney",
+    "posted": "01/01 10:26"
+   },
+   {
+    "title": "PChome 100P 分眾",
+    "tag": "情報",
+    "category": "sales",
+    "store": "PChome",
+    "icon": "🛍️",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "名稱：【迎新禮遇】指定會員禮專屬 100P 購物金",
+     "期限 2027/01/01~2027/01/07",
+     "感謝新年禮物！"
+    ],
+    "codes": [],
+    "link": "https://i.webyore.com/xkKYF.webp",
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798717957.A.501.html",
+    "push": 19,
+    "board": "Lifeismoney",
+    "posted": "12/31 19:52"
+   },
+   {
+    "title": "food熊貓會員 免費大冰奶",
+    "tag": "情報",
+    "category": "sales",
+    "store": "foodpanda",
+    "icon": "🛍️",
+    "price": "$45",
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "foodpandapro會員輸入優惠碼：請你吃早餐",
+     "可享早餐店外帶自取-45元優惠",
+     "一年的第一天，就從一杯大冰奶開始"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798736777.A.BEB.html",
+    "push": 19,
+    "board": "Lifeismoney",
+    "posted": "01/01 01:06"
+   },
+   {
+    "title": "MOMO 9元電子書 一切都會好轉的：查理的",
+    "tag": "情報",
+    "category": "sales",
+    "store": "momo",
+    "icon": "🪙",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "MOMO9元電子書",
+     "一切都會好轉的：查理的百歲人生教會我的事",
+     "附上連結"
+    ],
+    "codes": [],
+    "link": "https://momo.dm/rq3Jy2",
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798750058.A.941.html",
+    "push": 15,
+    "board": "Lifeismoney",
+    "posted": "01/01 04:47"
+   },
+   {
+    "title": "line購物35元紅包",
+    "tag": "情報",
+    "category": "sales",
+    "store": "LINE 購物",
+    "icon": "💳",
+    "price": "$35",
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "LINE購物35元紅包又來了，滿35元回饋35點，昨天也有一包35點紅包，現在看已80幾%，要",
+     "買要快。"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798772693.A.870.html",
+    "push": 15,
+    "board": "Lifeismoney",
+    "posted": "01/01 11:04"
+   },
+   {
+    "title": "2027上半年 彰銀My樂權益續延 但要加LINE刷卡通知才有加碼",
+    "tag": "情報",
+    "category": "sales",
+    "store": "LINE",
+    "icon": "💳",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "基本上加碼通路應該不變？",
+     "不過多了一個條件才有加碼：",
+     "加碼回饋需綁定LINE個人化服務並開啟「訂閱我的通知-信用卡」方適用"
+    ],
+    "codes": [],
+    "link": "https://www.bankchb.com/frontend/mashup.jsp?funcId=cdf27f7215",
+    "ptt": "https://www.ptt.cc/bbs/creditcard/M.1798733630.A.2F0.html",
+    "push": 14,
+    "board": "creditcard",
+    "posted": "01/01 00:13"
+   }
+  ],
+  "coupons": [
+   {
+    "title": "富邦J卡/OP卡回饋要改成小數點無條件捨去了 連LINE點也是？",
+    "tag": "情報",
+    "category": "coupons",
+    "store": "富邦",
+    "icon": "💳",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "J卡權益基本續延一年",
+     "OP卡權益拿掉超商（*費卡-1）",
+     "不過新增了回饋但書"
+    ],
+    "codes": [],
+    "link": "https://www.fubon.com/banking/personal/credit_card/all_card/omiyage/omiyage.htm",
+    "ptt": "https://www.ptt.cc/bbs/creditcard/M.1798736410.A.866.html",
+    "push": 8,
+    "board": "creditcard",
+    "posted": "01/01 01:00"
+   }
+  ],
+  "sales": [
+   {
+    "title": "台北捷運go-萬事達跨年",
+    "tag": "情報",
+    "category": "sales",
+    "store": "其他",
+    "icon": "🛍️",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "萬事達跨年前來一波，看影片2點捷運點。"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798731503.A.410.html",
+    "push": 10,
+    "board": "Lifeismoney",
+    "posted": "12/31 23:38"
+   },
+   {
+    "title": "彰銀my購卡2027年上半年權益調整",
+    "tag": "情報",
+    "category": "sales",
+    "store": "其他",
+    "icon": "🛍️",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "活動期間：116年1月1日至116年6月30日",
+     "原本的影音遊戲平台從6%砍剩4.8%（0.8一般+1%網購+影音3%）",
+     "不太意外，也夠久了.."
+    ],
+    "codes": [],
+    "link": "https://www.bankchb.com/frontend/mashup.jsp?funcId=62aed72f16",
+    "ptt": "https://www.ptt.cc/bbs/creditcard/M.1798733545.A.8D4.html",
+    "push": 10,
+    "board": "creditcard",
+    "posted": "01/01 00:12"
+   },
+   {
+    "title": "icash pay2027",
+    "tag": "情報",
+    "category": "sales",
+    "store": "中國信託",
+    "icon": "⛽",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "隨著中信的uniopen +icash pay減碼",
+     "其他銀行的活動又增加了",
+     "萬家福 可combo超市888或是量販2000"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/MobilePay/M.1798737042.A.820.html",
+    "push": 10,
+    "board": "MobilePay",
+    "posted": "01/01 01:10"
+   },
+   {
+    "title": "iLEO卡搭捷運/地鐵享10%",
+    "tag": "情報",
+    "category": "sales",
+    "store": "其他",
+    "icon": "💳",
+    "price": "$100",
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "活動期間",
+     "2027.1.1~2027.6.30",
+     "活動對象"
+    ],
+    "codes": [],
+    "link": "https://bit.ly/4kHL0X5",
+    "ptt": "https://www.ptt.cc/bbs/creditcard/M.1798743377.A.E8D.html",
+    "push": 7,
+    "board": "creditcard",
+    "posted": "01/01 02:56"
+   },
+   {
+    "title": "家樂福 LP 8%",
+    "tag": "情報",
+    "category": "sales",
+    "store": "家樂福",
+    "icon": "💳",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "去年有信用卡10% combo",
+     "今年不知道有沒有活動"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798789921.A.09D.html",
+    "push": 7,
+    "board": "Lifeismoney",
+    "posted": "01/01 15:52"
+   },
+   {
+    "title": "1/01 00:00起 摩斯門市暫停多元支付服務",
+    "tag": "情報",
+    "category": "sales",
+    "store": "LINE Pay",
+    "icon": "🍔",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "因系統維護作業",
+     "2027/01/01 00:00 起",
+     "包含：摩斯卡、信用卡、LINE Pay、街口支付、悠遊付、"
+    ],
+    "codes": [],
+    "link": "https://www.mos.com.tw",
+    "ptt": "https://www.ptt.cc/bbs/fastfood/M.1798716112.A.EF7.html",
+    "push": 6,
+    "board": "fastfood",
+    "posted": "12/31 19:21"
+   },
+   {
+    "title": "2027第一季 中信銀行卡 悠遊卡自動加值10%繼續有 漢神洲際沒",
+    "tag": "情報",
+    "category": "sales",
+    "store": "中國信託",
+    "icon": "💳",
+    "price": null,
+    "orig": null,
+    "valid": "7/1–9/30",
+    "notes": [
+     "中信銀行卡依舊還有每月登錄自動加值10%",
+     "一樣每月需登錄每月限量900名有登錄到就算",
+     "可combo JCB 10%變成20%"
+    ],
+    "codes": [],
+    "link": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/B_CTBCPoint.html",
+    "ptt": "https://www.ptt.cc/bbs/creditcard/M.1798734089.A.00F.html",
+    "push": 6,
+    "board": "creditcard",
+    "posted": "01/01 00:21"
+   },
+   {
+    "title": "iPM在美廉社體系僅限帳戶餘額支付",
+    "tag": "情報",
+    "category": "sales",
+    "store": "美廉社",
+    "icon": "💳",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "美廉社、心樸市集、GO美廉支援付款方式變更公告",
+     "2026/12/31",
+     "美廉社、心樸市集、GO美廉自 2027 年 1 月 1 日起僅提供 iPASS MONEY 帳戶餘額付款"
+    ],
+    "codes": [],
+    "link": "https://www.i-pass.com.tw/News/Detail/104498",
+    "ptt": "https://www.ptt.cc/bbs/MobilePay/M.1798735118.A.ABC.html",
+    "push": 6,
+    "board": "MobilePay",
+    "posted": "01/01 00:38"
+   },
+   {
+    "title": "陽信台灣支付滿2000送100",
+    "tag": "情報",
+    "category": "sales",
+    "store": "其他",
+    "icon": "📱",
+    "price": "$2000",
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "2026是滿1500送100，縮了",
+     "活動期間：2027/1/1-2027/12/31",
+     "活動內容：活動期間使用「台灣行動支付APP」綁定陽信信用卡一般消費(含感應、掃碼、一"
+    ],
+    "codes": [],
+    "link": "https://www.sunnybank.com.tw/activityevent/2027Q1mobilepay/web.html",
+    "ptt": "https://www.ptt.cc/bbs/creditcard/M.1798770421.A.3CC.html",
+    "push": 3,
+    "board": "creditcard",
+    "posted": "01/01 10:27"
+   },
+   {
+    "title": "萊爾富發財卡補貨了",
+    "tag": "情報",
+    "category": "sales",
+    "store": "聯邦",
+    "icon": "☕",
+    "price": "$10",
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "先說結論：不推薦買",
+     "我剛想去把萊爾富黑卡200-40用掉",
+     "發現發財卡補貨了"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/CVS/M.1798729283.A.597.html",
+    "push": 2,
+    "board": "CVS",
+    "posted": "12/31 23:01"
+   },
+   {
+    "title": "2027 上海商銀簡單卡 數位AI/串流加碼5% (",
+    "tag": "情報",
+    "category": "sales",
+    "store": "Claude",
+    "icon": "💳",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "【活動期間】",
+     "2027/1/1～2027/6/30",
+     "【適用卡別】"
+    ],
+    "codes": [],
+    "link": "https://www.scsb.com.tw/content/card/hotPage/6244",
+    "ptt": "https://www.ptt.cc/bbs/creditcard/M.1798732751.A.FB1.html",
+    "push": 1,
+    "board": "creditcard",
+    "posted": "12/31 23:59"
+   },
+   {
+    "title": "關西美妝sugi的Line好友-500jpy",
+    "tag": "情報",
+    "category": "sales",
+    "store": "LINE",
+    "icon": "🛍️",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "關西美妝最好用的是達某金額就免運",
+     "今天line好友省500日圓",
+     "ST500"
+    ],
+    "codes": [],
+    "link": "https://tw.sugisugi-store.com/",
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798785708.A.A85.html",
+    "push": 1,
+    "board": "Lifeismoney",
+    "posted": "01/01 14:41"
+   },
+   {
+    "title": "全家聰明消費學1/1-1/5",
+    "tag": "情報",
+    "category": "sales",
+    "store": "全家",
+    "icon": "🛍️",
+    "price": null,
+    "orig": null,
+    "valid": "1/1–1/5",
+    "notes": [
+     "【活動名稱】：聰明消費學",
+     "【便利商店/廠商名稱】：全家",
+     "【活動時間】：1/1-1/5"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/CVS/M.1798758644.A.39D.html",
+    "push": 0,
+    "board": "CVS",
+    "posted": "01/01 07:10"
+   },
+   {
+    "title": "元旦快樂！26款拜年貼LINE圖免費載　8款快到期",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "LINE",
+    "icon": "🛍️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "2027年元旦到來，想換上新貼圖跟親友拜年，現在正是時候。"
+    ],
+    "codes": [],
+    "link": "https://www.ettoday.net/news/20270101/3298115.htm",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "01/01 07:16"
+   }
+  ],
+  "draws": []
+ },
+ "boards": [
+  "Lifeismoney",
+  "e-coupon",
+  "CVS",
+  "MobilePay",
+  "creditcard",
+  "fastfood"
+ ],
+ "generated_at": "2027-01-02T01:20:11+08:00",
+ "ai_picks": [
+  {
+   "title": "food熊貓會員 免費大冰奶",
+   "tag": "情報",
+   "category": "sales",
+   "store": "foodpanda",
+   "icon": "🛍️",
+   "price": "$45",
+   "orig": null,
+   "valid": "效期未標示",
+   "notes": [
+    "foodpandapro會員輸入優惠碼：請你吃早餐",
+    "可享早餐店外帶自取-45元優惠",
+    "一年的第一天，就從一杯大冰奶開始"
+   ],
+   "codes": [],
+   "link": null,
+   "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798736777.A.BEB.html",
+   "push": 19,
+   "board": "Lifeismoney",
+   "posted": "01/01 01:06",
+   "ai_reason": "會員輸入優惠碼折45元，早餐大冰奶直接免費喝"
+  },
+  {
+   "title": "line購物35元紅包",
+   "tag": "情報",
+   "category": "sales",
+   "store": "LINE 購物",
+   "icon": "💳",
+   "price": "$35",
+   "orig": null,
+   "valid": "效期未標示",
+   "notes": [
+    "LINE購物35元紅包又來了，滿35元回饋35點，昨天也有一包35點紅包，現在看已80幾%，要",
+    "買要快。"
+   ],
+   "codes": [],
+   "link": null,
+   "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798772693.A.870.html",
+   "push": 15,
+   "board": "Lifeismoney",
+   "posted": "01/01 11:04",
+   "ai_reason": "滿35元回饋35點相當於免費，名額快沒了快搶"
+  },
+  {
+   "title": "元旦快樂！26款拜年貼LINE圖免費載　8款快到期",
+   "tag": "新聞",
+   "category": "sales",
+   "store": "LINE",
+   "icon": "🛍️",
+   "price": null,
+   "valid": "效期未標示",
+   "notes": [
+    "2027年元旦到來，想換上新貼圖跟親友拜年，現在正是時候。"
+   ],
+   "codes": [],
+   "link": "https://www.ettoday.net/news/20270101/3298115.htm",
+   "ptt": null,
+   "push": 0,
+   "board": "",
+   "posted": "01/01 07:16",
+   "ai_reason": "26款跨年拜年貼圖免費用，部分即將到期快下載"
+  },
+  {
+   "title": "蝦皮7-11商品卡",
+   "tag": "情報",
+   "category": "sales",
+   "store": "7-ELEVEN",
+   "icon": "🛍️",
+   "price": "$500",
+   "orig": null,
+   "valid": "效期未標示",
+   "notes": [
+    "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)",
+    "20張500元，面額一萬元，售價8526元  (每個人帳號點到的價錢可能不一定一樣)",
+    "所以蝦皮還有賺，到底跟7-11買到多少折數的價錢，"
+   ],
+   "codes": [],
+   "link": null,
+   "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798789491.A.A6C.html",
+   "push": 48,
+   "board": "Lifeismoney",
+   "posted": "01/01 15:44",
+   "ai_reason": "超商商品卡下殺約85折，常買超商直接現省千元"
+  },
+  {
+   "title": "PChome 100P 分眾",
+   "tag": "情報",
+   "category": "sales",
+   "store": "PChome",
+   "icon": "🛍️",
+   "price": null,
+   "orig": null,
+   "valid": "效期未標示",
+   "notes": [
+    "名稱：【迎新禮遇】指定會員禮專屬 100P 購物金",
+    "期限 2027/01/01~2027/01/07",
+    "感謝新年禮物！"
+   ],
+   "codes": [],
+   "link": "https://i.webyore.com/xkKYF.webp",
+   "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798717957.A.501.html",
+   "push": 19,
+   "board": "Lifeismoney",
+   "posted": "12/31 19:52",
+   "ai_reason": "快查帳號！指定會員免費送100P幣，限時一週"
+  },
+  {
+   "title": "2027第一季 中信銀行卡 悠遊卡自動加值10%繼續有 漢神洲際沒",
+   "tag": "情報",
+   "category": "sales",
+   "store": "中國信託",
+   "icon": "💳",
+   "price": null,
+   "orig": null,
+   "valid": "7/1–9/30",
+   "notes": [
+    "中信銀行卡依舊還有每月登錄自動加值10%",
+    "一樣每月需登錄每月限量900名有登錄到就算",
+    "可combo JCB 10%變成20%"
+   ],
+   "codes": [],
+   "link": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/B_CTBCPoint.html",
+   "ptt": "https://www.ptt.cc/bbs/creditcard/M.1798734089.A.00F.html",
+   "push": 6,
+   "board": "creditcard",
+   "posted": "01/01 00:21",
+   "ai_reason": "悠遊卡自動加值送10%，每月限量900名快登錄"
+  },
+  {
+   "title": "MOMO 9元電子書 一切都會好轉的：查理的",
+   "tag": "情報",
+   "category": "sales",
+   "store": "momo",
+   "icon": "🪙",
+   "price": null,
+   "orig": null,
+   "valid": "效期未標示",
+   "notes": [
+    "MOMO9元電子書",
+    "一切都會好轉的：查理的百歲人生教會我的事",
+    "附上連結"
+   ],
+   "codes": [],
+   "link": "https://momo.dm/rq3Jy2",
+   "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1798750058.A.941.html",
+   "push": 15,
+   "board": "Lifeismoney",
+   "posted": "01/01 04:47",
+   "ai_reason": "勵志好書電子書破盤只要9元，銅板價輕鬆入手"
+  },
+  {
+   "title": "iLEO卡搭捷運/地鐵享10%",
+   "tag": "情報",
+   "category": "sales",
+   "store": "其他",
+   "icon": "💳",
+   "price": "$100",
+   "orig": null,
+   "valid": "效期未標示",
+   "notes": [
+    "活動期間",
+    "2027.1.1~2027.6.30",
+    "活動對象"
+   ],
+   "codes": [],
+   "link": "https://bit.ly/4kHL0X5",
+   "ptt": "https://www.ptt.cc/bbs/creditcard/M.1798743377.A.E8D.html",
+   "push": 7,
+   "board": "creditcard",
+   "posted": "01/01 02:56",
+   "ai_reason": "日常通勤搭捷運與地鐵享10%回饋，省交通費必備"
+  }
+ ],
+ "ai_model": "gemini-flash-latest"
+}
