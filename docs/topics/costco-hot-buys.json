@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2027-01-02T09:56+08:00",
+ "updated": "2027-01-02T15:40+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -4435,7 +4435,7 @@
    "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Sunvilla-10-ft-Market-Umbrella-Tan-Stripe/p/1807317",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "1807306@": {
    "code": "1807306",
@@ -4483,7 +4483,7 @@
    "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/ATLeisure-10-ft-Square-Umbrella-with-Roller-Base-Indigo/p/1807248",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": false
+   "live": true
   },
   "1807201@": {
    "code": "1807201",
@@ -16336,7 +16336,7 @@
    "start": "2026-12-07T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h46/h73/502266564050974.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Chocovia-Cookie-Butter-Filled-Nutcrackers-Milk-Dark-Chocolate-630-g/p/2058076",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/2058076",
    "online": true,
    "first_seen": "2026-12-07T10:28+08:00",
    "live": true
@@ -16416,7 +16416,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/hf1/501514861117470.jpg",
-   "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TCL-75-inch-Premium-QLED-Art-Smart-Monitor-without-Tuner-Box-75A400/p/161730",
+   "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/161730",
    "online": true,
    "first_seen": "2026-12-07T10:28+08:00",
    "live": true
@@ -17296,7 +17296,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h69/hf4/263832344920094.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/MALTESERS-Milk-Chocolate-Bag-528-g/p/137722",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/137722",
    "online": true,
    "first_seen": "2026-12-14T08:48+08:00",
    "live": true
@@ -17552,7 +17552,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h6f/hae/350052653498398.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Lays-Coriander-Flavor-Potato-Chips-580-g/p/337333",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/337333",
    "online": true,
    "first_seen": "2026-12-14T10:11+08:00",
    "live": true
@@ -17888,7 +17888,7 @@
    "start": "2026-12-16T00:00+08:00",
    "end": "2027-01-07T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h85/hbb/226392004198430.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Verona-Coffee-Bean-113-kg/p/408462",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/408462",
    "online": true,
    "first_seen": "2026-12-16T12:16+08:00",
    "live": true
@@ -18592,7 +18592,7 @@
    "start": "2026-12-18T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h43/he9/504930816196638.jpg",
-   "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-Infrared-Stove-Air9-Wood/p/161097",
+   "url": "https://www.costco.com.tw/Cooling-Heating-Air-Treatment/Heating-Cooling/p/161097",
    "online": true,
    "first_seen": "2026-12-18T14:30+08:00",
    "live": true
@@ -18816,7 +18816,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hfd/had/64294385680414.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/132083",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Hong-Yu-Frozen-Cuttlefish-and-Shrimp-Roll-1-kg/p/132083",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -18832,7 +18832,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hee/h69/62314530799646.jpg",
-   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Bone-Joint-Support/Schiff-Move-Free-Ultra-with-UC-II-60-Tablet/p/363985",
+   "url": "https://www.costco.com.tw/p/363985",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -18896,7 +18896,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h5c/hf5/280207919710238.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Giliyuan-Organic-Chestnut-100-g-X-10-Pack/p/144760",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/144760",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -18992,7 +18992,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h2a/h53/118701813432350.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/133053",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Lotte-Milkis-Soda-Drink-250-ml-X-30-Count/p/133053",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19072,7 +19072,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/h80/34118069878814.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/213492",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Hanwha-Roasted-Seaweed-Flakes-80-g-X-4-Pack/p/213492",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19216,7 +19216,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h9f/hba/241738463772702.jpg",
-   "url": "https://www.costco.com.tw/p/145212",
+   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Centrum-Probiotics-Powder-Regular-90-Pack/p/145212",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19440,7 +19440,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h15/ha2/438072177033246.jpg",
-   "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-4K-Mini-LED-Google-TV-Smart-Monitor-without-Tuner-Box-65C6K/p/153537",
+   "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/153537",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19776,7 +19776,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h3d/ha1/103208601485342.jpg",
-   "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Necklaces/066-ctw-14kt-White-Gold-Emerald-Cut-Diamond-Pendant-VS2I/p/1659227",
+   "url": "https://www.costco.com.tw/p/1659227",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19952,7 +19952,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hfb/h25/471216388571166.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/p/159611",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Huggies-Baby-Wipes-85-Sheet-X-12-Pack/p/159611",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -21120,7 +21120,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h94/ha3/506938158153758.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Roka-Gouda-Cheese-Crisps-Sticks-600-g/p/2057139",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/2057139",
    "online": true,
    "first_seen": "2026-12-21T15:12+08:00",
    "live": true
@@ -22160,7 +22160,7 @@
    "start": "2026-12-28T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/h13/187953416142878.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/McCormick-White-Pepper-510-g/p/142516",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/p/142516",
    "online": true,
    "first_seen": "2026-12-28T01:06+08:00",
    "live": true
@@ -22624,7 +22624,7 @@
    "start": "2026-12-28T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hea/h1e/434799000879134.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/p/2536022",
    "online": true,
    "first_seen": "2026-12-28T15:59+08:00",
    "live": true
