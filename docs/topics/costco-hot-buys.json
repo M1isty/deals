@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2027-01-02T06:41+08:00",
+ "updated": "2027-01-02T09:56+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -4435,7 +4435,7 @@
    "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Sunvilla-10-ft-Market-Umbrella-Tan-Stripe/p/1807317",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1807306@": {
    "code": "1807306",
@@ -4483,7 +4483,7 @@
    "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/ATLeisure-10-ft-Square-Umbrella-with-Roller-Base-Indigo/p/1807248",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1807201@": {
    "code": "1807201",
@@ -16720,7 +16720,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h7c/h46/117962439000094.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kirkland-Signature-Shelled-Walnuts-136-kg/p/999987",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/999987",
    "online": true,
    "first_seen": "2026-12-10T13:14+08:00",
    "live": true
@@ -18816,7 +18816,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hfd/had/64294385680414.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Hong-Yu-Frozen-Cuttlefish-and-Shrimp-Roll-1-kg/p/132083",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/132083",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -18912,7 +18912,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h94/h01/188147730382878.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/ARM-HAMMER-Pure-Baking-Soda-612-kg/p/488431",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/p/488431",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -18992,7 +18992,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h2a/h53/118701813432350.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Lotte-Milkis-Soda-Drink-250-ml-X-30-Count/p/133053",
+   "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/133053",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19072,7 +19072,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/h80/34118069878814.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Hanwha-Roasted-Seaweed-Flakes-80-g-X-4-Pack/p/213492",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/213492",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19216,7 +19216,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h9f/hba/241738463772702.jpg",
-   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Centrum-Probiotics-Powder-Regular-90-Pack/p/145212",
+   "url": "https://www.costco.com.tw/p/145212",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -19952,7 +19952,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hfb/h25/471216388571166.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Huggies-Baby-Wipes-85-Sheet-X-12-Pack/p/159611",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/p/159611",
    "online": true,
    "first_seen": "2026-12-21T01:12+08:00",
    "live": true
@@ -21024,7 +21024,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h01/h31/523569748213790.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Laundry-Care/Lenor-In-Wash-Scent-White-Musk-Booster-1860-ml/p/164068",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/p/164068",
    "online": true,
    "first_seen": "2026-12-21T15:12+08:00",
    "live": true

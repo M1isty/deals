@@ -1,235 +1,4 @@
 {
-"https://ec.ltn.com.tw/article/breakingnews/5687385": {
-"title": "馬斯克：輝達沒給SpaceX特殊待遇 買晶片沒打折",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687385",
-"desc": "初次上稿12-29 23:59 更新時間12-30 07：52 特斯拉與SpaceX創辦人馬斯克29日回應《雅虎財經》一則貼文說，「就我所知，我們支付的價格與其他",
-"source": "自由時報",
-"when": "2026-12-30T07:52+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687329": {
-"title": "淪中國走私輝達顯卡轉運站  南韓憂遭美國制裁報復",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687329",
-"desc": "初次上稿12-29 22:25 更新時間12-30 07：55 南韓科技媒體Electronic Times 29日報導，美國禁止出口中國的輝達旗艦RTX 509",
-"source": "自由時報",
-"when": "2026-12-30T07:55+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687445": {
-"title": "川普空襲古巴牽動台海！專家揭中國盤算 台面臨2大隱憂",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687445",
-"desc": "〔財經頻道／綜合報導〕美國總統川普下令空襲古巴，意外引發台海局勢疑慮。《CNBC》報導，專家警告，美國對古巴採取軍事行動，可能讓中國找到合理化武力犯台的藉口，北京也正密切觀察美國為軍事行動提出的",
-"source": "自由時報",
-"when": "2026-12-30T08:31+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687416": {
-"title": "資安前段班也失守！業者揭金融案量Q4暴增15倍  破口竟在「這盲區」",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687416",
-"desc": "金融機構向來被視為資安防禦的「前段班」，但近期面對駭客攻擊，卻出現意想不到的新破口。趨勢科技 TrendAI™ 台灣暨香港區總經理洪偉淦透露，僅以自家處理的金融機構案件來",
-"source": "自由時報",
-"when": "2026-12-30T08:09+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687423": {
-"title": "Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687423",
-"desc": "Google於12月29日在官網發布聲明，證實公司一處獨立雲端測試環境近期遭到網路入侵。聲明指出，駭客於12月24日至25日期間，利用一項「涉及員工憑證」的漏洞，闖入託管",
-"source": "自由時報",
-"when": "2026-12-30T08:05+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687415": {
-"title": "銀行難攔「假App真盜轉」？專家揭殘酷真相",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687415",
-"desc": "近期台灣金融業資安事件頻傳。金管會12月8日公布，自10月以來，金融業重大資安通報累計61件，其中有13家銀行通報客戶網銀帳戶遭盜轉，受害原因多與民眾誤裝偽冒短劇App、",
-"source": "自由時報",
-"when": "2026-12-30T08:04+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687413": {
-"title": "防駭如防颱！國外金融業竟連「披薩指數」都納入監控",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687413",
-"desc": "資安防禦能如何超前部署？面對日益嚴峻且難以預測的威脅，企業不能只靠事後「救火」，更得在平時建立非常時期的應變機制。資安專家分享，有海外金融機構甚至將「五角大廈披薩指數」（",
-"source": "自由時報",
-"when": "2026-12-30T08:03+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687412": {
-"title": "AI攻擊不是黑科技？專家揭真相：專打基本漏洞  中小企業「資安債」難逃",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687412",
-"desc": "近期全球資安事件如大雨般接連報到，企業求助的案件量也隨之暴增。面對這波AI攻擊浪潮，幾乎許多資服供應商的「資安事件應變（IR, Incident Response）」能量",
-"source": "自由時報",
-"when": "2026-12-30T08:01+08:00"
-},
-"https://fashion.ettoday.net/news/3296878": {
-"title": "85度C開賣冬季草莓系列　整顆草莓上頂售價80元起",
-"link": "https://fashion.ettoday.net/news/3296878",
-"desc": "趕在跨年前夕，85 度 C 於今（12／30）起推出「莓好進行式」冬季限定飲品，一次端出「草莓怎麼昔」、「海岩鮮莓咖啡」與「海岩鮮莓多多綠」三款新作。全系列主打加入新鮮草莓果肉，每一口都能咬到果粒，售價 80 元至 100 元不等。其中採限定門市販售的「草莓怎麼昔」在冰沙頂端放上一整顆去蒂頭的完整草莓，並刻意不附湯匙，讓喝的人自己想辦法吃進草莓炒話題。",
-"source": "ETtoday",
-"when": "2026-12-30T08:25+08:00"
-},
-"https://www.ettoday.net/news/20261230/3296876.htm": {
-"title": "起火影片曝！我駐美F-16戰機驚傳相撞　機身噴滿泡沫",
-"link": "https://www.ettoday.net/news/20261230/3296876.htm",
-"desc": "美國亞利桑那州土桑國際機場（Tucson International Airport）29日下午驚傳軍機相撞事故，2架F-16戰機在地面滑行時發生碰撞並起火。根據網路流傳的現場照片，涉事戰機疑為台灣空軍派駐美國執行訓練任務的F-16AM及F-16BM戰機，所幸飛行員均已安全撤離，目前正接受醫療檢查。",
-"source": "ETtoday",
-"when": "2026-12-30T08:25+08:00"
-},
-"https://speed.ettoday.net/news/3296861": {
-"title": "「台灣國產HONDA Fit」1月改款！市區油耗破40km/L、全新運動款超帥",
-"link": "https://speed.ettoday.net/news/3296861",
-"desc": "台灣國產第4代HONDA Fit終於要改款了！台灣本田於官方臉書釋出預告安排在1月6日上市，並以e:HEV作為主打，且這次台灣首度導入與日本相同的超帥的RS運動款！為新Fit帶來更多話題。",
-"source": "ETtoday",
-"when": "2026-12-30T08:25+08:00"
-},
-"https://www.ettoday.net/news/20261230/3296838.htm": {
-"title": "揪人妻開房拍性愛片！小王7天後討「約砲費」　嗆：會跟妳先生說",
-"link": "https://www.ettoday.net/news/20261230/3296838.htm",
-"desc": "新北市一名人妻與徐姓男網友相約到觀景旅館開房，沒想到，激情過後的第7天，男網友傳來的照片，主角竟是自己的老公！徐男不僅嗆聲「我知道妳先生在哪裡工作」，還傳來2人的性愛影片，嚇得人妻報警提告。而讓徐男大費周章搬出對方老公的，竟是一筆約會費。士林地檢署偵結，依恐嚇罪嫌將徐男起訴。",
-"source": "ETtoday",
-"when": "2026-12-30T08:25+08:00"
-},
-"https://star.ettoday.net/news/3296874": {
-"title": "周湯豪爆「金曲光環加持」身價翻漲！同場比莉唱酬更高  公司回應了",
-"link": "https://star.ettoday.net/news/3296874",
-"desc": "周湯豪近期商演與活動邀約不斷，讓他疲於奔命，還一度因過勞而流鼻血，斷斷續續流了十多分鐘，嚇壞身邊同事。近期則傳出他入圍金曲歌王受肯定之後而身價翻漲，大型尾牙活動找上門，喊出一場要價300萬元，而加入比莉後的母子搭檔，則上看450萬元。",
-"source": "ETtoday",
-"when": "2026-12-30T08:22+08:00"
-},
-"https://sports.ettoday.net/news/3296879": {
-"title": "勇士「柯瑞＋AD＋巴特勒」新三巨頭　奪冠賠率50賠1秒變18賠1",
-"link": "https://sports.ettoday.net/news/3296879",
-"desc": "金州勇士發動重磅交易換來明星長人戴維斯（Anthony Davis），與柯瑞（Stephen Curry）及即將傷癒歸隊的巴特勒（Jimmy Butler）組成新「三巨頭」。消息傳出後，博弈網站DraftKings隨即將勇士本季奪冠賠率從50賠1大幅下修至18賠1。",
-"source": "ETtoday",
-"when": "2026-12-30T08:20+08:00"
-},
-"https://health.ettoday.net/news/3296870": {
-"title": "不戒白飯也能瘦　「便當控」改變策略1個月減2kg",
-"link": "https://health.ettoday.net/news/3296870",
-"desc": "營養師蔡正亮分享，一名「便當控」朋友健檢發現血糖偏高、BMI超標，他沒有戒掉白飯，卻在一個月內減了2公斤，飲食策略包括「調整吃飯順序」、戒掉含糖飲料，油炸肉類都改滷和蒸，一餐至少吃4份青菜。",
-"source": "ETtoday",
-"when": "2026-12-30T08:20+08:00"
-},
-"https://www.ettoday.net/news/20261230/3296872.htm": {
-"title": "正妹單身多年竟然沒人追！　男網友揭原因：直接PASS",
-"link": "https://www.ettoday.net/news/20261230/3296872.htm",
-"desc": "PTT日前出現一篇探討外型亮眼女性是否較少被追求的貼文，原PO聽聞友人提及一名漂亮女生單身且少人主動追求，原本難以置信，後來發現多數人常因預設門檻高而卻步。",
-"source": "ETtoday",
-"when": "2026-12-30T08:13+08:00"
-},
-"https://star.ettoday.net/news/3296858": {
-"title": "蕭亞軒弟弟「不再幫忙演藝事業」爆分家！金援她背後真相曝光",
-"link": "https://star.ettoday.net/news/3296858",
-"desc": "蕭亞軒日前傳出與弟弟蕭聖諺事業分家。據本刊了解，當她財務出現窟窿時，正是弟弟即時出手補洞。去年夏天，本刊也曾報導，蕭亞軒搬回木柵，住的就是弟弟的房子。",
-"source": "ETtoday",
-"when": "2026-12-30T08:10+08:00"
-},
-"https://sports.ettoday.net/news/3296869": {
-"title": "梭哈替柯瑞拚第5冠！勇士換AD是高風險豪賭、外媒：這點要賭對",
-"link": "https://sports.ettoday.net/news/3296869",
-"desc": "金州勇士今（30）日與華盛頓巫師完成重磅交易，送走格林（Draymond Green）等包裹換回明星長人戴維斯（Anthony Davis），為柯瑞（Stephen Curry）最後巔峰期拚冠「梭哈」。不過美媒《ESPN》分析指出，這是一場極具風險的豪賭，關鍵全看柯瑞、戴維斯與巴特勒（Jimmy Butler）能否保持健康。",
-"source": "ETtoday",
-"when": "2026-12-30T08:08+08:00"
-},
-"https://www.ettoday.net/news/20261230/3296871.htm": {
-"title": "正妹下班包包翻出「2026最扯鳥事」　1111小編朝聖",
-"link": "https://www.ettoday.net/news/20261230/3296871.htm",
-"desc": "上班已經夠累了，沒想到下班還有「鳥事」要處理。近日一名女網友下班掏出鑰匙圈，發現包包裡有團黃毛，拿出來一看竟是隻疑似斑鳩幼鳥的乾扁屍體，嚇得她尋求主管協助，自嘲該買張樂透試試手氣。",
-"source": "ETtoday",
-"when": "2026-12-30T08:04+08:00"
-},
-"https://star.ettoday.net/news/3296807": {
-"title": "吳申梅首揭和香港富商老公私下情趣！家中必備1物超甜蜜",
-"link": "https://star.ettoday.net/news/3296807",
-"desc": "歌手吳申梅睽違5年推出全新專輯《BE WiTH YOU》，新歌〈冰淇淋之戀〉MV也正式上線，唱出戀愛中甜蜜又令人心慌的曖昧時光。她透露，自己和任職香港科技旅遊業高層的老公Eric都是冰淇淋愛好者，家中冰箱長年備有6到8桶不同口味的冰淇淋，夫妻倆最甜蜜的日常就是「啃冰淇淋、看球賽」。",
-"source": "ETtoday",
-"when": "2026-12-30T08:00+08:00"
-},
-"https://star.ettoday.net/news/3296616": {
-"title": "夏于喬捲寄養家庭不倫…慘遭正宮「真甩巴掌」　喊卡一秒淚崩！",
-"link": "https://star.ettoday.net/news/3296616",
-"desc": "公視台語台成長療癒家庭劇《小孩才做選擇》衝突全面升級，夏于喬飾演的社工「方雅琪」捲入寄養家庭不倫風波，在警局慘遭張寗飾演的太太「搧喙䫌」（siàn-tshuì-phué，甩巴掌），讓網友心疼留言「拍拍雅琪QQ」、「哇這邊外遇」、「楊太太也好可憐」。",
-"source": "ETtoday",
-"when": "2026-12-30T08:00+08:00"
-},
-"https://star.ettoday.net/news/3295340": {
-"title": "12／30星座運勢！雙魚吃黃色食物招財　天蠍服務業貴人多",
-"link": "https://star.ettoday.net/news/3295340",
-"desc": "小孟老師每日星座運勢解析，12月30日如下：",
-"source": "ETtoday",
-"when": "2026-12-30T08:00+08:00"
-},
-"https://www.ettoday.net/news/20261230/3296868.htm": {
-"title": "33歲林玉書「上億銀飾千金」背景曝光　太有錢從小被排擠",
-"link": "https://www.ettoday.net/news/20261230/3296868.htm",
-"desc": "第4季《全明星運動會》33歲女星林玉書離世，消息震撼曾與她合作的圈內友人，林玉書是破億銀飾品牌千金的家世背景也隨之曝光。",
-"source": "ETtoday",
-"when": "2026-12-30T07:57+08:00"
-},
-"https://travel.ettoday.net/article/3296515.htm": {
-"title": "免費住清境、日月潭！南投觀光4亮點寵粉　留言抽雙人住宿等8好禮",
-"link": "https://travel.ettoday.net/article/3296515.htm",
-"desc": "交通部觀光署「台灣觀光100亮點」名單出爐，南投共有4處絕美景點脫穎而出。為了讓大家深入感受山城魅力，南投縣政府以「美好抵達・從投出發」為主題，串聯清境農場、日月潭月牙灣、車埕與溪頭四大亮點，即日起推出超佛心的「揪你玩南投・留言抽好禮」活動。",
-"source": "ETtoday",
-"when": "2026-12-30T07:57+08:00"
-},
-"https://star.ettoday.net/news/3296867": {
-"title": "曹西平逝世1週年！龍千玉曬昔日合照　歲末變冷淚問：過得好嗎",
-"link": "https://star.ettoday.net/news/3296867",
-"desc": "資深藝人曹西平於2025年12月29日逝世，享壽66歲，昨（29日）適逢逝世滿一週年。台語歌后龍千玉在臉書粉絲團曬出多張昔日合照發文悼念，透露這一年每當手機跳出舊照片，總覺得一切好不真實、不知不覺掉淚，更心繫他生前怕冷，字字句句流露對「永遠的四哥」的深厚思念與不捨。",
-"source": "ETtoday",
-"when": "2026-12-30T07:55+08:00"
-},
-"https://star.ettoday.net/news/3296864": {
-"title": "蕭亞軒當「鮮肉菩薩」傷心又破財！2年5手術飽受病痛苦…靠弟撐腰",
-"link": "https://star.ettoday.net/news/3296864",
-"desc": "有「鮮肉菩薩」封號的蕭亞軒，對嫩男友花錢大方，卻屢屢讓自己傷心又破財。據聞，她與弟弟蕭聖諺多年來一直姊弟情深，偶爾也會鬧僵，為的多半還是男人與酒精。",
-"source": "ETtoday",
-"when": "2026-12-30T07:50+08:00"
-},
-"https://www.ettoday.net/news/20261230/3296865.htm": {
-"title": "快訊／我駐美F-16戰機　驚傳2架互撞",
-"link": "https://www.ettoday.net/news/20261230/3296865.htm",
-"desc": "美國亞利桑那州土桑國際機場（Tucson International Airport）29日下午發生軍機碰撞事故，2架F-16戰機在地面滑行期間相撞並起火，所幸飛行員均已安全脫困，目前正接受醫療檢查。現場流出的照片顯示，肇事戰機疑為台灣空軍派駐美國接受訓練的F-16AM及F-16BM戰機，美國聯邦航空總署（FAA）已展開調查。",
-"source": "ETtoday",
-"when": "2026-12-30T07:49+08:00"
-},
-"https://www.ettoday.net/news/20261230/3296863.htm": {
-"title": "「萬里蟹專家」偷吃人妻公務員卻變性騷　1串鑰匙露餡",
-"link": "https://www.ettoday.net/news/20261230/3296863.htm",
-"desc": "「萬里蟹」專家陳均龍婚內出軌公務員簡任訓的女學員，除了法院判賠40萬元，出乎意料的是女方還申訴性騷擾，連陳均龍的元配都知道了，逼得他咬牙承認有偷吃但絕無性騷；這段地下情之所以曝光，其實是陳均龍的妻子在先生包包發現女公務員住家鑰匙，基於好奇心，進而查出2人的「偷情屋」，卻也因此橫生枝節，陳太太一度被檢警當成無故侵入住宅、竊取個資的不速之客，經調查才知道誤會一場。",
-"source": "ETtoday",
-"when": "2026-12-30T07:46+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687518": {
-"title": "奮起湖建設升級仍卡關  假日停車難與公廁不足仍待解",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687518",
-"desc": "阿里山國家風景區管理處（下稱阿管處）近幾年積極推動奮起湖硬體建設升級，陸續完成三個收費停車場與公廁，但遊客認為假日停車仍一位難求，上廁所也大排長龍，阿管處坦言確有這些窘況，將全",
-"source": "自由時報",
-"when": "2026-12-30T09:44+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687510": {
-"title": "幫業者省錢也守住民眾荷包！中市加碼補助購置廚餘機 須承諾「不漲價」",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687510",
-"desc": "因應全國明年元旦將全面禁止廚餘養豬，台中市長何欣純今（30）日宣布，市府響應中央廚餘去化補助措施，針對中央方案再加碼10%。凡設籍台中市、每日廚餘量超過30公斤或每月超過1公噸",
-"source": "自由時報",
-"when": "2026-12-30T09:42+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687512": {
-"title": "貴賓犬關陽台飼主被拘提！不交代狗去處 拘留所過一夜",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687512",
-"desc": "台南市南區大同路二段1處民宅近日傳出在陽台長期不當關養貴賓犬、被懷疑虐狗，梁姓男飼主不配合，29日上午警方持搜索票進入搜索，未發現犬隻，梁男只說狗已送人，拒不說明去處；梁男下午",
-"source": "自由時報",
-"when": "2026-12-30T09:41+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687498": {
-"title": "「台灣坊主」現蹤了！雙低壓恐合體成大型溫帶氣旋 元旦台灣急凍",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687498",
-"desc": "台灣周邊海域的雲系逐漸匯聚，被稱為「台灣坊主」的台灣低壓正在形成中，前氣象局（署）長鄭明典指出，台灣低壓已經在雲圖上現蹤，明（31日）可能移動到日本南方海域，有機會和日本海低壓合",
-"source": "自由時報",
-"when": "2026-12-30T09:39+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687522": {
-"title": "元旦連假高雄佛陀紀念館、義大世界湧人潮  停車與交通管制一次看",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687522",
-"desc": "元旦連續假期將屆，高市仁武警分局預計轄內佛陀紀念館、義大世界等景區將湧入眾多人車潮，今（30）日公布各主要路段疏導措施，請出遊民眾配合遵守管制措施，讓假期出遊行車更順暢。",
-"source": "自由時報",
-"when": "2026-12-30T09:35+08:00"
-},
 "https://news.ltn.com.tw/news/life/breakingnews/5687505": {
 "title": "山歌與書香相伴！竹東客家大禾埕有望升級「溪南總圖」",
 "link": "https://news.ltn.com.tw/news/life/breakingnews/5687505",
@@ -237,180 +6,12 @@
 "source": "自由時報",
 "when": "2026-12-30T13:27+08:00"
 },
-"https://news.ltn.com.tw/news/life/breakingnews/5687509": {
-"title": "點亮回家路！鄭朝方指示啟動道安盤點 2027年四大措施護行人",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687509",
-"desc": "天還沒全亮，鄉間小路上的長輩摸黑出門散步，總讓人捏把冷汗。面對今年1至10月行人每十萬人死亡比率偏高的警訊，新竹縣長鄭朝方指示團隊精準盤點道安數據、揪出事故黑點，並祭出2027",
-"source": "自由時報",
-"when": "2026-12-30T09:31+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687517": {
-"title": "台大年輕醫師離世  石崇良：1個月內檢討PGY訓練制度",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687517",
-"desc": "台大醫院年輕醫師不幸離世，引發醫界對年輕醫師工作壓力及訓練制度的關注。衛福部長石崇良今天表示，已要求台大醫院1個月內提出完整調查報告，並納入外部專家學者參與調查，同時要求衛福部醫",
-"source": "自由時報",
-"when": "2026-12-30T09:25+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687515": {
-"title": "黃仁勳風波未平　路透：輝達對AI市場掌控力鬆動",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687515",
-"desc": "輝達執行長黃仁勳請辭又回任1個月後，在華府面臨的政治麻煩日增，公司也遭逢部分大客戶與日俱增的競爭。業界人士透露，輝達客戶已願意考慮採用對手晶片，Google可望受惠。 黃仁勳準備明年1月登",
-"source": "自由時報",
-"when": "2026-12-30T09:21+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687493": {
-"title": "元旦恐跌破10度！冷空氣「2階段」南下 吳德榮：下週恐下探7度",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687493",
-"desc": "跨年夜天氣將出現變化，接下來冷空氣將分2階段南下。中央大學大氣科學系兼任副教授吳德榮指出，元旦（1月1日）起第1階段冷空氣南下，強度達大陸冷氣團等級，竹苗以北部分縣市平地低溫將降",
-"source": "自由時報",
-"when": "2026-12-30T09:18+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687478": {
-"title": "屏東跨年晚會邀陳漢典、凱莉主持 警方公布交管措施",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687478",
-"desc": "屏東縣政府跨年晚會「2027歌舞昇屏 High 歌之夜」明（31）日晚間7時在縣立體育館前舉行，今年邀請藝人陳漢典、凱莉主持，集結多組實力派歌手及人氣藝人接力演出，警方提前公布",
-"source": "自由時報",
-"when": "2026-12-30T09:13+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687495": {
-"title": "迎2027台灣燈會！ 苗栗稽查特色美食餐廳",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687495",
-"desc": "為維護民眾及遊客飲食安全，苗栗縣政府衛生局辦理「115年度特色美食餐飲業查核專案」，針對縣內特色美食餐廳進行衛生、標示稽查與食品抽驗，結果出爐全數符合規定，合格率達100%。",
-"source": "自由時報",
-"when": "2026-12-30T09:09+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687489": {
-"title": "提早踏入社會長怎樣？350高雄學生直擊飯店、海關、動畫公司的真實日常",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687489",
-"desc": "高雄市青年局舉辦的「職對你有港覺」職場體驗計畫，在 11、12 月找來學校和在地企業合作，帶著350多位學生走出教室，直接踏進9家公司開箱！涵蓋行業超廣，從營造、航空、遊艇、儲",
-"source": "自由時報",
-"when": "2026-12-30T09:03+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687488": {
-"title": "吳德榮：水氣東移各地轉晴　跨年夜起東北風增強轉冷",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687488",
-"desc": "氣象專家吳德榮表示，水氣東移，各地都將逐步轉為晴朗穩定天氣，但明天跨年夜起，東北風增強，大台北地區有短暫雨勢，元旦冷空氣南下氣溫驟降，預估溫度最低可達10度以下。 中央大學大氣科學系兼任副",
-"source": "自由時報",
-"when": "2026-12-30T08:54+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687473": {
-"title": "台南好Young跨年湧人潮 南島路今晚提前管制",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687473",
-"desc": "台南「好Young跨年晚會」將於明（31）日在永華市政中心西側廣場登場，預期吸引大批民眾湧入。市府周邊道路將分階段實施交通管制，明天下午1時至午夜12時管制建平路、南島路及南榕",
-"source": "自由時報",
-"when": "2026-12-30T08:44+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687472": {
-"title": "台南市定古蹟金唐殿攜手扶輪社送暖 學童開心吃漢堡",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687472",
-"desc": "台南市定古蹟佳里金唐殿攜手扶輪社舉辦偏鄉送暖活動，準備了101份知名連鎖速食店的漢堡餐點，給當地延平國小讓孩子們享用，提前獻上元旦祝福，場面溫馨。 「愛到延平、堡餐共享」",
-"source": "自由時報",
-"when": "2026-12-30T08:41+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687470": {
-"title": "苗栗市明年長者共餐補助再加碼 縣市合計每月1.5萬",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687470",
-"desc": "因應食材成本上漲，苗栗市公所於9月起響應苗栗縣政府加碼補助社區照顧關懷據點的長者共餐餐費補助，市公所經代表會支持，明年度再提高，每月每處補助5000元，縣市補助合計來到每月1萬",
-"source": "自由時報",
-"when": "2026-12-30T08:36+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687462": {
-"title": "羊咩咩來台中！豐原打造「水岸花都」燈海 水岸光廊＋超萌羊群萌翻",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687462",
-"desc": "為迎接農曆羊年，台中市政府水利局今年持續打造豐原燈區，在豐原葫蘆墩圳「幸福洋溢」、軟埤仔溪「水光循跡」及陽明市政大樓「水光成樹」，陽明大樓廣場近期陸續擺上羊咩咩燈飾，吸引民眾拍",
-"source": "自由時報",
-"when": "2026-12-30T08:23+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687461": {
-"title": "團隊月收曾達280萬！女會員遭直銷商除名 雙方各說各話",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687461",
-"desc": "曾任空服員的台中市張小姐與6名遭解除經銷契約的直銷商出面控訴，指台灣卡麗斯公司涉嫌不實招攬，以不公平條款片面終止契約，讓她苦心經營的團隊業績一夕歸零，個人每月至少損失50萬元收",
-"source": "自由時報",
-"when": "2026-12-30T08:22+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687449": {
-"title": "不只當家人！截肢老犬入所6年 瑞芳動物志工變家人",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687449",
-"desc": "新北市瑞芳動物之家今年截至11月底，志工服務累計1800人多次。市府動物保護防疫處表示，志工定期陪伴互動，能豐富收容動物的生活，也讓更多民眾有機會認識收容動物的個性與需求；儘管",
-"source": "自由時報",
-"when": "2026-12-30T08:14+08:00"
-},
-"https://news.ltn.com.tw/news/life/breakingnews/5687452": {
-"title": "美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
-"link": "https://news.ltn.com.tw/news/life/breakingnews/5687452",
-"desc": "美國廣播公司新聞網（ABC News）回顧2026年網路熱門話題，探討社群媒體的「憤怒經濟」。網友看到令人火大的影片，忍不住留言譴責、分享給親友，反而可能讓貼文的「原po」賺錢。 美國廣播",
-"source": "自由時報",
-"when": "2026-12-30T08:00+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687541": {
-"title": "漢翔攜手氫谷動能 啟動國產氫巴供應鏈",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687541",
-"desc": "漢翔昨日與氫谷動能公司簽署「氫巴國產化與次系統合作開發備忘錄」，漢翔副總經理魏嘉佑指出，雙方將建立交流機制，未來規劃朝氫能巴士輕量化車體製造及能源系統整合方向探討合作契機",
-"source": "自由時報",
-"when": "2026-12-30T09:42+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687530": {
-"title": "黃金又大跌！今年慘摔「這麼多」 2027預估價出爐",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687530",
-"desc": "〔財經頻道／綜合報導〕金價週二（29日）下跌逾1%，外媒報導，金價今年來已跌逾17%，恐創2013年以來最大年度跌幅，此外，已較1月每盎司5594.82美元的歷史高點回落逾36%。 黃金現貨",
-"source": "自由時報",
-"when": "2026-12-30T09:41+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687537": {
-"title": "焦點股》中美晶：太陽能發光 法人喊目標價235元",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687537",
-"desc": "特斯拉執行長馬斯克擬於德州蓋超大太陽能案場，國內中美晶（5483）攜手聯合再生（3576）合資的太陽能模組廠也確定落腳德州，第一期規劃產能為1GW，規劃2027年第三季調",
-"source": "自由時報",
-"when": "2026-12-30T09:40+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687528": {
-"title": "焦點股》合勤控：PQC量產出貨 創逾3年新高",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687528",
-"desc": "隨著量子運算技術快速發展，全球資安防護正面臨新一波升級需求。網通股合勤控（3704）受到PQC（後量子密碼學）相關產品量產出貨激勵，今日股價開高走高，早盤一度攻高到60",
-"source": "自由時報",
-"when": "2026-12-30T09:38+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687525": {
-"title": "焦點股》達發：下1檔千元股？光通與PQC雙題材發酵",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687525",
-"desc": "IC設計廠達發（6526）挾著光通訊業務大幅成長，且寬頻10G PON及更高規格產品支援後量子密碼（PQC），搶搭資安題材，投信本月以來加碼2268張，達發近期股價一路急",
-"source": "自由時報",
-"when": "2026-12-30T09:34+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687508": {
-"title": "荷姆茲海峽又出事！ 國際油價不漲反跌",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687508",
-"desc": "〔財經頻道／綜合報導〕荷姆茲海峽及周邊海域再度傳出船舶遇襲消息，伊朗也表明，除非美國滿足特定條件，否則不會與美方談判，但在年終假期前市場交投清淡的情況下，國際油價週二（29日）仍收低。 布蘭",
-"source": "自由時報",
-"when": "2026-12-30T09:16+08:00"
-},
 "https://ec.ltn.com.tw/article/breakingnews/5687500": {
 "title": "台股再見3萬9！台積電、聯發科扮要角 指數收漲301點",
 "link": "https://ec.ltn.com.tw/article/breakingnews/5687500",
 "desc": "〔財經頻道／綜合報導〕AI資安危機，加上地緣政治緊張，美股4大指數週二全面收黑，費半跌近2%，而台積電ADR亦跌1.56%，受此衝擊，台股週三在台積電、聯電、南亞科等電子股開盤下跌，指數開盤跌5",
 "source": "自由時報",
 "when": "2026-12-30T13:42+08:00"
-},
-"https://ec.ltn.com.tw/article/breakingnews/5687499": {
-"title": "財富自由》投資大師選股-收益型選股專家",
-"link": "https://ec.ltn.com.tw/article/breakingnews/5687499",
-"desc": "〔財經頻道／綜合報導〕自由時報「財富自由」頻道與台灣經濟新報（https://www.tejwin.com）合作，即日起推出「大師選股」，依歐美投資大師的選股邏輯與原則，套用於台股之上，篩選出最",
-"source": "自由時報",
-"when": "2026-12-30T09:07+08:00"
-},
-"https://finance.ettoday.net/news/3296891": {
-"title": "快訊／台積電跌10元至2130　台股跌逾270點跌破38500",
-"link": "https://finance.ettoday.net/news/3296891",
-"desc": "美股4大指數全面下跌，台股今（30日）以38719點開出，指數下跌56點，隨後指數持續下跌，一度跌逾270點，跌破38500點。台積電（2330）開盤下跌5元來到2135元，目前則跌10元至2130元。",
-"source": "ETtoday",
-"when": "2026-12-30T09:04+08:00"
-},
-"https://finance.ettoday.net/news/3296731": {
-"title": "北市客跨河換大樓　三重重陽重劃區新古屋逼8字頭",
-"link": "https://finance.ettoday.net/news/3296731",
-"desc": "新北市三重重陽重劃區發展成熟，吸引不少在地首購族及台北市外溢買盤進駐。在地房仲表示，儘管近年房市受到信用管制影響，區域交易氣氛轉趨保守，但因中古屋釋出量有限，房價並未出現明顯修正，未來隨著環狀線建設推進，可望吸引北士科周邊就業人口跨區購屋，房價仍有機會緩步墊高。",
-"source": "ETtoday",
-"when": "2026-12-30T08:30+08:00"
 },
 "https://news.ltn.com.tw/news/life/breakingnews/5688061": {
 "title": "高雄小黃運價調整惹議  運將赴高市府陳情",
@@ -1377,13 +978,6 @@
 "desc": "記者巫彩蓮／台北報導 台股反覆打底，走勢難測，不僅是散戶慘套，挟大筆資金的上市櫃公司也難逃變韭菜命運，根據近2周陸續公告處分台股部位，其中中環（2323）「拚手速」雖認列數筆股票交易損失，但趁個股反彈馬上處分，帳上多筆交易也有獲利，皇翔（2545）更大幅調節聯發科（2454）持股，單筆處分損失達9792萬元，引發市場關注。",
 "source": "ETtoday",
 "when": "2026-12-30T10:17+08:00"
-},
-"https://finance.ettoday.net/news/3296908": {
-"title": "台股彈回38K！　12月中以來績效最佳10檔ETF一次看",
-"link": "https://finance.ettoday.net/news/3296908",
-"desc": "台股從12月中旬34847.88低點，短短數個交易日反彈收復3萬8千點關卡，統計自12月15日波段低點以來，大盤反彈近7.4%，亦有37檔表現優於大盤，前十名績效幾乎在一成以上，上榜的產品多以科技高息型居多，表現最佳的為群益科技高息成長（00946），其次為台新AI優息動能（00962），科技成長兼具穩定配息收益標的ETF表現相對穩健。",
-"source": "ETtoday",
-"when": "2026-12-30T09:49+08:00"
 },
 "https://ec.ltn.com.tw/article/breakingnews/5687974": {
 "title": "台灣超越日本成為越南勞工最大目的地 原因、人數占比曝",
@@ -9823,14 +9417,14 @@
 "https://ec.ltn.com.tw/article/breakingnews/5687463": {
 "title": "台灣房產誰最愛》1年來台買建物面積近萬坪  「美國人」衝上第一",
 "link": "https://ec.ltn.com.tw/article/breakingnews/5687463",
-"desc": "去年美國躍升台灣建物最大外國買家，一口氣買進台灣建物面積約9893.55坪、將近1萬坪，相當於0.76棟旋轉豪宅「陶朱隱園」。 馨傳不動產智庫執行長何世昌表示，外國人",
+"desc": "2025年美國躍升台灣建物最大外國買家，一口氣買進台灣建物面積約9893.55坪、將近1萬坪，相當於0.76棟旋轉豪宅「陶朱隱園」。 馨傳不動產智庫執行長何世昌表示，",
 "source": "自由時報",
 "when": "2027-01-02T07:05+08:00"
 },
 "https://ec.ltn.com.tw/article/breakingnews/5687459": {
 "title": "台灣房產誰最愛》1年掃走2.23萬坪土地 這個群島最大外國買家",
 "link": "https://ec.ltn.com.tw/article/breakingnews/5687459",
-"desc": "去年全年外國人買走台灣土地面積約3.39萬餘坪，其中光是英屬蓋（開）曼群島一個地區，就買走2.23萬餘坪、相當於0.72個台北大巨蛋體育園區的大小，且占去年外國人買走台灣",
+"desc": "2025年全年外國人買走台灣土地面積約3.39萬餘坪，其中光是英屬蓋（開）曼群島一個地區，就買走2.23萬餘坪、相當於0.72個台北大巨蛋體育園區的大小，且占去年外國人買",
 "source": "自由時報",
 "when": "2027-01-02T07:00+08:00"
 },
@@ -9959,5 +9553,348 @@
 "desc": "美國民主黨將於1月3日掌控國會，即將上任的聯邦眾議院議長傑佛瑞斯（Hakeem Jeffries）呼籲，確認先進人工智慧（AI）模型安全無虞前應暫停開發。",
 "source": "ETtoday",
 "when": "2027-01-02T06:02+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690078": {
+"title": "K歌、喝咖啡兼量血壓！ 苗縣行動文康車開放免費申請",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690078",
+"desc": "苗栗縣已邁入超高齡社會，苗縣府推動「行動式老人文康休閒巡迴服務專車」，以2輛專車深入偏遠與交通不便地區，每月平均辦理逾40場次，將福利諮詢、健康量測與休閒娛樂送到長輩家門口，今",
+"source": "自由時報",
+"when": "2027-01-02T09:48+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690087": {
+"title": "賴瑞隆推韌性高雄2.0 社區營造最高補助30萬",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690087",
+"desc": "想幫家門口的閒置空地大變身嗎？高市府最高補助30萬！高雄市長賴瑞隆就任後將推動韌性高雄2.0等施政願景，都發局則配合辦理116年度「高雄市社區營造實施計畫」，結合青年參與，協助",
+"source": "自由時報",
+"when": "2027-01-02T09:46+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690083": {
+"title": "台東芒果花期遇低溫易空包果 農改場籲及早防範、災後修剪催花",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690083",
+"desc": "芒果是台東重要的特色經濟果樹，前年栽培面積達356.4公頃，涵蓋夏雪、蜜雪及愛文等品種。除了颱風之外，低溫也是影響產量的關鍵因素。台東農改場指出歷年於108年、111年、113",
+"source": "自由時報",
+"when": "2027-01-02T09:44+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690086": {
+"title": "全台最大金媽祖南方澳南天宮 前議員陳玉萍掌主委搭最年輕總幹事",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690086",
+"desc": "供奉全台最大金媽祖的南方澳南天宮，元旦連假舉行第11屆主委交接，由前議員陳玉萍接掌新任主委，搭配建廟迄今最年輕的總幹事謝鎮宇；廟方預告春節期間將發放除夕金幣，並辦鑽轎底活動，還",
+"source": "自由時報",
+"when": "2027-01-02T09:41+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690062": {
+"title": "強烈大陸冷氣團正式達標！賈新興曝下週再迎一波、太平山降雪機率高",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690062",
+"desc": "強烈大陸冷氣團正式達標！台灣整合防災工程技術顧問公司總監賈新興指出，昨（1）日晚間9時10分，台北氣象站氣溫降至11.8度，且昨日一整天氣溫都在14度以下，今晚至明晨仍有機會出現",
+"source": "自由時報",
+"when": "2027-01-02T09:35+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690085": {
+"title": "體感不到10度！彰化啟動街友、獨老低溫關懷機制",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690085",
+"desc": "連日低溫，體感溫度不到10度，彰化縣政府啟動低溫關懷機制，加強訪視獨居長輩與街友，縣長陳素月也前往彰化火車站、彰化藝術館等街友露宿處，發放厚外套、帽子、暖暖包，還有乾糧、飲料，",
+"source": "自由時報",
+"when": "2027-01-02T09:20+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690065": {
+"title": "牛狗鼠羊注意！2027羊年犯太歲 3生肖貴人運看漲",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690065",
+"desc": "羊年將至，民眾陸續至各廟宇點燈，命理師柯集太今（2）日指出，2027年歲次丁未，以生肖與流年地支的沖、刑、害而言，生肖屬牛、狗、鼠多加留意。屬羊者逢本命年、值太歲，亦可點燈祈求",
+"source": "自由時報",
+"when": "2027-01-02T09:03+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690059": {
+"title": "年終大掃除！彰化市大型家具「免費清運」1/11~1/15開放登記",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690059",
+"desc": "農曆春節腳步近了，家家戶戶準備除舊布新！彰化市公所清潔隊宣布推出「春節前大型廢棄物免費清運」服務，自1月11日起至15日止，連續5天開放電話或網路線上申請登記，提醒市民把握時間",
+"source": "自由時報",
+"when": "2027-01-02T08:58+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690060": {
+"title": "元旦連假大塞車！阿里山公路施工管制 60.2K回堵逾3公里",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690060",
+"desc": "台18線阿里山公路持續進行安全性優化工程，其中60.2k大魔王陡坡彎道改善工程與70.1K明隧道延長工程仍實施單線雙向通行管制，元旦連假造成嚴重交通壅塞，60.2k上山回堵逾3",
+"source": "自由時報",
+"when": "2027-01-02T08:53+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690067": {
+"title": "教育部修法嚴防狼師 性侵者終身禁任校車駕駛或隨車人員",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690067",
+"desc": "為防堵「狼師」透過校車及補習班接送車接觸學生，教育部依「兒童及少年福利與權益保障法」第29條第3項規定，近日預告修正「學生交通車管理辦法」草案，增列「性別平等教育法」相關不適任",
+"source": "自由時報",
+"when": "2027-01-02T08:50+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690061": {
+"title": "台南帥警爆紅  網友神出雙胞胎哥哥正進軍日本演藝圈",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690061",
+"desc": "日前台南市警第二分局莊姓員警在路口指揮交通、站崗執勤，因高顏值被民眾捕捉畫面，意外在網路社群爆紅，網友更挖出他的IG，沒想到還有意外收穫，原來帥警的雙胞胎哥哥跟他一樣帥，正朝日",
+"source": "自由時報",
+"when": "2027-01-02T08:50+08:00"
+},
+"https://news.ltn.com.tw/news/life/breakingnews/5690056": {
+"title": "台14甲合歡山路段開放 武嶺-2度已湧入等雪客",
+"link": "https://news.ltn.com.tw/news/life/breakingnews/5690056",
+"desc": "台14甲線18K翠峰至41.5K大禹嶺路段，昨夜實施預警性封閉，經公路局派員檢視路況正常，今日7時解除管制恢復通行，山上溫度已降至零下2度，但霧濃、還沒有下雪，不到7點半，汽機",
+"source": "自由時報",
+"when": "2027-01-02T08:21+08:00"
+},
+"https://ec.ltn.com.tw/article/breakingnews/5690096": {
+"title": "2026全球市場太瘋狂！十大震撼事件一次看",
+"link": "https://ec.ltn.com.tw/article/breakingnews/5690096",
+"desc": "〔財經頻道／綜合報導〕2026年全球金融市場歷經多次劇烈震盪，外媒《Seeking Alpha》盤點2026年影響市場的十大重大事件，從地緣政治、科技產業到貨幣政策，回顧牽動市場走勢的關鍵時刻。",
+"source": "自由時報",
+"when": "2027-01-02T09:34+08:00"
+},
+"https://ec.ltn.com.tw/article/breakingnews/5690066": {
+"title": "公益出租人3大租稅優惠  延長至2032年1月12日",
+"link": "https://ec.ltn.com.tw/article/breakingnews/5690066",
+"desc": "依「住宅法」規定，公益出租人將住宅出租符合租金補貼申請資格，享有綜合所得稅、房屋稅及地價稅等3大稅賦優惠，原本租稅優惠至2027年1月12日止，不過，行政院已公告再延長5年，實",
+"source": "自由時報",
+"when": "2027-01-02T08:47+08:00"
+},
+"https://ec.ltn.com.tw/article/breakingnews/5689146": {
+"title": "表後儲能補助首年只用掉1/3  業界估今年起放量",
+"link": "https://ec.ltn.com.tw/article/breakingnews/5689146",
+"desc": "表前儲能市場競爭激烈、台電電力交易平台調頻備轉價格持續低迷，儲能業者紛紛轉向表後市場。經濟部能源署祭出4年50億元補助，並規定必須採用國產電池芯，但首年僅有21案通過申請",
+"source": "自由時報",
+"when": "2027-01-02T08:05+08:00"
+},
+"https://ec.ltn.com.tw/article/breakingnews/5689144": {
+"title": "儲能市場補血 綠電POC正式上路試行2年",
+"link": "https://ec.ltn.com.tw/article/breakingnews/5689144",
+"desc": "國內再生能源進度延宕，衝擊儲能市場，電力交易平台上的調頻備轉服務結清價長達一年以上維持零元，讓已投資的業者報酬不如預期，觀望的業者也卻步。經濟部、台電避免讓儲能市場進入寒",
+"source": "自由時報",
+"when": "2027-01-02T08:00+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298522.htm": {
+"title": "台中跨年主持人「快嘴唸贊助」影片瘋傳　釣出本尊喊：說不過去啦",
+"link": "https://www.ettoday.net/news/20270102/3298522.htm",
+"desc": "主持人蔡尚樺12月31日主持台中跨年，接在《大嘻哈時代3》選手後親自Rap。她在Threads發文笑稱「不Rap一段說不過去啦」，吸引6256人按讚。",
+"source": "ETtoday",
+"when": "2027-01-02T09:10+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298520.htm": {
+"title": "寒風中邊哭邊搖呼拉圈！特技團利用幼童表演營利稱：8歲天才妹妹",
+"link": "https://www.ettoday.net/news/20270102/3298520.htm",
+"desc": "桃園市議員黃瓊慧今(2日)在臉書發出影片，表示位於苗栗的「大苗力特技團」遭爆團長利用幼童賺錢營利，民眾拍下的影片中，一名年約8歲的小女童在寒風低溫中穿著單薄，站在球上保持平衡搖呼拉圈表演特技，甚至女童還疑似邊哭邊表演，離譜畫面引起民眾群起撻伐。黃瓊慧也表示，這種違反《兒少法》行徑讓人看不下去，後續已協助通報苗栗社會局和勞動局。",
+"source": "ETtoday",
+"when": "2027-01-02T09:10+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298519.htm": {
+"title": "快訊／川普解密！白宮幕僚長證實：伊朗企圖「大規模暗殺」美國官員",
+"link": "https://www.ettoday.net/news/20270102/3298519.htm",
+"desc": "美國與以色列對伊朗發動空襲之際，白宮幕僚長米勒（Stephen Miller）透過社群平台X表示，美國總統川普已解密情報，顯示伊朗展開大規模行動，企圖暗殺多名美國政府官員。",
+"source": "ETtoday",
+"when": "2027-01-02T09:10+08:00"
+},
+"https://sports.ettoday.net/news/3298516": {
+"title": "火腿鐵粉太狂！寫真女星花咲楓香年看破百場　竟想轉戰幕後",
+"link": "https://sports.ettoday.net/news/3298516",
+"desc": "坐在外野看不清球路，日本人氣寫真女星花咲楓香索性靠球速、轉速猜球種，還會對照打者的打擊率九宮格，推敲投捕下一球怎麼配；這位北海道日本火腿鬥士鐵粉去年進場看了超過100場比賽，坦言想挑戰棒球數據分析師的工作，「以我的個性來說，我更喜歡待在幕後。」",
+"source": "ETtoday",
+"when": "2027-01-02T09:10+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298521.htm": {
+"title": "藍營立委補選陣容出爐！黃敏惠回鍋嘉市、魏平政戰彰化　1區讓白",
+"link": "https://www.ettoday.net/news/20270102/3298521.htm",
+"desc": "因應九合一大選多位立委投入縣市長選舉，成為百里侯，第11屆立法委員缺額共有8個選區需要補選，4日至8日登記，訂於3月13日進行投票。國民黨今（2日）宣布投入補選名單，台中確定藍白合，禮讓給民眾黨；前嘉義市長黃敏惠參選嘉義市、律師魏平政延續參選彰化縣長的名氣，選彰化第4選區。",
+"source": "ETtoday",
+"when": "2027-01-02T09:07+08:00"
+},
+"https://www.ettoday.net/news/20270102/3297260.htm": {
+"title": "升主管職「薪水只多5千」她想離職了！過來人教1招：先做一年",
+"link": "https://www.ettoday.net/news/20270102/3297260.htm",
+"desc": "職場升遷本是好事，但若薪資不夠高，卻要承擔不小的責任，恐怕讓人開心不起來。近日有女網友發文抱怨，自己在公司待了近5年，主管打算提拔她升任經理、扛下整個部門，但月薪卻只願意多給5000元，薪水和責任應該成正比吧？貼文曝光後，引起討論。",
+"source": "ETtoday",
+"when": "2027-01-02T09:01+08:00"
+},
+"https://www.ettoday.net/news/20270102/3297946.htm": {
+"title": "2026台灣有感地震低於10年平均　氣象署：進入能量累積期",
+"link": "https://www.ettoday.net/news/20270102/3297946.htm",
+"desc": "2026年台灣共發生83次顯著有感地震，低於近10年平均。中央氣象署表示，台灣前幾年經歷較大能量釋放，目前已再次進入能量累積階段。",
+"source": "ETtoday",
+"when": "2027-01-02T09:00+08:00"
+},
+"https://house.ettoday.net/news/3297579": {
+"title": "賈永婕夫家5年前砸39億買整棟樓　養出公館百億大案",
+"link": "https://house.ettoday.net/news/3297579",
+"desc": "2026年Ｑ4央行房市大鬆綁，觀察北台灣在12月、1月有3大百億大案亮相，其中包括公館商圈的「羅芙汀」，該案由國美建設、101董座賈永婕老公的德杰建設合作，基地達1309坪，將興建地上31層，坪數以25、39坪為主。",
+"source": "ETtoday",
+"when": "2027-01-02T09:00+08:00"
+},
+"https://fashion.ettoday.net/news/3295915": {
+"title": "3個值得認識的小眾香水品牌　法國插畫香水、韓國抹茶拿鐵到日本正念香氛",
+"link": "https://fashion.ettoday.net/news/3295915",
+"desc": "不想再和別人撞香？這次精選3個台灣買得到、價格相對親民的法日韓香氛品牌，從充滿插畫藝術感的法國Maison Matine、將抹茶拿鐵與咖啡化為香氣的韓國kuoca，以及主打正念香氛的日本SINN PURETÉ",
+"source": "ETtoday",
+"when": "2027-01-02T09:00+08:00"
+},
+"https://star.ettoday.net/news/3298515": {
+"title": "賈永婕深夜還原跨年邀蔣萬安對話！「他馬上笑說好」上台前互動曝光",
+"link": "https://star.ettoday.net/news/3298515",
+"desc": "台北101董事長賈永婕在跨年夜罕見同台台北市長蔣萬安，由於她之前公開支持沈伯洋，於是雙方的微妙互動意外成為焦點。對此，她2日凌晨在社群平台揭開了兩人上台前的私下真實互動。",
+"source": "ETtoday",
+"when": "2027-01-02T08:56+08:00"
+},
+"https://www.ettoday.net/news/20270102/3285182.htm": {
+"title": "日本到處都是台灣人　內行曝「秘境名單」：連人都沒有",
+"link": "https://www.ettoday.net/news/20270102/3285182.htm",
+"desc": "台人愛飛日本旅遊，除了半漢字的環境，治安很好也是不少人考量的點，導致現在不管到日本哪裡，都會遇到台灣人，就有網友好奇，「日本哪些冷門景點，沒有台灣人？」貼文吸引超過168萬次瀏覽，許多網友大方分享自己的私房景點，「北海道小幌站，日本排名第一名秘境車站，別說台灣人，連人都沒有」。",
+"source": "ETtoday",
+"when": "2027-01-02T08:56+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298514.htm": {
+"title": "伊朗反擊！估朝以色列發射30飛彈　杜拜驚傳爆炸聲",
+"link": "https://www.ettoday.net/news/20270102/3298514.htm",
+"desc": "美國與以色列對伊朗發動新一輪攻擊，伊朗已對美國與以色列的打擊啟動軍事反擊。依據以色列軍方評估，自今晚這波衝突展開後，伊朗陸續朝以國射出約30枚彈道飛彈；另一邊，杜拜如今傳出爆炸聲響，阿拉伯聯合大公國也發布警報，防空系統偵測到飛彈威脅。",
+"source": "ETtoday",
+"when": "2027-01-02T08:52+08:00"
+},
+"https://sports.ettoday.net/news/3298513": {
+"title": "大谷翔平神卡身價史上第3高！　美國記者看好封館也跌不破千萬美元",
+"link": "https://sports.ettoday.net/news/3298513",
+"desc": "美國體育媒體《The Athletic》1日公布球員卡模擬選秀結果，道奇二刀流球星大谷翔平連莊國聯MVP的紀念卡，以第1順位獲選；這張球員卡去年以1100萬美元成交，握有狀元籤的記者霍爾德看好，即使大聯盟封館，卡價仍能守住1000萬美元大關。",
+"source": "ETtoday",
+"when": "2027-01-02T08:50+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298512.htm": {
+"title": "伊朗誓言對美、以軍「毀滅性報復」！2歲男童遭空襲炸死　4童命危",
+"link": "https://www.ettoday.net/news/20270102/3298512.htm",
+"desc": "美國與以色列聯手空襲伊朗後，伊朗軍方強硬表態，宣稱已對美以攻擊展開「毀滅性且果斷的回應」，警告兩國將付出嚴重代價。另一方面，美以空襲也傳出兒童傷亡，伊朗一名2歲男童侯賽因遭住宅空襲波及，不幸喪命。",
+"source": "ETtoday",
+"when": "2027-01-02T08:47+08:00"
+},
+"https://ai.ettoday.net/news/3297947": {
+"title": "北韓駭客也訂閱Gemini、ChatGPT！18個月竊取逾4億美元加密貨幣",
+"link": "https://ai.ettoday.net/news/3297947",
+"desc": "北韓駭客組織 BlueNoroff 竟然也是 Gemini、ChatGPT、Claude 等商用 AI 服務的付費用戶！這群在 18 個月內竊取超過 4 億美元加密貨幣的駭客，不只利用惡意程式發動攻擊，還將生成式 AI 納入日常工作流程。",
+"source": "ETtoday",
+"when": "2027-01-02T08:47+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298509.htm": {
+"title": "冬天躲家裡小心5大溫差陷阱！　醫示警：別以為只是冷一下",
+"link": "https://www.ettoday.net/news/20270102/3298509.htm",
+"desc": "受到強烈大陸冷氣團持續影響，今日（2日）清晨最低溫僅9度。醫師黃軒提醒，千萬別以為冬天躲在家裡就沒事，其實家中藏有5大溫差陷阱，例如起床、夜間如廁等等，「你以為只是冷了一下，心血管卻可能正在承受額外的負擔。」",
+"source": "ETtoday",
+"when": "2027-01-02T08:38+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298511.htm": {
+"title": "孫淑媚「跨年唱鬼滅」埋哏2年了！　諧音影片被挖出",
+"link": "https://www.ettoday.net/news/20270102/3298511.htm",
+"desc": "金曲歌后孫淑媚2026年12月31日在高雄夢時代跨年晚會開場，選唱《鬼滅之刃》主題曲〈紅蓮華〉，歌詞「進め」發音神似「淑淑媚」，其實是她自己埋了2年的諧音哏。",
+"source": "ETtoday",
+"when": "2027-01-02T08:33+08:00"
+},
+"https://sports.ettoday.net/news/3298510": {
+"title": "勇士總管開砲波辛基斯「沒格調」　KP回擊：我連退休都想過了",
+"link": "https://sports.ettoday.net/news/3298510",
+"desc": "金州勇士與華盛頓巫師完成震撼聯盟的重磅交易，勇士打包格林（Draymond Green）、穆迪（Moses Moody）與中鋒波辛基斯（Kristaps Porzingis），成功換回明星長人戴維斯（Anthony Davis），沒想到交易塵埃落定後，雙方卻在今天（台灣時間2日）隔空開火！",
+"source": "ETtoday",
+"when": "2027-01-02T08:31+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298507.htm": {
+"title": "美以空襲伊朗！川普下令重啟「史詩之怒」　美軍攻勢估持續3至7天",
+"link": "https://www.ettoday.net/news/20270102/3298507.htm",
+"desc": "美國與以色列再度聯手對伊朗發動大規模空襲，美國官員透露，此次行動是重啟先前的「史詩之怒」（Operation Epic Fury）軍事行動，預計持續數天，而非僅數小時。",
+"source": "ETtoday",
+"when": "2027-01-02T08:31+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298508.htm": {
+"title": "賈永婕再喊話蔣萬安「選舉是一時的」：看你治理的台北市",
+"link": "https://www.ettoday.net/news/20270102/3298508.htm",
+"desc": "台北101董事長賈永婕跨年夜與台北市長蔣萬安同台，順勢邀他出席觀景台開幕，外界直呼尷尬。賈永婕2日凌晨發文還原當下收音微弱，並強調「選舉是一時的」。",
+"source": "ETtoday",
+"when": "2027-01-02T08:21+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298500.htm": {
+"title": "李珠珢元旦放閃「我在妳家樓下」　李雅英甜曬姐妹約會行程",
+"link": "https://www.ettoday.net/news/20270102/3298500.htm",
+"desc": "富邦啦啦隊韓援李珠珢1日在社群平台發文，詢問李雅英「在嗎？我現在在妳家樓下」，李雅英立刻回答「寶貝，怎麼1月1日就這樣啦」。後續李珠珢還曬出一張蛋糕照，李雅英也大方公開姐妹約會行程，超有愛的互動獲得不少粉絲稱讚。",
+"source": "ETtoday",
+"when": "2027-01-02T08:12+08:00"
+},
+"https://travel.ettoday.net/article/3296745.htm": {
+"title": "北投不只有溫泉！一日狂嗑10美食　泡免費足湯、順遊仙境",
+"link": "https://travel.ettoday.net/article/3296745.htm",
+"desc": "提到北投，多數人第一時間想到的是泡溫泉，但其實這裡的市場與街邊巷弄更是美食雲集！ETtoday整理出「北投一日遊懶人包」，一口氣網羅10間在地人氣美食，並順遊硫磺谷、地熱谷與免費足湯，輕鬆規劃高CP值輕旅行！",
+"source": "ETtoday",
+"when": "2027-01-02T08:08+08:00"
+},
+"https://star.ettoday.net/news/3298506": {
+"title": "黃美棋跨年前痛失父親！守病床陪伴最後一夜：原諒我不能帶你度過2027",
+"link": "https://star.ettoday.net/news/3298506",
+"desc": "香港女星黃美棋在2026年即將結束之際，悲痛送別摯愛的父親。她於12月31日晚間發文透露，爸爸在與病魔抗爭後，於30日離開人世，並曬出緊握父親雙手的黑白照片，回憶陪伴爸爸走過人生最後一段時光的點滴，字裡行間滿是不捨：「請原諒我不能帶你度過2027年，只能在心中掛念著你。」",
+"source": "ETtoday",
+"when": "2027-01-02T08:07+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298503.htm": {
+"title": "快訊／美以空襲疑鎖定「伊朗最高領袖」　伊朗關閉領空！",
+"link": "https://www.ettoday.net/news/20270102/3298503.htm",
+"desc": "美國與以色列對伊朗發動新一輪攻擊，空襲目標疑似直指伊朗最高領袖穆吉塔巴・哈米尼（Mojtaba Khamenei）的藏身處。",
+"source": "ETtoday",
+"when": "2027-01-02T08:02+08:00"
+},
+"https://star.ettoday.net/news/3296305": {
+"title": "1／2星座運勢！牡羊大筆財務入帳　金牛收到告白情書",
+"link": "https://star.ettoday.net/news/3296305",
+"desc": "小孟老師每日星座運勢解析，1月2日如下：",
+"source": "ETtoday",
+"when": "2027-01-02T08:00+08:00"
+},
+"https://sports.ettoday.net/news/3298504": {
+"title": "灣區新3號報到！AD親揭「收購」背號內幕　霸氣掛保證：一定回報",
+"link": "https://sports.ettoday.net/news/3298504",
+"desc": "震撼聯盟的重磅交易塵埃落定！「濃眉」戴維斯（Anthony Davis）正式轉戰金州勇士，今天（台灣時間2日）現身灣區受訪，首度揭曉自己改穿「3號」戰袍的幕後故事，原來生涯幾乎都穿23號的他，這回為了向剛離隊的勇士老臣格林（Draymond Green）致敬，果斷放棄23號，並找上二年級小將理查（Will Richard）「借號」，對方二話不說爽快割愛、改披7號，讓戴維斯感動直呼，「我絕對會好好回報這位兄弟！」",
+"source": "ETtoday",
+"when": "2027-01-02T07:59+08:00"
+},
+"https://star.ettoday.net/news/3298502": {
+"title": "傅子純首個冥誕！　遺孀「跨年哽咽」：老公生日快樂，我愛你",
+"link": "https://star.ettoday.net/news/3298502",
+"desc": "2027年元旦是已故男星傅子純的首個冥誕，遺孀Corrinna於1日深夜11點分享一段原訂跨年夜發布、卻未成功上傳的影片。回顧過去一年的點點滴滴，她感謝身邊家人及朋友的陪伴，談及對丈夫的思念時，更一度忍不住哽咽，最後對著鏡頭送上飛吻，深情告白：「老公你生日快樂，I LOVE YOU。」",
+"source": "ETtoday",
+"when": "2027-01-02T07:50+08:00"
+},
+"https://sports.ettoday.net/news/3298501": {
+"title": "「濃眉」AD空降灣區！　笑喊：終於能替柯瑞瘋狂進球加油",
+"link": "https://sports.ettoday.net/news/3298501",
+"desc": "金州勇士迎來震撼補強，全明星禁區大將「濃眉」戴維斯（Anthony Davis）透過交易正式降臨灣區，預計將在明天（台灣時間3日）於主場Chase Center迎戰布魯克林籃網，迎來披上勇士戰袍的生涯首秀，在總教練柯爾（Steve Kerr）與總管鄧利維（Mike Dunleavy Jr.）的長期藍圖下，戴維斯今天出席加盟記者會，面對媒體大聊過去與勇士「相愛相殺」的對決回憶。",
+"source": "ETtoday",
+"when": "2027-01-02T07:47+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298498.htm": {
+"title": "快訊／川普證實「美軍空襲伊朗」飛彈齊發：永遠不准擁有核武！",
+"link": "https://www.ettoday.net/news/20270102/3298498.htm",
+"desc": "伊朗多座城市稍早傳出爆炸聲響，區域緊張局勢急遽升高。美國總統川普（Donald Trump）隨後在社群平台Truth Social發表聲明，證實美軍已對伊朗發動飛彈、空中及無人機攻擊，形容這是現代軍事時代罕見的大規模軍事行動。",
+"source": "ETtoday",
+"when": "2027-01-02T07:47+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298497.htm": {
+"title": "快訊／以色列全國響警報！防伊朗攻擊　以軍企圖暗殺伊朗最高領袖",
+"link": "https://www.ettoday.net/news/20270102/3298497.htm",
+"desc": "伊朗多地傳出爆炸後，以色列全國各地也響起警報，以色列國防軍（IDF）要求民眾提高警戒，防範伊朗可能發動飛彈攻擊。",
+"source": "ETtoday",
+"when": "2027-01-02T07:37+08:00"
+},
+"https://sports.ettoday.net/news/3298499": {
+"title": "勇士送走格林換AD「非過水客」　總管攤牌長期藍圖",
+"link": "https://sports.ettoday.net/news/3298499",
+"desc": "金州勇士投下震撼聯盟的重磅交易彈，送出王朝老臣格林（Draymond Green）、穆迪（Moses Moody）、波辛基斯（Kristaps Porzingis）與2032年首輪選秀權，從華盛頓巫師成功「捕大魚」，換來10屆全明星長人戴維斯（Anthony Davis），勇士這回可不是只想拚這一季的「短期打工」，總管鄧利維（Mike Dunleavy Jr.）受訪時直接攤牌，霸氣表態球隊已著眼未來，目標就是要長留AD、談妥續約！",
+"source": "ETtoday",
+"when": "2027-01-02T07:36+08:00"
+},
+"https://www.ettoday.net/news/20270102/3298492.htm": {
+"title": "日老父賣房入住安養院半年就後悔　過年遭兒放鳥淚崩",
+"link": "https://www.ettoday.net/news/20270102/3298492.htm",
+"desc": "日本82歲老翁和茂（化名）為了減輕兒子的負擔，搬進安養院後選擇賣掉老家，但僅入住半年就後悔了，原因是兒子在跨年前一週才說沒辦法接他回家過年，卻早早安排好帶妻小出國旅行，讓他感到很落寞。",
+"source": "ETtoday",
+"when": "2027-01-02T07:34+08:00"
+},
+"https://fashion.ettoday.net/news/3294395": {
+"title": "6個讓「腿變粗」的日常壞習慣　改掉姿勢與細節找回筆直線條",
+"link": "https://fashion.ettoday.net/news/3294395",
+"desc": "很多人一發現腿圍變粗，直覺就是少吃或狂做有氧，但其實不少人的下半身困擾並非單純脂肪堆積，而是每天重複上千次的小動作悄悄改變了發力模式。當骨盆歪斜、小腿過度代償或水分長時間停滯在下肢，視覺上就容易顯得腫脹又寬大",
+"source": "ETtoday",
+"when": "2027-01-02T07:34+08:00"
 }
 }
